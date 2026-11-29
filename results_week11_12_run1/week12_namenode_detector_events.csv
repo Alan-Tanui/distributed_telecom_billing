@@ -1,0 +1,94 @@
+timestamp,node,event,detail
+1795953178.2937,NODE-6,SUSPECTED,ConnectionError: No response received
+1795953179.295,NODE-6,RECOVERED,was SUSPECT for 1.001s
+1795953213.8351,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953213.845,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953214.8367,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953214.8479,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953223.8369,NODE-3,RECOVERED,was DOWN for 8.989s
+1795953223.8412,NODE-4,RECOVERED,was DOWN for 9.004s
+1795953229.8454,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953229.8588,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953230.8422,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953230.8473,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953239.8476,NODE-3,RECOVERED,was DOWN for 9.0s
+1795953239.8521,NODE-4,RECOVERED,was DOWN for 9.01s
+1795953245.8558,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953245.8676,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953246.8565,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953246.8665,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953255.8634,NODE-4,RECOVERED,was DOWN for 9.007s
+1795953255.8737,NODE-3,RECOVERED,was DOWN for 9.007s
+1795953261.863,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953261.8677,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953262.8675,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953262.8814,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953271.8703,NODE-3,RECOVERED,was DOWN for 9.003s
+1795953271.8777,NODE-4,RECOVERED,was DOWN for 8.996s
+1795953278.3767,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953278.3865,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953279.3788,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953279.3908,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953288.3854,NODE-3,RECOVERED,was DOWN for 9.007s
+1795953288.3974,NODE-4,RECOVERED,was DOWN for 9.007s
+1795953565.5785,NODE-6,SUSPECTED,ConnectionError: No response received
+1795953566.0751,NODE-6,RECOVERED,was SUSPECT for 0.497s
+1795953566.5922,NODE-3,SUSPECTED,ConnectionResetError: [Errno 104] Connection reset by peer
+1795953571.0556,NODE-3,RECOVERED,was SUSPECT for 4.463s
+1795953591.0639,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953591.0742,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953592.0654,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953592.0848,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953605.0744,NODE-3,RECOVERED,was DOWN for 13.009s
+1795953605.0906,NODE-4,RECOVERED,was DOWN for 13.006s
+1795953612.5734,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953612.5775,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953613.5738,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953613.5776,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953626.0859,NODE-4,RECOVERED,was DOWN for 12.512s
+1795953626.1055,NODE-3,RECOVERED,was DOWN for 12.528s
+1795953633.5882,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953633.5939,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953634.5922,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953634.6079,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953647.6071,NODE-3,RECOVERED,was DOWN for 12.999s
+1795953647.6129,NODE-4,RECOVERED,was DOWN for 13.021s
+1795953655.1089,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953655.1149,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953656.1174,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953656.1291,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953668.6197,NODE-3,RECOVERED,was DOWN for 12.502s
+1795953669.1266,NODE-4,RECOVERED,was DOWN for 12.997s
+1795953675.6237,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953675.6305,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953676.6231,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953676.6261,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953689.6366,NODE-4,RECOVERED,was DOWN for 13.013s
+1795953689.6469,NODE-3,RECOVERED,was DOWN for 13.021s
+1795953728.654,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953728.6627,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953729.6535,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953729.6576,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953732.6677,NODE-4,RECOVERED,was DOWN for 3.01s
+1795953732.6762,NODE-3,RECOVERED,was DOWN for 3.023s
+1795953740.1704,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953740.1743,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953741.1679,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953741.175,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953744.1675,NODE-4,RECOVERED,was DOWN for 2.993s
+1795953744.172,NODE-3,RECOVERED,was DOWN for 3.004s
+1795953751.6717,NODE-5,SUSPECTED,ConnectionRefusedError: [Errno 111] Connection refused
+1795953752.6725,NODE-5,DOWN,3 missed probes: ConnectionRefusedError: [Errno 111] Connection refused
+1795953753.671,NODE-5,RECOVERED,was DOWN for 0.998s
+1795953763.1753,NODE-5,SUSPECTED,ConnectionRefusedError: [Errno 111] Connection refused
+1795953767.6341,NODE-5,RECOVERED,was SUSPECT for 4.459s
+1795953964.6634,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953964.6798,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953965.161,NODE-3,RECOVERED,was SUSPECT for 0.498s
+1795953965.1688,NODE-4,RECOVERED,was SUSPECT for 0.489s
+1795953965.1746,NODE-6,SUSPECTED,ConnectionError: No response received
+1795953965.6602,NODE-6,RECOVERED,was SUSPECT for 0.486s
+1795953969.6625,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953970.1618,NODE-4,RECOVERED,was SUSPECT for 0.499s
+1795953970.1651,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953970.6679,NODE-3,RECOVERED,was SUSPECT for 0.503s

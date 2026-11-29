@@ -22,7 +22,7 @@ from transparency import gateway as G
 # ----------------------------------------------------------------------------- naming
 class NamingStoreTests(unittest.TestCase):
     def setUp(self):
-        self.tmp = tempfile.TemporaryDirectory()
+        self.tmp = tempfile.TemporaryDirectory(ignore_cleanup_errors=True)
         self.store = NamingStore(str(Path(self.tmp.name) / "n.db"))
 
     def tearDown(self):
@@ -142,7 +142,7 @@ class ResolverTests(unittest.TestCase):
 # ----------------------------------------------------------------------------- accounts
 class AccountStoreTests(unittest.TestCase):
     def setUp(self):
-        self.tmp = tempfile.TemporaryDirectory()
+        self.tmp = tempfile.TemporaryDirectory(ignore_cleanup_errors=True)
         self.a = AccountStore(str(Path(self.tmp.name) / "a.db"))
 
     def tearDown(self):
@@ -246,7 +246,7 @@ class FakeAdmin:
 
 class GatewayTests(unittest.TestCase):
     def setUp(self):
-        self.tmp = tempfile.TemporaryDirectory()
+        self.tmp = tempfile.TemporaryDirectory(ignore_cleanup_errors=True)
         self.cluster = FakeCluster(self.tmp.name)
         self.records = {"acct.C000": {"name": "acct.C000", "kind": "partition", "locations": ["NODE-3", "NODE-4"], "epoch": 1}}
         for n in ("NODE-3", "NODE-4"):
@@ -377,7 +377,7 @@ class ProcessRuntimeTests(unittest.TestCase):
 
 class SchedulerTests(unittest.TestCase):
     def setUp(self):
-        self.tmp = tempfile.TemporaryDirectory()
+        self.tmp = tempfile.TemporaryDirectory(ignore_cleanup_errors=True)
         self.pm = ProcessManager(detector=None, db_path=str(Path(self.tmp.name) / "p.db"), resolver_mode="central")
         self.pm.running = False
         self.pm.nodes = ["NODE-3", "NODE-4", "NODE-5", "NODE-6"]

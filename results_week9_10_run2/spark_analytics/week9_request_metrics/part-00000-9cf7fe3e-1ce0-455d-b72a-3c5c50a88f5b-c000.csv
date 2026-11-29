@@ -1,0 +1,14 @@
+experiment,variant,requests,errors,error_pct,mean_latency_ms,p50_latency_ms,p95_latency_ms,p99_latency_ms,max_latency_ms
+failure,direct,1388,216,15.56,38.459,31.642,83.865,135.791,184.42
+failure,transparent,725,0,0.0,88.414,52.703,120.788,1525.981,4034.715
+migration,direct,1105,756,68.42,54.316,44.472,108.032,260.836,275.333
+migration,transparent,938,0,0.0,51.078,45.19,95.654,175.705,262.264
+overhead,read:direct,764,0,0.0,41.652,36.442,85.756,113.33,149.623
+overhead,read:gateway_R1,504,0,0.0,63.651,56.158,124.631,266.247,355.811
+overhead,read:gateway_R2,603,0,0.0,52.909,47.046,103.273,140.81,163.605
+overhead,read:gateway_R3,379,0,0.0,84.429,68.038,178.226,369.772,409.612
+overhead,write:direct,703,0,0.0,45.273,39.323,94.584,143.6,181.619
+overhead,write:gateway_R1,450,0,0.0,70.215,58.142,161.594,228.918,277.516
+overhead,write:gateway_R2,354,0,0.0,89.844,79.756,198.645,261.442,388.834
+overhead,write:gateway_R3,242,0,0.0,132.23,105.029,392.211,526.984,751.731
+replication,transparent,1639,0,0.0,77.65,61.636,180.808,319.508,525.722

@@ -23,7 +23,7 @@ tx_participant = RatingTransactionParticipant(engine, os.getenv("RATING_DB_PATH"
 clock   = LamportClock(NODE_ID)
 faults  = FaultState(NODE_ID)       # Week 7 fault injection
 capacity = ServiceCapacity()        # Week 8 emulated service slots
-extensions = NodeExtensions(NODE_ID, capacity)   # Weeks 9-10: accounts, ownership, processes
+extensions = NodeExtensions(NODE_ID, capacity, faults)   # Weeks 9-10: accounts, ownership, processes
 elector = None
 coord   = None
 

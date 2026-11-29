@@ -27,6 +27,7 @@ PROCESS_MAP = {
     "NS-ROOT": ("naming/name_server.py", {"NS_NAME": "NS-ROOT"}),
     "NS-ACCT": ("naming/name_server.py", {"NS_NAME": "NS-ACCT"}),
     "NS-SVC": ("naming/name_server.py", {"NS_NAME": "NS-SVC"}),
+    "NAMENODE": ("dfs/namenode_main.py", {}),
     "LEDGER-2": ("transactions/ledger_node.py",
                  {"LEDGER_PORT": "5008", "LEDGER_NODE_ID": "LEDGER-2",
                   "LEDGER_DB_PATH": "data/ledger_replica_transactions.db"}),
@@ -68,7 +69,7 @@ def main():
 
     procs = {}
     print("=" * 60)
-    print("DISTRIBUTED TELECOM BILLING - ASSIGNMENT 3 / WEEKS 5 TO 10")
+    print("DISTRIBUTED TELECOM BILLING - ASSIGNMENT 3 / WEEKS 5 TO 12")
     print("=" * 60)
 
     print("\n[0/4] Name servers (central, root, acct zone, svc zone)")
@@ -83,6 +84,8 @@ def main():
     print("\n[2/4] Rating nodes (leader election enabled)")
     for n in ACTIVE_RATING_NODES:
         procs[n] = start(n); time.sleep(0.4)
+    print("\n[2b/4] NameNode (distributed file system metadata, Week 12)")
+    procs["NAMENODE"] = start("NAMENODE"); time.sleep(0.4)
     print("\n[3/4] Billing node + transaction coordinator + failure detector")
     procs["NODE-2"] = start("NODE-2"); time.sleep(0.8)
     print("\n[4/4] Python billing API (HTTP :8000)")
@@ -96,6 +99,7 @@ def main():
     print("  python experiments/week7_fault_tolerance.py")
     print("  python experiments/week8_system_models.py")
     print("  python experiments/week9_transparency.py | week10_naming_processes.py")
+    print("  python experiments/week11_rpc_dsm.py | week12_capstone.py")
     print("For container deployment, use: docker compose up --build -d")
     print("\nPress CTRL+C to terminate.")
 

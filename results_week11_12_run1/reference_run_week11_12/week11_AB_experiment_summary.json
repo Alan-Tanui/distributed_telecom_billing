@@ -1,0 +1,2478 @@
+{
+  "environment": {
+    "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "cpu_count": 1,
+    "memory": "4087660 kB",
+    "in_docker": false,
+    "date": "2026-11-28 03:52:21",
+    "network": "loopback 127.0.0.1 (bandwidth/latency emulated where stated)",
+    "git_or_zip": "see REPRODUCIBILITY.md",
+    "args": {
+      "parts": "A,B",
+      "calls": 300,
+      "window": 1.5,
+      "semantic_calls": 300,
+      "writes": 25,
+      "write_gap": 0.12,
+      "lease": 0.6,
+      "increments": 60,
+      "seed": 42,
+      "tag": "_AB",
+      "quick": false
+    }
+  },
+  "summary": [
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 64,
+      "metric": "p50_ms",
+      "value": 0.0825,
+      "value_num": 0.0825,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 64,
+      "metric": "p95_ms",
+      "value": 0.1807,
+      "value_num": 0.1807,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 64,
+      "metric": "jitter_ms",
+      "value": 0.0404,
+      "value_num": 0.0404,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 64,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.0667,
+      "value_num": 0.0667,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 64,
+      "metric": "p50_ms",
+      "value": 0.1046,
+      "value_num": 0.1046,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 64,
+      "metric": "p95_ms",
+      "value": 0.1817,
+      "value_num": 0.1817,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 64,
+      "metric": "jitter_ms",
+      "value": 0.0319,
+      "value_num": 0.0319,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 64,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.1,
+      "value_num": 0.1,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 64,
+      "metric": "p50_ms",
+      "value": 0.0331,
+      "value_num": 0.0331,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 64,
+      "metric": "p95_ms",
+      "value": 0.0529,
+      "value_num": 0.0529,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 64,
+      "metric": "jitter_ms",
+      "value": 0.0054,
+      "value_num": 0.0054,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 64,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 64,
+      "metric": "p50_ms",
+      "value": 0.0304,
+      "value_num": 0.0304,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 64,
+      "metric": "p95_ms",
+      "value": 0.0423,
+      "value_num": 0.0423,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 64,
+      "metric": "jitter_ms",
+      "value": 0.0026,
+      "value_num": 0.0026,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 64,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.0333,
+      "value_num": 0.0333,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 64,
+      "metric": "p50_ms",
+      "value": 0.0356,
+      "value_num": 0.0356,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 64,
+      "metric": "p95_ms",
+      "value": 0.0495,
+      "value_num": 0.0495,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 64,
+      "metric": "jitter_ms",
+      "value": 0.0033,
+      "value_num": 0.0033,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 64,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 64,
+      "metric": "p50_ms",
+      "value": 0.1204,
+      "value_num": 0.1204,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 64,
+      "metric": "p95_ms",
+      "value": 0.1564,
+      "value_num": 0.1564,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 64,
+      "metric": "jitter_ms",
+      "value": 0.0178,
+      "value_num": 0.0178,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 64,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.0667,
+      "value_num": 0.0667,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_new_connection",
+      "series": "rest_new_connection",
+      "param_num": 64,
+      "metric": "p50_ms",
+      "value": 0.3247,
+      "value_num": 0.3247,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_new_connection",
+      "series": "rest_new_connection",
+      "param_num": 64,
+      "metric": "p95_ms",
+      "value": 0.4317,
+      "value_num": 0.4317,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_new_connection",
+      "series": "rest_new_connection",
+      "param_num": 64,
+      "metric": "jitter_ms",
+      "value": 0.0567,
+      "value_num": 0.0567,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_new_connection",
+      "series": "rest_new_connection",
+      "param_num": 64,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.1667,
+      "value_num": 0.1667,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 1024,
+      "metric": "p50_ms",
+      "value": 0.083,
+      "value_num": 0.083,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 1024,
+      "metric": "p95_ms",
+      "value": 0.1548,
+      "value_num": 0.1548,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 1024,
+      "metric": "jitter_ms",
+      "value": 0.028,
+      "value_num": 0.028,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 1024,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.0667,
+      "value_num": 0.0667,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 1024,
+      "metric": "p50_ms",
+      "value": 0.1155,
+      "value_num": 0.1155,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 1024,
+      "metric": "p95_ms",
+      "value": 0.1925,
+      "value_num": 0.1925,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 1024,
+      "metric": "jitter_ms",
+      "value": 0.0386,
+      "value_num": 0.0386,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 1024,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.1,
+      "value_num": 0.1,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 1024,
+      "metric": "p50_ms",
+      "value": 0.0387,
+      "value_num": 0.0387,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 1024,
+      "metric": "p95_ms",
+      "value": 0.0533,
+      "value_num": 0.0533,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 1024,
+      "metric": "jitter_ms",
+      "value": 0.0037,
+      "value_num": 0.0037,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 1024,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 1024,
+      "metric": "p50_ms",
+      "value": 0.0353,
+      "value_num": 0.0353,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 1024,
+      "metric": "p95_ms",
+      "value": 0.0494,
+      "value_num": 0.0494,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 1024,
+      "metric": "jitter_ms",
+      "value": 0.0035,
+      "value_num": 0.0035,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 1024,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.0333,
+      "value_num": 0.0333,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 1024,
+      "metric": "p50_ms",
+      "value": 0.0417,
+      "value_num": 0.0417,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 1024,
+      "metric": "p95_ms",
+      "value": 0.062,
+      "value_num": 0.062,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 1024,
+      "metric": "jitter_ms",
+      "value": 0.0034,
+      "value_num": 0.0034,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 1024,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 1024,
+      "metric": "p50_ms",
+      "value": 0.1264,
+      "value_num": 0.1264,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 1024,
+      "metric": "p95_ms",
+      "value": 0.1626,
+      "value_num": 0.1626,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 1024,
+      "metric": "jitter_ms",
+      "value": 0.0148,
+      "value_num": 0.0148,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 1024,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.0667,
+      "value_num": 0.0667,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_new_connection",
+      "series": "rest_new_connection",
+      "param_num": 1024,
+      "metric": "p50_ms",
+      "value": 0.341,
+      "value_num": 0.341,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_new_connection",
+      "series": "rest_new_connection",
+      "param_num": 1024,
+      "metric": "p95_ms",
+      "value": 0.4401,
+      "value_num": 0.4401,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_new_connection",
+      "series": "rest_new_connection",
+      "param_num": 1024,
+      "metric": "jitter_ms",
+      "value": 0.0683,
+      "value_num": 0.0683,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_new_connection",
+      "series": "rest_new_connection",
+      "param_num": 1024,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.1667,
+      "value_num": 0.1667,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 16384,
+      "metric": "p50_ms",
+      "value": 0.1685,
+      "value_num": 0.1685,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 16384,
+      "metric": "p95_ms",
+      "value": 0.2437,
+      "value_num": 0.2437,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 16384,
+      "metric": "jitter_ms",
+      "value": 0.0305,
+      "value_num": 0.0305,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 16384,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.1,
+      "value_num": 0.1,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 16384,
+      "metric": "p50_ms",
+      "value": 0.2006,
+      "value_num": 0.2006,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 16384,
+      "metric": "p95_ms",
+      "value": 0.2988,
+      "value_num": 0.2988,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 16384,
+      "metric": "jitter_ms",
+      "value": 0.0515,
+      "value_num": 0.0515,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 16384,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.1667,
+      "value_num": 0.1667,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 16384,
+      "metric": "p50_ms",
+      "value": 0.098,
+      "value_num": 0.098,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 16384,
+      "metric": "p95_ms",
+      "value": 0.1274,
+      "value_num": 0.1274,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 16384,
+      "metric": "jitter_ms",
+      "value": 0.0087,
+      "value_num": 0.0087,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 16384,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.0333,
+      "value_num": 0.0333,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 16384,
+      "metric": "p50_ms",
+      "value": 0.0419,
+      "value_num": 0.0419,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 16384,
+      "metric": "p95_ms",
+      "value": 0.0662,
+      "value_num": 0.0662,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 16384,
+      "metric": "jitter_ms",
+      "value": 0.0038,
+      "value_num": 0.0038,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 16384,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.0333,
+      "value_num": 0.0333,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 16384,
+      "metric": "p50_ms",
+      "value": 0.101,
+      "value_num": 0.101,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 16384,
+      "metric": "p95_ms",
+      "value": 0.1304,
+      "value_num": 0.1304,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 16384,
+      "metric": "jitter_ms",
+      "value": 0.0082,
+      "value_num": 0.0082,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 16384,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.0667,
+      "value_num": 0.0667,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 16384,
+      "metric": "p50_ms",
+      "value": 0.1873,
+      "value_num": 0.1873,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 16384,
+      "metric": "p95_ms",
+      "value": 0.2312,
+      "value_num": 0.2312,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 16384,
+      "metric": "jitter_ms",
+      "value": 0.0212,
+      "value_num": 0.0212,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 16384,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.1,
+      "value_num": 0.1,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_new_connection",
+      "series": "rest_new_connection",
+      "param_num": 16384,
+      "metric": "p50_ms",
+      "value": 0.4414,
+      "value_num": 0.4414,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_new_connection",
+      "series": "rest_new_connection",
+      "param_num": 16384,
+      "metric": "p95_ms",
+      "value": 0.5302,
+      "value_num": 0.5302,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_new_connection",
+      "series": "rest_new_connection",
+      "param_num": 16384,
+      "metric": "jitter_ms",
+      "value": 0.0661,
+      "value_num": 0.0661,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_new_connection",
+      "series": "rest_new_connection",
+      "param_num": 16384,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.2667,
+      "value_num": 0.2667,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 131072,
+      "metric": "p50_ms",
+      "value": 1.1816,
+      "value_num": 1.1816,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 131072,
+      "metric": "p95_ms",
+      "value": 1.6086,
+      "value_num": 1.6086,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 131072,
+      "metric": "jitter_ms",
+      "value": 0.1084,
+      "value_num": 0.1084,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 131072,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.6333,
+      "value_num": 0.6333,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 131072,
+      "metric": "p50_ms",
+      "value": 1.1973,
+      "value_num": 1.1973,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 131072,
+      "metric": "p95_ms",
+      "value": 1.3871,
+      "value_num": 1.3871,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 131072,
+      "metric": "jitter_ms",
+      "value": 0.1338,
+      "value_num": 0.1338,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 131072,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.6333,
+      "value_num": 0.6333,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 131072,
+      "metric": "p50_ms",
+      "value": 0.9015,
+      "value_num": 0.9015,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 131072,
+      "metric": "p95_ms",
+      "value": 1.0829,
+      "value_num": 1.0829,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 131072,
+      "metric": "jitter_ms",
+      "value": 0.1107,
+      "value_num": 0.1107,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 131072,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.4,
+      "value_num": 0.4,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 131072,
+      "metric": "p50_ms",
+      "value": 0.229,
+      "value_num": 0.229,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 131072,
+      "metric": "p95_ms",
+      "value": 0.301,
+      "value_num": 0.301,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 131072,
+      "metric": "jitter_ms",
+      "value": 0.0423,
+      "value_num": 0.0423,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 131072,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.0667,
+      "value_num": 0.0667,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 131072,
+      "metric": "p50_ms",
+      "value": 0.8484,
+      "value_num": 0.8484,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 131072,
+      "metric": "p95_ms",
+      "value": 0.9431,
+      "value_num": 0.9431,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 131072,
+      "metric": "jitter_ms",
+      "value": 0.0595,
+      "value_num": 0.0595,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 131072,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.3667,
+      "value_num": 0.3667,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 131072,
+      "metric": "p50_ms",
+      "value": 0.7965,
+      "value_num": 0.7965,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 131072,
+      "metric": "p95_ms",
+      "value": 0.8831,
+      "value_num": 0.8831,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 131072,
+      "metric": "jitter_ms",
+      "value": 0.0626,
+      "value_num": 0.0626,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 131072,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.3667,
+      "value_num": 0.3667,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_new_connection",
+      "series": "rest_new_connection",
+      "param_num": 131072,
+      "metric": "p50_ms",
+      "value": 1.0412,
+      "value_num": 1.0412,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_new_connection",
+      "series": "rest_new_connection",
+      "param_num": 131072,
+      "metric": "p95_ms",
+      "value": 1.1677,
+      "value_num": 1.1677,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_new_connection",
+      "series": "rest_new_connection",
+      "param_num": 131072,
+      "metric": "jitter_ms",
+      "value": 0.0779,
+      "value_num": 0.0779,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A1_latency_vs_size",
+      "variant": "rest_new_connection",
+      "series": "rest_new_connection",
+      "param_num": 131072,
+      "metric": "server_cpu_ms_per_call",
+      "value": 0.5333,
+      "value_num": 0.5333,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A2_bytes_payload",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 1024,
+      "metric": "p50_ms",
+      "value": 0.0445,
+      "value_num": 0.0445,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A2_bytes_payload",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 1024,
+      "metric": "wire_bytes_per_call",
+      "value": 2487.0,
+      "value_num": 2487.0,
+      "unit": "B"
+    },
+    {
+      "experiment": "A2_bytes_payload",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 1024,
+      "metric": "p50_ms",
+      "value": 0.0348,
+      "value_num": 0.0348,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A2_bytes_payload",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 1024,
+      "metric": "wire_bytes_per_call",
+      "value": 2127.0,
+      "value_num": 2127.0,
+      "unit": "B"
+    },
+    {
+      "experiment": "A2_bytes_payload",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 1024,
+      "metric": "p50_ms",
+      "value": 0.0386,
+      "value_num": 0.0386,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A2_bytes_payload",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 1024,
+      "metric": "wire_bytes_per_call",
+      "value": 2127.0,
+      "value_num": 2127.0,
+      "unit": "B"
+    },
+    {
+      "experiment": "A2_bytes_payload",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 65536,
+      "metric": "p50_ms",
+      "value": 0.4806,
+      "value_num": 0.4806,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A2_bytes_payload",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 65536,
+      "metric": "wire_bytes_per_call",
+      "value": 153016.0,
+      "value_num": 153016.0,
+      "unit": "B"
+    },
+    {
+      "experiment": "A2_bytes_payload",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 65536,
+      "metric": "p50_ms",
+      "value": 0.0617,
+      "value_num": 0.0617,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A2_bytes_payload",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 65536,
+      "metric": "wire_bytes_per_call",
+      "value": 131153.0,
+      "value_num": 131153.0,
+      "unit": "B"
+    },
+    {
+      "experiment": "A2_bytes_payload",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 65536,
+      "metric": "p50_ms",
+      "value": 0.0648,
+      "value_num": 0.0648,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A2_bytes_payload",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 65536,
+      "metric": "wire_bytes_per_call",
+      "value": 131153.0,
+      "value_num": 131153.0,
+      "unit": "B"
+    },
+    {
+      "experiment": "A2_bytes_payload",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 262144,
+      "metric": "p50_ms",
+      "value": 2.1352,
+      "value_num": 2.1352,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A2_bytes_payload",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 262144,
+      "metric": "wire_bytes_per_call",
+      "value": 611768.0,
+      "value_num": 611768.0,
+      "unit": "B"
+    },
+    {
+      "experiment": "A2_bytes_payload",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 262144,
+      "metric": "p50_ms",
+      "value": 0.3857,
+      "value_num": 0.3857,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A2_bytes_payload",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 262144,
+      "metric": "wire_bytes_per_call",
+      "value": 524369.0,
+      "value_num": 524369.0,
+      "unit": "B"
+    },
+    {
+      "experiment": "A2_bytes_payload",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 262144,
+      "metric": "p50_ms",
+      "value": 0.3974,
+      "value_num": 0.3974,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A2_bytes_payload",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 262144,
+      "metric": "wire_bytes_per_call",
+      "value": 524369.0,
+      "value_num": 524369.0,
+      "unit": "B"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 1,
+      "metric": "ops_per_s",
+      "value": 11834.6667,
+      "value_num": 11834.6667,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 1,
+      "metric": "p95_ms",
+      "value": 0.1371,
+      "value_num": 0.1371,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 1,
+      "metric": "ops_per_s",
+      "value": 8401.3333,
+      "value_num": 8401.3333,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 1,
+      "metric": "p95_ms",
+      "value": 0.1841,
+      "value_num": 0.1841,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 1,
+      "metric": "ops_per_s",
+      "value": 25788.0,
+      "value_num": 25788.0,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 1,
+      "metric": "p95_ms",
+      "value": 0.0542,
+      "value_num": 0.0542,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 1,
+      "metric": "ops_per_s",
+      "value": 26726.0,
+      "value_num": 26726.0,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 1,
+      "metric": "p95_ms",
+      "value": 0.0514,
+      "value_num": 0.0514,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 1,
+      "metric": "ops_per_s",
+      "value": 23784.6667,
+      "value_num": 23784.6667,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 1,
+      "metric": "p95_ms",
+      "value": 0.0604,
+      "value_num": 0.0604,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 1,
+      "metric": "ops_per_s",
+      "value": 8046.6667,
+      "value_num": 8046.6667,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 1,
+      "metric": "p95_ms",
+      "value": 0.152,
+      "value_num": 0.152,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_bin_batch10",
+      "series": "rpc_persistent_bin_batch10",
+      "param_num": 1,
+      "metric": "ops_per_s",
+      "value": 61213.3333,
+      "value_num": 61213.3333,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 2,
+      "metric": "ops_per_s",
+      "value": 11818.6667,
+      "value_num": 11818.6667,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 2,
+      "metric": "p95_ms",
+      "value": 0.2851,
+      "value_num": 0.2851,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 2,
+      "metric": "ops_per_s",
+      "value": 8018.6667,
+      "value_num": 8018.6667,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 2,
+      "metric": "p95_ms",
+      "value": 0.4518,
+      "value_num": 0.4518,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 2,
+      "metric": "ops_per_s",
+      "value": 26881.3333,
+      "value_num": 26881.3333,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 2,
+      "metric": "p95_ms",
+      "value": 0.1217,
+      "value_num": 0.1217,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 2,
+      "metric": "ops_per_s",
+      "value": 26335.3333,
+      "value_num": 26335.3333,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 2,
+      "metric": "p95_ms",
+      "value": 0.1255,
+      "value_num": 0.1255,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 2,
+      "metric": "ops_per_s",
+      "value": 20156.6667,
+      "value_num": 20156.6667,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 2,
+      "metric": "p95_ms",
+      "value": 0.1731,
+      "value_num": 0.1731,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 2,
+      "metric": "ops_per_s",
+      "value": 7930.6667,
+      "value_num": 7930.6667,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 2,
+      "metric": "p95_ms",
+      "value": 0.3764,
+      "value_num": 0.3764,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_bin_batch10",
+      "series": "rpc_persistent_bin_batch10",
+      "param_num": 2,
+      "metric": "ops_per_s",
+      "value": 60640.0,
+      "value_num": 60640.0,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 4,
+      "metric": "ops_per_s",
+      "value": 11364.6667,
+      "value_num": 11364.6667,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 4,
+      "metric": "p95_ms",
+      "value": 0.5142,
+      "value_num": 0.5142,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 4,
+      "metric": "ops_per_s",
+      "value": 8814.0,
+      "value_num": 8814.0,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 4,
+      "metric": "p95_ms",
+      "value": 0.6498,
+      "value_num": 0.6498,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 4,
+      "metric": "ops_per_s",
+      "value": 25716.0,
+      "value_num": 25716.0,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 4,
+      "metric": "p95_ms",
+      "value": 0.2776,
+      "value_num": 0.2776,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 4,
+      "metric": "ops_per_s",
+      "value": 27628.0,
+      "value_num": 27628.0,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 4,
+      "metric": "p95_ms",
+      "value": 0.2473,
+      "value_num": 0.2473,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 4,
+      "metric": "ops_per_s",
+      "value": 24557.3333,
+      "value_num": 24557.3333,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 4,
+      "metric": "p95_ms",
+      "value": 0.2722,
+      "value_num": 0.2722,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 4,
+      "metric": "ops_per_s",
+      "value": 7826.6667,
+      "value_num": 7826.6667,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 4,
+      "metric": "p95_ms",
+      "value": 0.8672,
+      "value_num": 0.8672,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_bin_batch10",
+      "series": "rpc_persistent_bin_batch10",
+      "param_num": 4,
+      "metric": "ops_per_s",
+      "value": 56546.6667,
+      "value_num": 56546.6667,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 8,
+      "metric": "ops_per_s",
+      "value": 11967.3333,
+      "value_num": 11967.3333,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 8,
+      "metric": "p95_ms",
+      "value": 0.8796,
+      "value_num": 0.8796,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 8,
+      "metric": "ops_per_s",
+      "value": 7750.0,
+      "value_num": 7750.0,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 8,
+      "metric": "p95_ms",
+      "value": 1.4804,
+      "value_num": 1.4804,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 8,
+      "metric": "ops_per_s",
+      "value": 26770.0,
+      "value_num": 26770.0,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 8,
+      "metric": "p95_ms",
+      "value": 0.4801,
+      "value_num": 0.4801,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 8,
+      "metric": "ops_per_s",
+      "value": 28327.3333,
+      "value_num": 28327.3333,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 8,
+      "metric": "p95_ms",
+      "value": 0.4411,
+      "value_num": 0.4411,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 8,
+      "metric": "ops_per_s",
+      "value": 25015.3333,
+      "value_num": 25015.3333,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 8,
+      "metric": "p95_ms",
+      "value": 0.4952,
+      "value_num": 0.4952,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 8,
+      "metric": "ops_per_s",
+      "value": 8089.3333,
+      "value_num": 8089.3333,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 8,
+      "metric": "p95_ms",
+      "value": 1.6159,
+      "value_num": 1.6159,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_bin_batch10",
+      "series": "rpc_persistent_bin_batch10",
+      "param_num": 8,
+      "metric": "ops_per_s",
+      "value": 61153.3333,
+      "value_num": 61153.3333,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 16,
+      "metric": "ops_per_s",
+      "value": 11507.3333,
+      "value_num": 11507.3333,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "legacy_line_json",
+      "series": "legacy_line_json",
+      "param_num": 16,
+      "metric": "p95_ms",
+      "value": 1.68,
+      "value_num": 1.68,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 16,
+      "metric": "ops_per_s",
+      "value": 7912.6667,
+      "value_num": 7912.6667,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_percall_json",
+      "series": "rpc_percall_json",
+      "param_num": 16,
+      "metric": "p95_ms",
+      "value": 2.3456,
+      "value_num": 2.3456,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 16,
+      "metric": "ops_per_s",
+      "value": 20318.6667,
+      "value_num": 20318.6667,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_json",
+      "series": "rpc_persistent_json",
+      "param_num": 16,
+      "metric": "p95_ms",
+      "value": 0.7076,
+      "value_num": 0.7076,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 16,
+      "metric": "ops_per_s",
+      "value": 21520.6667,
+      "value_num": 21520.6667,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_bin",
+      "series": "rpc_persistent_bin",
+      "param_num": 16,
+      "metric": "p95_ms",
+      "value": 0.6523,
+      "value_num": 0.6523,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 16,
+      "metric": "ops_per_s",
+      "value": 18695.3333,
+      "value_num": 18695.3333,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_auto",
+      "series": "rpc_persistent_auto",
+      "param_num": 16,
+      "metric": "p95_ms",
+      "value": 0.7527,
+      "value_num": 0.7527,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 16,
+      "metric": "ops_per_s",
+      "value": 7657.3333,
+      "value_num": 7657.3333,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rest_keepalive",
+      "series": "rest_keepalive",
+      "param_num": 16,
+      "metric": "p95_ms",
+      "value": 3.3477,
+      "value_num": 3.3477,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A3_throughput",
+      "variant": "rpc_persistent_bin_batch10",
+      "series": "rpc_persistent_bin_batch10",
+      "param_num": 16,
+      "metric": "ops_per_s",
+      "value": 57353.3333,
+      "value_num": 57353.3333,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "A4_marshalling",
+      "variant": "rate_request/json",
+      "series": "json",
+      "param_num": "rate_request",
+      "metric": "encoded_bytes",
+      "value": 69,
+      "value_num": 69.0,
+      "unit": "B"
+    },
+    {
+      "experiment": "A4_marshalling",
+      "variant": "rate_request/json",
+      "series": "json",
+      "param_num": "rate_request",
+      "metric": "encode_decode_us",
+      "value": 4.6616,
+      "value_num": 4.6616,
+      "unit": "us"
+    },
+    {
+      "experiment": "A4_marshalling",
+      "variant": "rate_request/bin",
+      "series": "bin",
+      "param_num": "rate_request",
+      "metric": "encoded_bytes",
+      "value": 65,
+      "value_num": 65.0,
+      "unit": "B"
+    },
+    {
+      "experiment": "A4_marshalling",
+      "variant": "rate_request/bin",
+      "series": "bin",
+      "param_num": "rate_request",
+      "metric": "encode_decode_us",
+      "value": 8.0672,
+      "value_num": 8.0672,
+      "unit": "us"
+    },
+    {
+      "experiment": "A4_marshalling",
+      "variant": "cdr_batch_100/json",
+      "series": "json",
+      "param_num": "cdr_batch_100",
+      "metric": "encoded_bytes",
+      "value": 9091,
+      "value_num": 9091.0,
+      "unit": "B"
+    },
+    {
+      "experiment": "A4_marshalling",
+      "variant": "cdr_batch_100/json",
+      "series": "json",
+      "param_num": "cdr_batch_100",
+      "metric": "encode_decode_us",
+      "value": 163.1359,
+      "value_num": 163.1359,
+      "unit": "us"
+    },
+    {
+      "experiment": "A4_marshalling",
+      "variant": "cdr_batch_100/bin",
+      "series": "bin",
+      "param_num": "cdr_batch_100",
+      "metric": "encoded_bytes",
+      "value": 7792,
+      "value_num": 7792.0,
+      "unit": "B"
+    },
+    {
+      "experiment": "A4_marshalling",
+      "variant": "cdr_batch_100/bin",
+      "series": "bin",
+      "param_num": "cdr_batch_100",
+      "metric": "encode_decode_us",
+      "value": 1039.9493,
+      "value_num": 1039.9493,
+      "unit": "us"
+    },
+    {
+      "experiment": "A4_marshalling",
+      "variant": "block_64KB/json",
+      "series": "json",
+      "param_num": "block_64KB",
+      "metric": "encoded_bytes",
+      "value": 87399,
+      "value_num": 87399.0,
+      "unit": "B"
+    },
+    {
+      "experiment": "A4_marshalling",
+      "variant": "block_64KB/json",
+      "series": "json",
+      "param_num": "block_64KB",
+      "metric": "encode_decode_us",
+      "value": 351.2156,
+      "value_num": 351.2156,
+      "unit": "us"
+    },
+    {
+      "experiment": "A4_marshalling",
+      "variant": "block_64KB/bin",
+      "series": "bin",
+      "param_num": "block_64KB",
+      "metric": "encoded_bytes",
+      "value": 65545,
+      "value_num": 65545.0,
+      "unit": "B"
+    },
+    {
+      "experiment": "A4_marshalling",
+      "variant": "block_64KB/bin",
+      "series": "bin",
+      "param_num": "block_64KB",
+      "metric": "encode_decode_us",
+      "value": 6.7401,
+      "value_num": 6.7401,
+      "unit": "us"
+    },
+    {
+      "experiment": "A5_stub_overhead",
+      "variant": "stub",
+      "series": "stub",
+      "param_num": "",
+      "metric": "p50_ms",
+      "value": 0.0322,
+      "value_num": 0.0322,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A5_stub_overhead",
+      "variant": "raw_call",
+      "series": "raw_call",
+      "param_num": "",
+      "metric": "p50_ms",
+      "value": 0.0307,
+      "value_num": 0.0307,
+      "unit": "ms"
+    },
+    {
+      "experiment": "A5_stub_overhead",
+      "variant": "server",
+      "series": "server",
+      "param_num": "",
+      "metric": "rss_mb",
+      "value": 24.2891,
+      "value_num": 24.2891,
+      "unit": "MB"
+    },
+    {
+      "experiment": "A5_stub_overhead",
+      "variant": "server",
+      "series": "server",
+      "param_num": "",
+      "metric": "connections_accepted",
+      "value": 75237,
+      "value_num": 75237.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B1_semantics_cost",
+      "variant": "alo",
+      "series": "alo",
+      "param_num": "",
+      "metric": "p50_ms_no_loss",
+      "value": 0.0324,
+      "value_num": 0.0324,
+      "unit": "ms"
+    },
+    {
+      "experiment": "B1_semantics_cost",
+      "variant": "amo",
+      "series": "amo",
+      "param_num": "",
+      "metric": "p50_ms_no_loss",
+      "value": 0.0366,
+      "value_num": 0.0366,
+      "unit": "ms"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "maybe (no retry)",
+      "series": "maybe (no retry)",
+      "param_num": "",
+      "metric": "expected_value",
+      "value": 300,
+      "value_num": 300.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "maybe (no retry)",
+      "series": "maybe (no retry)",
+      "param_num": "",
+      "metric": "final_value",
+      "value": 258,
+      "value_num": 258.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "maybe (no retry)",
+      "series": "maybe (no retry)",
+      "param_num": "",
+      "metric": "error_vs_expected",
+      "value": -42,
+      "value_num": -42.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "maybe (no retry)",
+      "series": "maybe (no retry)",
+      "param_num": "",
+      "metric": "calls_failed_to_caller",
+      "value": 87,
+      "value_num": 87.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "maybe (no retry)",
+      "series": "maybe (no retry)",
+      "param_num": "",
+      "metric": "client_retries",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "maybe (no retry)",
+      "series": "maybe (no retry)",
+      "param_num": "",
+      "metric": "server_executions",
+      "value": 261,
+      "value_num": 261.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "maybe (no retry)",
+      "series": "maybe (no retry)",
+      "param_num": "",
+      "metric": "dedupe_hits",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "maybe (no retry)",
+      "series": "maybe (no retry)",
+      "param_num": "",
+      "metric": "dedupe_table_entries",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_least_once + retry",
+      "series": "at_least_once + retry",
+      "param_num": "",
+      "metric": "expected_value",
+      "value": 300,
+      "value_num": 300.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_least_once + retry",
+      "series": "at_least_once + retry",
+      "param_num": "",
+      "metric": "final_value",
+      "value": 379,
+      "value_num": 379.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_least_once + retry",
+      "series": "at_least_once + retry",
+      "param_num": "",
+      "metric": "error_vs_expected",
+      "value": 79,
+      "value_num": 79.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_least_once + retry",
+      "series": "at_least_once + retry",
+      "param_num": "",
+      "metric": "calls_failed_to_caller",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_least_once + retry",
+      "series": "at_least_once + retry",
+      "param_num": "",
+      "metric": "client_retries",
+      "value": 124,
+      "value_num": 124.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_least_once + retry",
+      "series": "at_least_once + retry",
+      "param_num": "",
+      "metric": "server_executions",
+      "value": 382,
+      "value_num": 382.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_least_once + retry",
+      "series": "at_least_once + retry",
+      "param_num": "",
+      "metric": "dedupe_hits",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_least_once + retry",
+      "series": "at_least_once + retry",
+      "param_num": "",
+      "metric": "dedupe_table_entries",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_most_once + retry",
+      "series": "at_most_once + retry",
+      "param_num": "",
+      "metric": "expected_value",
+      "value": 300,
+      "value_num": 300.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_most_once + retry",
+      "series": "at_most_once + retry",
+      "param_num": "",
+      "metric": "final_value",
+      "value": 300,
+      "value_num": 300.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_most_once + retry",
+      "series": "at_most_once + retry",
+      "param_num": "",
+      "metric": "error_vs_expected",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_most_once + retry",
+      "series": "at_most_once + retry",
+      "param_num": "",
+      "metric": "calls_failed_to_caller",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_most_once + retry",
+      "series": "at_most_once + retry",
+      "param_num": "",
+      "metric": "client_retries",
+      "value": 103,
+      "value_num": 103.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_most_once + retry",
+      "series": "at_most_once + retry",
+      "param_num": "",
+      "metric": "server_executions",
+      "value": 303,
+      "value_num": 303.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_most_once + retry",
+      "series": "at_most_once + retry",
+      "param_num": "",
+      "metric": "dedupe_hits",
+      "value": 62,
+      "value_num": 62.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_most_once + retry",
+      "series": "at_most_once + retry",
+      "param_num": "",
+      "metric": "dedupe_table_entries",
+      "value": 300,
+      "value_num": 300.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_least_once + idempotent op",
+      "series": "at_least_once + idempotent op",
+      "param_num": "",
+      "metric": "expected_value",
+      "value": 300,
+      "value_num": 300.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_least_once + idempotent op",
+      "series": "at_least_once + idempotent op",
+      "param_num": "",
+      "metric": "final_value",
+      "value": 300,
+      "value_num": 300.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_least_once + idempotent op",
+      "series": "at_least_once + idempotent op",
+      "param_num": "",
+      "metric": "error_vs_expected",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_least_once + idempotent op",
+      "series": "at_least_once + idempotent op",
+      "param_num": "",
+      "metric": "calls_failed_to_caller",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_least_once + idempotent op",
+      "series": "at_least_once + idempotent op",
+      "param_num": "",
+      "metric": "client_retries",
+      "value": 116,
+      "value_num": 116.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_least_once + idempotent op",
+      "series": "at_least_once + idempotent op",
+      "param_num": "",
+      "metric": "server_executions",
+      "value": 381,
+      "value_num": 381.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_least_once + idempotent op",
+      "series": "at_least_once + idempotent op",
+      "param_num": "",
+      "metric": "dedupe_hits",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "B2_semantics_loss",
+      "variant": "at_least_once + idempotent op",
+      "series": "at_least_once + idempotent op",
+      "param_num": "",
+      "metric": "dedupe_table_entries",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    }
+  ],
+  "details": {}
+}

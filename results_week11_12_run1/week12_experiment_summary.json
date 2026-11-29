@@ -1,0 +1,2634 @@
+{
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.14.10",
+    "cpu_count": 4,
+    "memory": "",
+    "in_docker": false,
+    "date": "2026-11-29 14:55:10",
+    "network": "loopback 127.0.0.1 (bandwidth/latency emulated where stated)",
+    "git_or_zip": "see REPRODUCIBILITY.md",
+    "args": {
+      "parts": "D1,D2,D3",
+      "users": 6,
+      "window": 3.0,
+      "fail_window": 8.0,
+      "fault_s": 3.0,
+      "sweep_window": 2.0,
+      "bandwidth": 40.0,
+      "file_mb": 1,
+      "zone_files": 16,
+      "outage": 10.0,
+      "seed": 42,
+      "tag": "",
+      "factors": "",
+      "quick": true
+    }
+  },
+  "summary": [
+    {
+      "experiment": "D1_write_mode",
+      "variant": "pipeline_R=1",
+      "series": "pipeline",
+      "param_num": 1,
+      "metric": "write_MBps",
+      "value": 3.0376,
+      "value_num": 3.0376,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "pipeline_R=1",
+      "series": "pipeline",
+      "param_num": 1,
+      "metric": "read_MBps",
+      "value": 9.7734,
+      "value_num": 9.7734,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "pipeline_R=1",
+      "series": "pipeline",
+      "param_num": 1,
+      "metric": "link_Mbps",
+      "value": 40.0,
+      "value_num": 40.0,
+      "unit": "Mbps"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "fanout_R=1",
+      "series": "fanout",
+      "param_num": 1,
+      "metric": "write_MBps",
+      "value": 3.4829,
+      "value_num": 3.4829,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "fanout_R=1",
+      "series": "fanout",
+      "param_num": 1,
+      "metric": "read_MBps",
+      "value": 10.182,
+      "value_num": 10.182,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "fanout_R=1",
+      "series": "fanout",
+      "param_num": 1,
+      "metric": "link_Mbps",
+      "value": 40.0,
+      "value_num": 40.0,
+      "unit": "Mbps"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "pipeline_R=2",
+      "series": "pipeline",
+      "param_num": 2,
+      "metric": "write_MBps",
+      "value": 2.7379,
+      "value_num": 2.7379,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "pipeline_R=2",
+      "series": "pipeline",
+      "param_num": 2,
+      "metric": "read_MBps",
+      "value": 7.5974,
+      "value_num": 7.5974,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "pipeline_R=2",
+      "series": "pipeline",
+      "param_num": 2,
+      "metric": "link_Mbps",
+      "value": 40.0,
+      "value_num": 40.0,
+      "unit": "Mbps"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "fanout_R=2",
+      "series": "fanout",
+      "param_num": 2,
+      "metric": "write_MBps",
+      "value": 1.8336,
+      "value_num": 1.8336,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "fanout_R=2",
+      "series": "fanout",
+      "param_num": 2,
+      "metric": "read_MBps",
+      "value": 7.6912,
+      "value_num": 7.6912,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "fanout_R=2",
+      "series": "fanout",
+      "param_num": 2,
+      "metric": "link_Mbps",
+      "value": 40.0,
+      "value_num": 40.0,
+      "unit": "Mbps"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "pipeline_R=3",
+      "series": "pipeline",
+      "param_num": 3,
+      "metric": "write_MBps",
+      "value": 2.1805,
+      "value_num": 2.1805,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "pipeline_R=3",
+      "series": "pipeline",
+      "param_num": 3,
+      "metric": "read_MBps",
+      "value": 6.9187,
+      "value_num": 6.9187,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "pipeline_R=3",
+      "series": "pipeline",
+      "param_num": 3,
+      "metric": "link_Mbps",
+      "value": 40.0,
+      "value_num": 40.0,
+      "unit": "Mbps"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "fanout_R=3",
+      "series": "fanout",
+      "param_num": 3,
+      "metric": "write_MBps",
+      "value": 1.4112,
+      "value_num": 1.4112,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "fanout_R=3",
+      "series": "fanout",
+      "param_num": 3,
+      "metric": "read_MBps",
+      "value": 7.8295,
+      "value_num": 7.8295,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "fanout_R=3",
+      "series": "fanout",
+      "param_num": 3,
+      "metric": "link_Mbps",
+      "value": 40.0,
+      "value_num": 40.0,
+      "unit": "Mbps"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=1024",
+      "series": "write",
+      "param_num": 1024,
+      "metric": "write_ms_per_file",
+      "value": 4.9122,
+      "value_num": 4.9122,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=1024",
+      "series": "read",
+      "param_num": 1024,
+      "metric": "read_ms_per_file",
+      "value": 2.2618,
+      "value_num": 2.2618,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=1024",
+      "series": "write_MBps",
+      "param_num": 1024,
+      "metric": "write_MBps",
+      "value": 0.1988,
+      "value_num": 0.1988,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=16384",
+      "series": "write",
+      "param_num": 16384,
+      "metric": "write_ms_per_file",
+      "value": 67.5992,
+      "value_num": 67.5992,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=16384",
+      "series": "read",
+      "param_num": 16384,
+      "metric": "read_ms_per_file",
+      "value": 7.1628,
+      "value_num": 7.1628,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=16384",
+      "series": "write_MBps",
+      "param_num": 16384,
+      "metric": "write_MBps",
+      "value": 0.2311,
+      "value_num": 0.2311,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=262144",
+      "series": "write",
+      "param_num": 262144,
+      "metric": "write_ms_per_file",
+      "value": 146.5487,
+      "value_num": 146.5487,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=262144",
+      "series": "read",
+      "param_num": 262144,
+      "metric": "read_ms_per_file",
+      "value": 66.0242,
+      "value_num": 66.0242,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=262144",
+      "series": "write_MBps",
+      "param_num": 262144,
+      "metric": "write_MBps",
+      "value": 1.7059,
+      "value_num": 1.7059,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=2097152",
+      "series": "write",
+      "param_num": 2097152,
+      "metric": "write_ms_per_file",
+      "value": 399.4108,
+      "value_num": 399.4108,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=2097152",
+      "series": "read",
+      "param_num": 2097152,
+      "metric": "read_ms_per_file",
+      "value": 187.4778,
+      "value_num": 187.4778,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=2097152",
+      "series": "write_MBps",
+      "param_num": 2097152,
+      "metric": "write_MBps",
+      "value": 5.0074,
+      "value_num": 5.0074,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_integrity",
+      "variant": "corrupt_one_replica",
+      "series": "integrity",
+      "param_num": "",
+      "metric": "read_still_correct",
+      "value": true,
+      "value_num": 1,
+      "unit": "bool"
+    },
+    {
+      "experiment": "D1_integrity",
+      "variant": "corrupt_one_replica",
+      "series": "integrity",
+      "param_num": "",
+      "metric": "corrupt_replicas_detected",
+      "value": 1,
+      "value_num": 1.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D1_integrity",
+      "variant": "corrupt_one_replica",
+      "series": "integrity",
+      "param_num": "",
+      "metric": "re_replicated",
+      "value": true,
+      "value_num": 1,
+      "unit": "bool"
+    },
+    {
+      "experiment": "D1_integrity",
+      "variant": "corrupt_one_replica",
+      "series": "integrity",
+      "param_num": "",
+      "metric": "time_to_heal_s",
+      "value": 0.2564,
+      "value_num": 0.2564,
+      "unit": "s"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/report/R=1",
+      "series": "random/report/R=1",
+      "param_num": 1,
+      "metric": "files_readable_during_outage_pct",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "%"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/report/R=1",
+      "series": "random/report/R=1",
+      "param_num": 1,
+      "metric": "blocks_total",
+      "value": 48,
+      "value_num": 48.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/report/R=1",
+      "series": "random/report/R=1",
+      "param_num": 1,
+      "metric": "time_to_full_replication_s",
+      "value": 10.2625,
+      "value_num": 10.2625,
+      "unit": "s"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/report/R=1",
+      "series": "random/report/R=1",
+      "param_num": 1,
+      "metric": "restored_before_outage_end",
+      "value": false,
+      "value_num": 0,
+      "unit": "bool"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/report/R=2",
+      "series": "random/report/R=2",
+      "param_num": 2,
+      "metric": "files_readable_during_outage_pct",
+      "value": 43.75,
+      "value_num": 43.75,
+      "unit": "%"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/report/R=2",
+      "series": "random/report/R=2",
+      "param_num": 2,
+      "metric": "blocks_total",
+      "value": 48,
+      "value_num": 48.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/report/R=2",
+      "series": "random/report/R=2",
+      "param_num": 2,
+      "metric": "time_to_full_replication_s",
+      "value": 10.242,
+      "value_num": 10.242,
+      "unit": "s"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/report/R=2",
+      "series": "random/report/R=2",
+      "param_num": 2,
+      "metric": "restored_before_outage_end",
+      "value": false,
+      "value_num": 0,
+      "unit": "bool"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "zone_aware/report/R=2",
+      "series": "zone_aware/report/R=2",
+      "param_num": 2,
+      "metric": "files_readable_during_outage_pct",
+      "value": 100.0,
+      "value_num": 100.0,
+      "unit": "%"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "zone_aware/report/R=2",
+      "series": "zone_aware/report/R=2",
+      "param_num": 2,
+      "metric": "blocks_total",
+      "value": 48,
+      "value_num": 48.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "zone_aware/report/R=2",
+      "series": "zone_aware/report/R=2",
+      "param_num": 2,
+      "metric": "time_to_full_replication_s",
+      "value": 7.6958,
+      "value_num": 7.6958,
+      "unit": "s"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "zone_aware/report/R=2",
+      "series": "zone_aware/report/R=2",
+      "param_num": 2,
+      "metric": "restored_before_outage_end",
+      "value": true,
+      "value_num": 1,
+      "unit": "bool"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "zone_aware/detector/R=2",
+      "series": "zone_aware/detector/R=2",
+      "param_num": 2,
+      "metric": "files_readable_during_outage_pct",
+      "value": 100.0,
+      "value_num": 100.0,
+      "unit": "%"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "zone_aware/detector/R=2",
+      "series": "zone_aware/detector/R=2",
+      "param_num": 2,
+      "metric": "blocks_total",
+      "value": 48,
+      "value_num": 48.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "zone_aware/detector/R=2",
+      "series": "zone_aware/detector/R=2",
+      "param_num": 2,
+      "metric": "time_to_full_replication_s",
+      "value": 3.1218,
+      "value_num": 3.1218,
+      "unit": "s"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "zone_aware/detector/R=2",
+      "series": "zone_aware/detector/R=2",
+      "param_num": 2,
+      "metric": "restored_before_outage_end",
+      "value": true,
+      "value_num": 1,
+      "unit": "bool"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/detector/R=2",
+      "series": "random/detector/R=2",
+      "param_num": 2,
+      "metric": "files_readable_during_outage_pct",
+      "value": 50.0,
+      "value_num": 50.0,
+      "unit": "%"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/detector/R=2",
+      "series": "random/detector/R=2",
+      "param_num": 2,
+      "metric": "blocks_total",
+      "value": 48,
+      "value_num": 48.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/detector/R=2",
+      "series": "random/detector/R=2",
+      "param_num": 2,
+      "metric": "time_to_full_replication_s",
+      "value": 10.2613,
+      "value_num": 10.2613,
+      "unit": "s"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/detector/R=2",
+      "series": "random/detector/R=2",
+      "param_num": 2,
+      "metric": "restored_before_outage_end",
+      "value": false,
+      "value_num": 0,
+      "unit": "bool"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "throughput",
+      "value": 365.4707,
+      "value_num": 365.4707,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "p50",
+      "value": 15.5553,
+      "value_num": 15.5553,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "p95",
+      "value": 25.9664,
+      "value_num": 25.9664,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "p99",
+      "value": 31.6975,
+      "value_num": 31.6975,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "jitter",
+      "value": 5.502,
+      "value_num": 5.502,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "bytes_per_event",
+      "value": 659.0624,
+      "value_num": 659.0624,
+      "unit": "B"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "peer_messages_per_event",
+      "value": 1.6727,
+      "value_num": 1.6727,
+      "unit": "msg"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "cache_hit_ratio",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "stale_tariff_events",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "tcp_connects_per_event",
+      "value": 1.6727,
+      "value_num": 1.6727,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "lost_cdrs",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "duplicate_cdrs",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "invoice_error_pct",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "unreadable_cdr_files",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "cdrs_without_ack",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "acked_events",
+      "value": 1106,
+      "value_num": 1106.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "cdr_records_in_dfs",
+      "value": 1106,
+      "value_num": 1106.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "cdr_files",
+      "value": 12,
+      "value_num": 12.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "flush_failures",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "generator_cpu_cores",
+      "value": 0.2582,
+      "value_num": 0.2582,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "baseline",
+      "series": "baseline",
+      "param_num": "",
+      "metric": "p99",
+      "value": 31.6975,
+      "value_num": 31.6975,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "throughput",
+      "value": 1074.9493,
+      "value_num": 1074.9493,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "p50",
+      "value": 4.9358,
+      "value_num": 4.9358,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "p95",
+      "value": 9.4023,
+      "value_num": 9.4023,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "p99",
+      "value": 17.3078,
+      "value_num": 17.3078,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "jitter",
+      "value": 1.2365,
+      "value_num": 1.2365,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "bytes_per_event",
+      "value": 432.5658,
+      "value_num": 432.5658,
+      "unit": "B"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "peer_messages_per_event",
+      "value": 1.6839,
+      "value_num": 1.6839,
+      "unit": "msg"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "cache_hit_ratio",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "stale_tariff_events",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "tcp_connects_per_event",
+      "value": 0.0019,
+      "value_num": 0.0019,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "lost_cdrs",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "duplicate_cdrs",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "invoice_error_pct",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "unreadable_cdr_files",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "cdrs_without_ack",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "acked_events",
+      "value": 3236,
+      "value_num": 3236.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "cdr_records_in_dfs",
+      "value": 3236,
+      "value_num": 3236.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "cdr_files",
+      "value": 36,
+      "value_num": 36.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "flush_failures",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "generator_cpu_cores",
+      "value": 0.3945,
+      "value_num": 0.3945,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P1_rpc",
+      "series": "P1_rpc",
+      "param_num": "",
+      "metric": "p99",
+      "value": 17.3078,
+      "value_num": 17.3078,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "throughput",
+      "value": 1488.9285,
+      "value_num": 1488.9285,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "p50",
+      "value": 3.7947,
+      "value_num": 3.7947,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "p95",
+      "value": 5.5394,
+      "value_num": 5.5394,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "p99",
+      "value": 7.522,
+      "value_num": 7.522,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "jitter",
+      "value": 0.7525,
+      "value_num": 0.7525,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "bytes_per_event",
+      "value": 235.3595,
+      "value_num": 235.3595,
+      "unit": "B"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "peer_messages_per_event",
+      "value": 0.3461,
+      "value_num": 0.3461,
+      "unit": "msg"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "cache_hit_ratio",
+      "value": 0.6735,
+      "value_num": 0.6735,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "stale_tariff_events",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "tcp_connects_per_event",
+      "value": 0.0004,
+      "value_num": 0.0004,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "lost_cdrs",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "duplicate_cdrs",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "invoice_error_pct",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "unreadable_cdr_files",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "cdrs_without_ack",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "acked_events",
+      "value": 4476,
+      "value_num": 4476.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "cdr_records_in_dfs",
+      "value": 4476,
+      "value_num": 4476.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "cdr_files",
+      "value": 48,
+      "value_num": 48.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "flush_failures",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "generator_cpu_cores",
+      "value": 0.369,
+      "value_num": 0.369,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "P2_rpc_dsm",
+      "series": "P2_rpc_dsm",
+      "param_num": "",
+      "metric": "p99",
+      "value": 7.522,
+      "value_num": 7.522,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "throughput",
+      "value": 1421.3926,
+      "value_num": 1421.3926,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "p50",
+      "value": 3.8202,
+      "value_num": 3.8202,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "p95",
+      "value": 6.5583,
+      "value_num": 6.5583,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "p99",
+      "value": 10.0623,
+      "value_num": 10.0623,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "jitter",
+      "value": 0.8881,
+      "value_num": 0.8881,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "bytes_per_event",
+      "value": 245.4999,
+      "value_num": 245.4999,
+      "unit": "B"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "peer_messages_per_event",
+      "value": 0.3522,
+      "value_num": 0.3522,
+      "unit": "msg"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "cache_hit_ratio",
+      "value": 0.6712,
+      "value_num": 0.6712,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "stale_tariff_events",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "tcp_connects_per_event",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "lost_cdrs",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "duplicate_cdrs",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "invoice_error_pct",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "unreadable_cdr_files",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "cdrs_without_ack",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "acked_events",
+      "value": 4273,
+      "value_num": 4273.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "cdr_records_in_dfs",
+      "value": 4273,
+      "value_num": 4273.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "cdr_files",
+      "value": 44,
+      "value_num": 44.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "flush_failures",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "generator_cpu_cores",
+      "value": 0.421,
+      "value_num": 0.421,
+      "unit": ""
+    },
+    {
+      "experiment": "D3_capstone",
+      "variant": "proposed",
+      "series": "proposed",
+      "param_num": "",
+      "metric": "p99",
+      "value": 10.0623,
+      "value_num": 10.0623,
+      "unit": ""
+    }
+  ],
+  "details": {
+    "zone_outage_samples": {
+      "random/report/R=1": [
+        [
+          0.02,
+          16,
+          24
+        ],
+        [
+          0.32,
+          16,
+          24
+        ],
+        [
+          0.63,
+          16,
+          24
+        ],
+        [
+          0.93,
+          16,
+          24
+        ],
+        [
+          1.21,
+          16,
+          24
+        ],
+        [
+          1.51,
+          16,
+          24
+        ],
+        [
+          1.81,
+          16,
+          24
+        ],
+        [
+          2.11,
+          16,
+          24
+        ],
+        [
+          2.4,
+          16,
+          24
+        ],
+        [
+          2.69,
+          16,
+          24
+        ],
+        [
+          3.07,
+          16,
+          24
+        ],
+        [
+          3.37,
+          16,
+          24
+        ],
+        [
+          3.65,
+          16,
+          24
+        ],
+        [
+          3.93,
+          16,
+          24
+        ],
+        [
+          4.22,
+          16,
+          24
+        ],
+        [
+          4.53,
+          16,
+          24
+        ],
+        [
+          4.8,
+          16,
+          24
+        ],
+        [
+          5.11,
+          16,
+          24
+        ],
+        [
+          5.43,
+          16,
+          24
+        ],
+        [
+          5.73,
+          16,
+          24
+        ],
+        [
+          6.0,
+          16,
+          24
+        ],
+        [
+          6.28,
+          16,
+          24
+        ],
+        [
+          6.6,
+          16,
+          24
+        ],
+        [
+          6.9,
+          16,
+          24
+        ],
+        [
+          7.16,
+          16,
+          24
+        ],
+        [
+          7.48,
+          16,
+          24
+        ],
+        [
+          7.78,
+          16,
+          24
+        ],
+        [
+          8.08,
+          16,
+          24
+        ],
+        [
+          8.35,
+          16,
+          24
+        ],
+        [
+          8.62,
+          16,
+          24
+        ],
+        [
+          8.88,
+          16,
+          24
+        ],
+        [
+          9.15,
+          16,
+          24
+        ],
+        [
+          9.42,
+          16,
+          24
+        ],
+        [
+          9.7,
+          16,
+          24
+        ],
+        [
+          9.97,
+          16,
+          24
+        ],
+        [
+          10.26,
+          0,
+          0
+        ],
+        [
+          10.55,
+          0,
+          0
+        ],
+        [
+          10.85,
+          0,
+          0
+        ],
+        [
+          11.12,
+          0,
+          0
+        ]
+      ],
+      "random/report/R=2": [
+        [
+          0.03,
+          9,
+          38
+        ],
+        [
+          0.32,
+          9,
+          38
+        ],
+        [
+          0.63,
+          9,
+          38
+        ],
+        [
+          0.94,
+          9,
+          38
+        ],
+        [
+          1.25,
+          9,
+          38
+        ],
+        [
+          1.54,
+          9,
+          38
+        ],
+        [
+          1.83,
+          9,
+          38
+        ],
+        [
+          2.12,
+          9,
+          38
+        ],
+        [
+          2.41,
+          9,
+          38
+        ],
+        [
+          2.72,
+          9,
+          38
+        ],
+        [
+          3.16,
+          9,
+          38
+        ],
+        [
+          3.48,
+          9,
+          38
+        ],
+        [
+          3.79,
+          9,
+          38
+        ],
+        [
+          4.11,
+          9,
+          38
+        ],
+        [
+          4.42,
+          9,
+          38
+        ],
+        [
+          4.74,
+          9,
+          38
+        ],
+        [
+          5.04,
+          9,
+          38
+        ],
+        [
+          5.33,
+          9,
+          38
+        ],
+        [
+          5.63,
+          9,
+          22
+        ],
+        [
+          5.95,
+          9,
+          22
+        ],
+        [
+          6.26,
+          9,
+          22
+        ],
+        [
+          6.58,
+          9,
+          11
+        ],
+        [
+          6.89,
+          9,
+          11
+        ],
+        [
+          7.21,
+          9,
+          11
+        ],
+        [
+          7.53,
+          9,
+          11
+        ],
+        [
+          7.83,
+          9,
+          11
+        ],
+        [
+          8.14,
+          9,
+          11
+        ],
+        [
+          8.44,
+          9,
+          11
+        ],
+        [
+          8.71,
+          9,
+          11
+        ],
+        [
+          9.01,
+          9,
+          11
+        ],
+        [
+          9.32,
+          9,
+          11
+        ],
+        [
+          9.64,
+          9,
+          11
+        ],
+        [
+          9.93,
+          9,
+          11
+        ],
+        [
+          10.24,
+          0,
+          0
+        ],
+        [
+          10.54,
+          0,
+          0
+        ],
+        [
+          10.82,
+          0,
+          0
+        ],
+        [
+          11.09,
+          0,
+          0
+        ]
+      ],
+      "zone_aware/report/R=2": [
+        [
+          0.02,
+          0,
+          48
+        ],
+        [
+          0.29,
+          0,
+          48
+        ],
+        [
+          0.57,
+          0,
+          48
+        ],
+        [
+          0.86,
+          0,
+          48
+        ],
+        [
+          1.16,
+          0,
+          48
+        ],
+        [
+          1.45,
+          0,
+          48
+        ],
+        [
+          1.75,
+          0,
+          48
+        ],
+        [
+          2.04,
+          0,
+          48
+        ],
+        [
+          2.33,
+          0,
+          48
+        ],
+        [
+          2.62,
+          0,
+          48
+        ],
+        [
+          3.07,
+          0,
+          48
+        ],
+        [
+          3.39,
+          0,
+          48
+        ],
+        [
+          3.68,
+          0,
+          48
+        ],
+        [
+          3.96,
+          0,
+          48
+        ],
+        [
+          4.24,
+          0,
+          48
+        ],
+        [
+          4.53,
+          0,
+          48
+        ],
+        [
+          4.82,
+          0,
+          48
+        ],
+        [
+          5.13,
+          0,
+          48
+        ],
+        [
+          5.43,
+          0,
+          48
+        ],
+        [
+          5.74,
+          0,
+          32
+        ],
+        [
+          6.07,
+          0,
+          32
+        ],
+        [
+          6.34,
+          0,
+          32
+        ],
+        [
+          6.6,
+          0,
+          16
+        ],
+        [
+          6.87,
+          0,
+          16
+        ],
+        [
+          7.14,
+          0,
+          16
+        ],
+        [
+          7.41,
+          0,
+          16
+        ],
+        [
+          7.7,
+          0,
+          0
+        ],
+        [
+          7.99,
+          0,
+          0
+        ],
+        [
+          8.29,
+          0,
+          0
+        ],
+        [
+          8.57,
+          0,
+          0
+        ],
+        [
+          8.87,
+          0,
+          0
+        ],
+        [
+          9.19,
+          0,
+          0
+        ],
+        [
+          9.46,
+          0,
+          0
+        ],
+        [
+          9.77,
+          0,
+          0
+        ],
+        [
+          10.06,
+          0,
+          0
+        ],
+        [
+          10.36,
+          0,
+          0
+        ],
+        [
+          10.66,
+          0,
+          0
+        ],
+        [
+          10.96,
+          0,
+          0
+        ],
+        [
+          11.27,
+          0,
+          0
+        ]
+      ],
+      "zone_aware/detector/R=2": [
+        [
+          0.02,
+          0,
+          48
+        ],
+        [
+          0.32,
+          0,
+          48
+        ],
+        [
+          0.61,
+          0,
+          48
+        ],
+        [
+          0.91,
+          0,
+          48
+        ],
+        [
+          1.19,
+          0,
+          48
+        ],
+        [
+          1.51,
+          0,
+          32
+        ],
+        [
+          1.78,
+          0,
+          32
+        ],
+        [
+          2.1,
+          0,
+          16
+        ],
+        [
+          2.39,
+          0,
+          16
+        ],
+        [
+          2.69,
+          0,
+          3
+        ],
+        [
+          3.12,
+          0,
+          0
+        ],
+        [
+          3.41,
+          0,
+          0
+        ],
+        [
+          3.72,
+          0,
+          0
+        ],
+        [
+          4.02,
+          0,
+          0
+        ],
+        [
+          4.31,
+          0,
+          0
+        ],
+        [
+          4.61,
+          0,
+          0
+        ],
+        [
+          4.9,
+          0,
+          0
+        ],
+        [
+          5.2,
+          0,
+          0
+        ],
+        [
+          5.51,
+          0,
+          0
+        ],
+        [
+          5.81,
+          0,
+          0
+        ],
+        [
+          6.12,
+          0,
+          0
+        ],
+        [
+          6.42,
+          0,
+          0
+        ],
+        [
+          6.71,
+          0,
+          0
+        ],
+        [
+          7.02,
+          0,
+          0
+        ],
+        [
+          7.34,
+          0,
+          0
+        ],
+        [
+          7.65,
+          0,
+          0
+        ],
+        [
+          7.96,
+          0,
+          0
+        ],
+        [
+          8.25,
+          0,
+          0
+        ],
+        [
+          8.56,
+          0,
+          0
+        ],
+        [
+          8.83,
+          0,
+          0
+        ],
+        [
+          9.11,
+          0,
+          0
+        ],
+        [
+          9.39,
+          0,
+          0
+        ],
+        [
+          9.69,
+          0,
+          0
+        ],
+        [
+          9.97,
+          0,
+          0
+        ],
+        [
+          10.26,
+          0,
+          0
+        ],
+        [
+          10.56,
+          0,
+          0
+        ],
+        [
+          10.86,
+          0,
+          0
+        ],
+        [
+          11.17,
+          0,
+          0
+        ]
+      ],
+      "random/detector/R=2": [
+        [
+          0.02,
+          8,
+          40
+        ],
+        [
+          0.29,
+          8,
+          40
+        ],
+        [
+          0.56,
+          8,
+          40
+        ],
+        [
+          0.87,
+          8,
+          40
+        ],
+        [
+          1.16,
+          8,
+          40
+        ],
+        [
+          1.45,
+          8,
+          39
+        ],
+        [
+          1.76,
+          8,
+          24
+        ],
+        [
+          2.05,
+          8,
+          11
+        ],
+        [
+          2.32,
+          8,
+          11
+        ],
+        [
+          2.6,
+          8,
+          11
+        ],
+        [
+          2.92,
+          8,
+          11
+        ],
+        [
+          3.36,
+          8,
+          11
+        ],
+        [
+          3.66,
+          8,
+          11
+        ],
+        [
+          3.94,
+          8,
+          11
+        ],
+        [
+          4.21,
+          8,
+          11
+        ],
+        [
+          4.48,
+          8,
+          11
+        ],
+        [
+          4.74,
+          8,
+          11
+        ],
+        [
+          5.01,
+          8,
+          11
+        ],
+        [
+          5.3,
+          8,
+          11
+        ],
+        [
+          5.58,
+          8,
+          11
+        ],
+        [
+          5.87,
+          8,
+          11
+        ],
+        [
+          6.16,
+          8,
+          11
+        ],
+        [
+          6.45,
+          8,
+          11
+        ],
+        [
+          6.75,
+          8,
+          11
+        ],
+        [
+          7.03,
+          8,
+          11
+        ],
+        [
+          7.32,
+          8,
+          11
+        ],
+        [
+          7.62,
+          8,
+          11
+        ],
+        [
+          7.92,
+          8,
+          11
+        ],
+        [
+          8.19,
+          8,
+          11
+        ],
+        [
+          8.5,
+          8,
+          11
+        ],
+        [
+          8.8,
+          8,
+          11
+        ],
+        [
+          9.09,
+          8,
+          11
+        ],
+        [
+          9.38,
+          8,
+          11
+        ],
+        [
+          9.65,
+          8,
+          11
+        ],
+        [
+          9.95,
+          8,
+          11
+        ],
+        [
+          10.26,
+          0,
+          0
+        ],
+        [
+          10.53,
+          0,
+          0
+        ],
+        [
+          10.84,
+          0,
+          0
+        ],
+        [
+          11.16,
+          0,
+          0
+        ]
+      ]
+    },
+    "d3": {
+      "baseline": {
+        "elapsed": 3.026234299992211,
+        "events": 1106,
+        "errors": 0,
+        "throughput": 365.47071058009175,
+        "p50": 15.55529999313876,
+        "p95": 25.96640001866035,
+        "p99": 31.69750000233762,
+        "jitter": 5.501969049055744,
+        "mean": 16.349626492034638,
+        "generator_cpu_cores": 0.258159125353252,
+        "bytes_per_event": 659.0623869801085,
+        "peer_messages_per_event": 1.6726943942133816,
+        "tcp_connects_per_event": 1.6726943942133816,
+        "tariff_checked": 357,
+        "stale_tariff_events": 0,
+        "cache_hit_ratio": 0.0,
+        "tariff_fallbacks": 0,
+        "availability": 1.0,
+        "cdr_pending_after_drain": 0,
+        "flush_failures": 0,
+        "cdr_files": 12,
+        "acked_events": 1106,
+        "cdr_records_in_dfs": 1106,
+        "lost_cdrs": 0,
+        "duplicate_cdrs": 0,
+        "cdrs_without_ack": 0,
+        "unreadable_cdr_files": 0,
+        "invoice_total": 6165.34,
+        "acked_total": 6165.34,
+        "invoice_error_pct": 0.0
+      },
+      "P1_rpc": {
+        "elapsed": 3.010374600009527,
+        "events": 3236,
+        "errors": 0,
+        "throughput": 1074.9492770732782,
+        "p50": 4.935800010571256,
+        "p95": 9.40229999832809,
+        "p99": 17.307800007984042,
+        "jitter": 1.2364746521405554,
+        "mean": 5.553057261942169,
+        "generator_cpu_cores": 0.394469180013757,
+        "bytes_per_event": 432.5658220024722,
+        "peer_messages_per_event": 1.6838689740420272,
+        "tcp_connects_per_event": 0.001854140914709518,
+        "tariff_checked": 1082,
+        "stale_tariff_events": 0,
+        "cache_hit_ratio": 0.0,
+        "tariff_fallbacks": 0,
+        "availability": 1.0,
+        "cdr_pending_after_drain": 0,
+        "flush_failures": 0,
+        "cdr_files": 36,
+        "acked_events": 3236,
+        "cdr_records_in_dfs": 3236,
+        "lost_cdrs": 0,
+        "duplicate_cdrs": 0,
+        "cdrs_without_ack": 0,
+        "unreadable_cdr_files": 0,
+        "invoice_total": 17354.402,
+        "acked_total": 17354.402,
+        "invoice_error_pct": 0.0
+      },
+      "P2_rpc_dsm": {
+        "elapsed": 3.0061887000047136,
+        "events": 4476,
+        "errors": 0,
+        "throughput": 1488.9284894168427,
+        "p50": 3.794699994614348,
+        "p95": 5.539400008274242,
+        "p99": 7.521999999880791,
+        "jitter": 0.7524762006851131,
+        "mean": 4.007519839438248,
+        "generator_cpu_cores": 0.3690303938665795,
+        "bytes_per_event": 235.359472743521,
+        "peer_messages_per_event": 0.34606791778373547,
+        "tcp_connects_per_event": 0.00044682752457551384,
+        "tariff_checked": 1515,
+        "stale_tariff_events": 0,
+        "cache_hit_ratio": 0.6734807864164433,
+        "tariff_fallbacks": 0,
+        "availability": 1.0,
+        "cdr_pending_after_drain": 0,
+        "flush_failures": 0,
+        "cdr_files": 48,
+        "acked_events": 4476,
+        "cdr_records_in_dfs": 4476,
+        "lost_cdrs": 0,
+        "duplicate_cdrs": 0,
+        "cdrs_without_ack": 0,
+        "unreadable_cdr_files": 0,
+        "invoice_total": 23678.174,
+        "acked_total": 23678.174,
+        "invoice_error_pct": 0.0
+      },
+      "proposed": {
+        "elapsed": 3.0062066999962553,
+        "events": 4273,
+        "errors": 0,
+        "throughput": 1421.3926141556808,
+        "p50": 3.8201999850571156,
+        "p95": 6.558299995958805,
+        "p99": 10.062300018034875,
+        "jitter": 0.8881075142123884,
+        "mean": 4.1980884157814495,
+        "generator_cpu_cores": 0.4210039848562564,
+        "bytes_per_event": 245.49988298619238,
+        "peer_messages_per_event": 0.35221156096419376,
+        "tcp_connects_per_event": 0.0,
+        "tariff_checked": 1436,
+        "stale_tariff_events": 0,
+        "cache_hit_ratio": 0.6711912005616663,
+        "tariff_fallbacks": 0,
+        "availability": 1.0,
+        "cdr_pending_after_drain": 0,
+        "flush_failures": 0,
+        "cdr_files": 44,
+        "acked_events": 4273,
+        "cdr_records_in_dfs": 4273,
+        "lost_cdrs": 0,
+        "duplicate_cdrs": 0,
+        "cdrs_without_ack": 0,
+        "unreadable_cdr_files": 0,
+        "invoice_total": 22748.184,
+        "acked_total": 22748.184,
+        "invoice_error_pct": 0.0
+      }
+    }
+  }
+}

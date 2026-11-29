@@ -1,0 +1,335 @@
+experiment,variant,series,param_num,metric,value,value_num,unit
+A1_latency_vs_size,legacy_line_json,legacy_line_json,64,p50_ms,1.744,1.744,ms
+A1_latency_vs_size,legacy_line_json,legacy_line_json,64,p95_ms,23.3271,23.3271,ms
+A1_latency_vs_size,legacy_line_json,legacy_line_json,64,jitter_ms,4.3046,4.3046,ms
+A1_latency_vs_size,legacy_line_json,legacy_line_json,64,server_cpu_ms_per_call,1.1719,1.1719,ms
+A1_latency_vs_size,rpc_percall_json,rpc_percall_json,64,p50_ms,1.2473,1.2473,ms
+A1_latency_vs_size,rpc_percall_json,rpc_percall_json,64,p95_ms,3.5323,3.5323,ms
+A1_latency_vs_size,rpc_percall_json,rpc_percall_json,64,jitter_ms,1.5315,1.5315,ms
+A1_latency_vs_size,rpc_percall_json,rpc_percall_json,64,server_cpu_ms_per_call,0.7812,0.7812,ms
+A1_latency_vs_size,rpc_persistent_json,rpc_persistent_json,64,p50_ms,0.1907,0.1907,ms
+A1_latency_vs_size,rpc_persistent_json,rpc_persistent_json,64,p95_ms,0.3583,0.3583,ms
+A1_latency_vs_size,rpc_persistent_json,rpc_persistent_json,64,jitter_ms,0.0249,0.0249,ms
+A1_latency_vs_size,rpc_persistent_json,rpc_persistent_json,64,server_cpu_ms_per_call,0.1302,0.1302,ms
+A1_latency_vs_size,rpc_persistent_bin,rpc_persistent_bin,64,p50_ms,0.2377,0.2377,ms
+A1_latency_vs_size,rpc_persistent_bin,rpc_persistent_bin,64,p95_ms,0.4177,0.4177,ms
+A1_latency_vs_size,rpc_persistent_bin,rpc_persistent_bin,64,jitter_ms,0.0185,0.0185,ms
+A1_latency_vs_size,rpc_persistent_bin,rpc_persistent_bin,64,server_cpu_ms_per_call,0.1302,0.1302,ms
+A1_latency_vs_size,rpc_persistent_auto,rpc_persistent_auto,64,p50_ms,0.2195,0.2195,ms
+A1_latency_vs_size,rpc_persistent_auto,rpc_persistent_auto,64,p95_ms,0.3191,0.3191,ms
+A1_latency_vs_size,rpc_persistent_auto,rpc_persistent_auto,64,jitter_ms,0.0193,0.0193,ms
+A1_latency_vs_size,rpc_persistent_auto,rpc_persistent_auto,64,server_cpu_ms_per_call,0.0,0.0,ms
+A1_latency_vs_size,rest_keepalive,rest_keepalive,64,p50_ms,0.5373,0.5373,ms
+A1_latency_vs_size,rest_keepalive,rest_keepalive,64,p95_ms,1.6367,1.6367,ms
+A1_latency_vs_size,rest_keepalive,rest_keepalive,64,jitter_ms,0.0746,0.0746,ms
+A1_latency_vs_size,rest_keepalive,rest_keepalive,64,server_cpu_ms_per_call,0.651,0.651,ms
+A1_latency_vs_size,rest_new_connection,rest_new_connection,64,p50_ms,1.6055,1.6055,ms
+A1_latency_vs_size,rest_new_connection,rest_new_connection,64,p95_ms,16.8872,16.8872,ms
+A1_latency_vs_size,rest_new_connection,rest_new_connection,64,jitter_ms,2.6034,2.6034,ms
+A1_latency_vs_size,rest_new_connection,rest_new_connection,64,server_cpu_ms_per_call,2.6042,2.6042,ms
+A1_latency_vs_size,legacy_line_json,legacy_line_json,1024,p50_ms,3.6323,3.6323,ms
+A1_latency_vs_size,legacy_line_json,legacy_line_json,1024,p95_ms,23.5398,23.5398,ms
+A1_latency_vs_size,legacy_line_json,legacy_line_json,1024,jitter_ms,5.2506,5.2506,ms
+A1_latency_vs_size,legacy_line_json,legacy_line_json,1024,server_cpu_ms_per_call,1.5625,1.5625,ms
+A1_latency_vs_size,rpc_percall_json,rpc_percall_json,1024,p50_ms,3.6135,3.6135,ms
+A1_latency_vs_size,rpc_percall_json,rpc_percall_json,1024,p95_ms,24.5869,24.5869,ms
+A1_latency_vs_size,rpc_percall_json,rpc_percall_json,1024,jitter_ms,5.1992,5.1992,ms
+A1_latency_vs_size,rpc_percall_json,rpc_percall_json,1024,server_cpu_ms_per_call,2.6042,2.6042,ms
+A1_latency_vs_size,rpc_persistent_json,rpc_persistent_json,1024,p50_ms,0.3503,0.3503,ms
+A1_latency_vs_size,rpc_persistent_json,rpc_persistent_json,1024,p95_ms,0.6077,0.6077,ms
+A1_latency_vs_size,rpc_persistent_json,rpc_persistent_json,1024,jitter_ms,0.0567,0.0567,ms
+A1_latency_vs_size,rpc_persistent_json,rpc_persistent_json,1024,server_cpu_ms_per_call,0.3906,0.3906,ms
+A1_latency_vs_size,rpc_persistent_bin,rpc_persistent_bin,1024,p50_ms,0.3017,0.3017,ms
+A1_latency_vs_size,rpc_persistent_bin,rpc_persistent_bin,1024,p95_ms,0.4701,0.4701,ms
+A1_latency_vs_size,rpc_persistent_bin,rpc_persistent_bin,1024,jitter_ms,0.0811,0.0811,ms
+A1_latency_vs_size,rpc_persistent_bin,rpc_persistent_bin,1024,server_cpu_ms_per_call,0.2604,0.2604,ms
+A1_latency_vs_size,rpc_persistent_auto,rpc_persistent_auto,1024,p50_ms,0.3419,0.3419,ms
+A1_latency_vs_size,rpc_persistent_auto,rpc_persistent_auto,1024,p95_ms,0.5281,0.5281,ms
+A1_latency_vs_size,rpc_persistent_auto,rpc_persistent_auto,1024,jitter_ms,0.06,0.06,ms
+A1_latency_vs_size,rpc_persistent_auto,rpc_persistent_auto,1024,server_cpu_ms_per_call,0.2604,0.2604,ms
+A1_latency_vs_size,rest_keepalive,rest_keepalive,1024,p50_ms,0.6722,0.6722,ms
+A1_latency_vs_size,rest_keepalive,rest_keepalive,1024,p95_ms,0.7524,0.7524,ms
+A1_latency_vs_size,rest_keepalive,rest_keepalive,1024,jitter_ms,0.0418,0.0418,ms
+A1_latency_vs_size,rest_keepalive,rest_keepalive,1024,server_cpu_ms_per_call,0.3906,0.3906,ms
+A1_latency_vs_size,rest_new_connection,rest_new_connection,1024,p50_ms,1.5704,1.5704,ms
+A1_latency_vs_size,rest_new_connection,rest_new_connection,1024,p95_ms,3.1015,3.1015,ms
+A1_latency_vs_size,rest_new_connection,rest_new_connection,1024,jitter_ms,1.315,1.315,ms
+A1_latency_vs_size,rest_new_connection,rest_new_connection,1024,server_cpu_ms_per_call,0.9115,0.9115,ms
+A1_latency_vs_size,legacy_line_json,legacy_line_json,16384,p50_ms,1.3572,1.3572,ms
+A1_latency_vs_size,legacy_line_json,legacy_line_json,16384,p95_ms,2.8415,2.8415,ms
+A1_latency_vs_size,legacy_line_json,legacy_line_json,16384,jitter_ms,1.1425,1.1425,ms
+A1_latency_vs_size,legacy_line_json,legacy_line_json,16384,server_cpu_ms_per_call,0.9115,0.9115,ms
+A1_latency_vs_size,rpc_percall_json,rpc_percall_json,16384,p50_ms,1.4047,1.4047,ms
+A1_latency_vs_size,rpc_percall_json,rpc_percall_json,16384,p95_ms,2.6387,2.6387,ms
+A1_latency_vs_size,rpc_percall_json,rpc_percall_json,16384,jitter_ms,0.618,0.618,ms
+A1_latency_vs_size,rpc_percall_json,rpc_percall_json,16384,server_cpu_ms_per_call,1.0417,1.0417,ms
+A1_latency_vs_size,rpc_persistent_json,rpc_persistent_json,16384,p50_ms,0.6446,0.6446,ms
+A1_latency_vs_size,rpc_persistent_json,rpc_persistent_json,16384,p95_ms,0.7377,0.7377,ms
+A1_latency_vs_size,rpc_persistent_json,rpc_persistent_json,16384,jitter_ms,0.0654,0.0654,ms
+A1_latency_vs_size,rpc_persistent_json,rpc_persistent_json,16384,server_cpu_ms_per_call,0.5208,0.5208,ms
+A1_latency_vs_size,rpc_persistent_bin,rpc_persistent_bin,16384,p50_ms,0.3243,0.3243,ms
+A1_latency_vs_size,rpc_persistent_bin,rpc_persistent_bin,16384,p95_ms,0.3898,0.3898,ms
+A1_latency_vs_size,rpc_persistent_bin,rpc_persistent_bin,16384,jitter_ms,0.0378,0.0378,ms
+A1_latency_vs_size,rpc_persistent_bin,rpc_persistent_bin,16384,server_cpu_ms_per_call,0.2604,0.2604,ms
+A1_latency_vs_size,rpc_persistent_auto,rpc_persistent_auto,16384,p50_ms,0.5836,0.5836,ms
+A1_latency_vs_size,rpc_persistent_auto,rpc_persistent_auto,16384,p95_ms,0.7338,0.7338,ms
+A1_latency_vs_size,rpc_persistent_auto,rpc_persistent_auto,16384,jitter_ms,0.0562,0.0562,ms
+A1_latency_vs_size,rpc_persistent_auto,rpc_persistent_auto,16384,server_cpu_ms_per_call,0.3906,0.3906,ms
+A1_latency_vs_size,rest_keepalive,rest_keepalive,16384,p50_ms,1.0271,1.0271,ms
+A1_latency_vs_size,rest_keepalive,rest_keepalive,16384,p95_ms,1.9871,1.9871,ms
+A1_latency_vs_size,rest_keepalive,rest_keepalive,16384,jitter_ms,0.2755,0.2755,ms
+A1_latency_vs_size,rest_keepalive,rest_keepalive,16384,server_cpu_ms_per_call,0.7812,0.7812,ms
+A1_latency_vs_size,rest_new_connection,rest_new_connection,16384,p50_ms,2.0581,2.0581,ms
+A1_latency_vs_size,rest_new_connection,rest_new_connection,16384,p95_ms,6.4397,6.4397,ms
+A1_latency_vs_size,rest_new_connection,rest_new_connection,16384,jitter_ms,1.8131,1.8131,ms
+A1_latency_vs_size,rest_new_connection,rest_new_connection,16384,server_cpu_ms_per_call,1.4323,1.4323,ms
+A1_latency_vs_size,legacy_line_json,legacy_line_json,131072,p50_ms,3.3441,3.3441,ms
+A1_latency_vs_size,legacy_line_json,legacy_line_json,131072,p95_ms,6.3808,6.3808,ms
+A1_latency_vs_size,legacy_line_json,legacy_line_json,131072,jitter_ms,1.8183,1.8183,ms
+A1_latency_vs_size,legacy_line_json,legacy_line_json,131072,server_cpu_ms_per_call,2.2135,2.2135,ms
+A1_latency_vs_size,rpc_percall_json,rpc_percall_json,131072,p50_ms,3.0577,3.0577,ms
+A1_latency_vs_size,rpc_percall_json,rpc_percall_json,131072,p95_ms,12.6034,12.6034,ms
+A1_latency_vs_size,rpc_percall_json,rpc_percall_json,131072,jitter_ms,2.426,2.426,ms
+A1_latency_vs_size,rpc_percall_json,rpc_percall_json,131072,server_cpu_ms_per_call,2.6042,2.6042,ms
+A1_latency_vs_size,rpc_persistent_json,rpc_persistent_json,131072,p50_ms,1.9846,1.9846,ms
+A1_latency_vs_size,rpc_persistent_json,rpc_persistent_json,131072,p95_ms,2.6046,2.6046,ms
+A1_latency_vs_size,rpc_persistent_json,rpc_persistent_json,131072,jitter_ms,1.0825,1.0825,ms
+A1_latency_vs_size,rpc_persistent_json,rpc_persistent_json,131072,server_cpu_ms_per_call,0.9115,0.9115,ms
+A1_latency_vs_size,rpc_persistent_bin,rpc_persistent_bin,131072,p50_ms,0.5066,0.5066,ms
+A1_latency_vs_size,rpc_persistent_bin,rpc_persistent_bin,131072,p95_ms,0.9365,0.9365,ms
+A1_latency_vs_size,rpc_persistent_bin,rpc_persistent_bin,131072,jitter_ms,0.7393,0.7393,ms
+A1_latency_vs_size,rpc_persistent_bin,rpc_persistent_bin,131072,server_cpu_ms_per_call,0.1302,0.1302,ms
+A1_latency_vs_size,rpc_persistent_auto,rpc_persistent_auto,131072,p50_ms,2.1126,2.1126,ms
+A1_latency_vs_size,rpc_persistent_auto,rpc_persistent_auto,131072,p95_ms,11.6548,11.6548,ms
+A1_latency_vs_size,rpc_persistent_auto,rpc_persistent_auto,131072,jitter_ms,1.7307,1.7307,ms
+A1_latency_vs_size,rpc_persistent_auto,rpc_persistent_auto,131072,server_cpu_ms_per_call,0.9115,0.9115,ms
+A1_latency_vs_size,rest_keepalive,rest_keepalive,131072,p50_ms,1.9862,1.9862,ms
+A1_latency_vs_size,rest_keepalive,rest_keepalive,131072,p95_ms,2.4353,2.4353,ms
+A1_latency_vs_size,rest_keepalive,rest_keepalive,131072,jitter_ms,0.1793,0.1793,ms
+A1_latency_vs_size,rest_keepalive,rest_keepalive,131072,server_cpu_ms_per_call,1.0417,1.0417,ms
+A1_latency_vs_size,rest_new_connection,rest_new_connection,131072,p50_ms,2.9905,2.9905,ms
+A1_latency_vs_size,rest_new_connection,rest_new_connection,131072,p95_ms,4.5804,4.5804,ms
+A1_latency_vs_size,rest_new_connection,rest_new_connection,131072,jitter_ms,0.8823,0.8823,ms
+A1_latency_vs_size,rest_new_connection,rest_new_connection,131072,server_cpu_ms_per_call,2.7344,2.7344,ms
+A2_bytes_payload,rpc_persistent_json,rpc_persistent_json,1024,p50_ms,0.2209,0.2209,ms
+A2_bytes_payload,rpc_persistent_json,rpc_persistent_json,1024,wire_bytes_per_call,2486.0,2486.0,B
+A2_bytes_payload,rpc_persistent_bin,rpc_persistent_bin,1024,p50_ms,0.224,0.224,ms
+A2_bytes_payload,rpc_persistent_bin,rpc_persistent_bin,1024,wire_bytes_per_call,2127.0,2127.0,B
+A2_bytes_payload,rpc_persistent_auto,rpc_persistent_auto,1024,p50_ms,0.2161,0.2161,ms
+A2_bytes_payload,rpc_persistent_auto,rpc_persistent_auto,1024,wire_bytes_per_call,2127.0,2127.0,B
+A2_bytes_payload,rpc_persistent_json,rpc_persistent_json,65536,p50_ms,1.6138,1.6138,ms
+A2_bytes_payload,rpc_persistent_json,rpc_persistent_json,65536,wire_bytes_per_call,153015.0,153015.0,B
+A2_bytes_payload,rpc_persistent_bin,rpc_persistent_bin,65536,p50_ms,0.3681,0.3681,ms
+A2_bytes_payload,rpc_persistent_bin,rpc_persistent_bin,65536,wire_bytes_per_call,131153.0,131153.0,B
+A2_bytes_payload,rpc_persistent_auto,rpc_persistent_auto,65536,p50_ms,0.347,0.347,ms
+A2_bytes_payload,rpc_persistent_auto,rpc_persistent_auto,65536,wire_bytes_per_call,131153.0,131153.0,B
+A2_bytes_payload,rpc_persistent_json,rpc_persistent_json,262144,p50_ms,6.9097,6.9097,ms
+A2_bytes_payload,rpc_persistent_json,rpc_persistent_json,262144,wire_bytes_per_call,611767.0,611767.0,B
+A2_bytes_payload,rpc_persistent_bin,rpc_persistent_bin,262144,p50_ms,2.0721,2.0721,ms
+A2_bytes_payload,rpc_persistent_bin,rpc_persistent_bin,262144,wire_bytes_per_call,524369.0,524369.0,B
+A2_bytes_payload,rpc_persistent_auto,rpc_persistent_auto,262144,p50_ms,1.7661,1.7661,ms
+A2_bytes_payload,rpc_persistent_auto,rpc_persistent_auto,262144,wire_bytes_per_call,524369.0,524369.0,B
+A3_throughput,legacy_line_json,legacy_line_json,1,ops_per_s,666.25,666.25,ops/s
+A3_throughput,legacy_line_json,legacy_line_json,1,p95_ms,1.5428,1.5428,ms
+A3_throughput,rpc_percall_json,rpc_percall_json,1,ops_per_s,487.5,487.5,ops/s
+A3_throughput,rpc_percall_json,rpc_percall_json,1,p95_ms,3.8549,3.8549,ms
+A3_throughput,rpc_persistent_json,rpc_persistent_json,1,ops_per_s,4323.75,4323.75,ops/s
+A3_throughput,rpc_persistent_json,rpc_persistent_json,1,p95_ms,0.2976,0.2976,ms
+A3_throughput,rpc_persistent_bin,rpc_persistent_bin,1,ops_per_s,5022.5,5022.5,ops/s
+A3_throughput,rpc_persistent_bin,rpc_persistent_bin,1,p95_ms,0.2642,0.2642,ms
+A3_throughput,rpc_persistent_auto,rpc_persistent_auto,1,ops_per_s,3970.0,3970.0,ops/s
+A3_throughput,rpc_persistent_auto,rpc_persistent_auto,1,p95_ms,0.347,0.347,ms
+A3_throughput,rest_keepalive,rest_keepalive,1,ops_per_s,1753.75,1753.75,ops/s
+A3_throughput,rest_keepalive,rest_keepalive,1,p95_ms,0.7203,0.7203,ms
+A3_throughput,rpc_persistent_bin_batch10,rpc_persistent_bin_batch10,1,ops_per_s,13712.5,13712.5,ops/s
+A3_throughput,legacy_line_json,legacy_line_json,2,ops_per_s,1102.5,1102.5,ops/s
+A3_throughput,legacy_line_json,legacy_line_json,2,p95_ms,2.9644,2.9644,ms
+A3_throughput,rpc_percall_json,rpc_percall_json,2,ops_per_s,1028.75,1028.75,ops/s
+A3_throughput,rpc_percall_json,rpc_percall_json,2,p95_ms,2.7206,2.7206,ms
+A3_throughput,rpc_persistent_json,rpc_persistent_json,2,ops_per_s,7701.25,7701.25,ops/s
+A3_throughput,rpc_persistent_json,rpc_persistent_json,2,p95_ms,0.3209,0.3209,ms
+A3_throughput,rpc_persistent_bin,rpc_persistent_bin,2,ops_per_s,6697.5,6697.5,ops/s
+A3_throughput,rpc_persistent_bin,rpc_persistent_bin,2,p95_ms,0.3691,0.3691,ms
+A3_throughput,rpc_persistent_auto,rpc_persistent_auto,2,ops_per_s,6515.0,6515.0,ops/s
+A3_throughput,rpc_persistent_auto,rpc_persistent_auto,2,p95_ms,0.3704,0.3704,ms
+A3_throughput,rest_keepalive,rest_keepalive,2,ops_per_s,2338.75,2338.75,ops/s
+A3_throughput,rest_keepalive,rest_keepalive,2,p95_ms,1.1764,1.1764,ms
+A3_throughput,rpc_persistent_bin_batch10,rpc_persistent_bin_batch10,2,ops_per_s,20237.5,20237.5,ops/s
+A3_throughput,legacy_line_json,legacy_line_json,4,ops_per_s,755.0,755.0,ops/s
+A3_throughput,legacy_line_json,legacy_line_json,4,p95_ms,14.0304,14.0304,ms
+A3_throughput,rpc_percall_json,rpc_percall_json,4,ops_per_s,1363.75,1363.75,ops/s
+A3_throughput,rpc_percall_json,rpc_percall_json,4,p95_ms,4.6094,4.6094,ms
+A3_throughput,rpc_persistent_json,rpc_persistent_json,4,ops_per_s,6621.25,6621.25,ops/s
+A3_throughput,rpc_persistent_json,rpc_persistent_json,4,p95_ms,0.9574,0.9574,ms
+A3_throughput,rpc_persistent_bin,rpc_persistent_bin,4,ops_per_s,7006.25,7006.25,ops/s
+A3_throughput,rpc_persistent_bin,rpc_persistent_bin,4,p95_ms,0.869,0.869,ms
+A3_throughput,rpc_persistent_auto,rpc_persistent_auto,4,ops_per_s,6183.75,6183.75,ops/s
+A3_throughput,rpc_persistent_auto,rpc_persistent_auto,4,p95_ms,0.9992,0.9992,ms
+A3_throughput,rest_keepalive,rest_keepalive,4,ops_per_s,2601.25,2601.25,ops/s
+A3_throughput,rest_keepalive,rest_keepalive,4,p95_ms,2.2308,2.2308,ms
+A3_throughput,rpc_persistent_bin_batch10,rpc_persistent_bin_batch10,4,ops_per_s,20400.0,20400.0,ops/s
+A3_throughput,legacy_line_json,legacy_line_json,8,ops_per_s,1838.75,1838.75,ops/s
+A3_throughput,legacy_line_json,legacy_line_json,8,p95_ms,6.2587,6.2587,ms
+A3_throughput,rpc_percall_json,rpc_percall_json,8,ops_per_s,1101.25,1101.25,ops/s
+A3_throughput,rpc_percall_json,rpc_percall_json,8,p95_ms,17.2913,17.2913,ms
+A3_throughput,rpc_persistent_json,rpc_persistent_json,8,ops_per_s,6762.5,6762.5,ops/s
+A3_throughput,rpc_persistent_json,rpc_persistent_json,8,p95_ms,2.1204,2.1204,ms
+A3_throughput,rpc_persistent_bin,rpc_persistent_bin,8,ops_per_s,7062.5,7062.5,ops/s
+A3_throughput,rpc_persistent_bin,rpc_persistent_bin,8,p95_ms,2.0364,2.0364,ms
+A3_throughput,rpc_persistent_auto,rpc_persistent_auto,8,ops_per_s,6020.0,6020.0,ops/s
+A3_throughput,rpc_persistent_auto,rpc_persistent_auto,8,p95_ms,2.3169,2.3169,ms
+A3_throughput,rest_keepalive,rest_keepalive,8,ops_per_s,2871.25,2871.25,ops/s
+A3_throughput,rest_keepalive,rest_keepalive,8,p95_ms,4.6054,4.6054,ms
+A3_throughput,rpc_persistent_bin_batch10,rpc_persistent_bin_batch10,8,ops_per_s,23287.5,23287.5,ops/s
+A3_throughput,legacy_line_json,legacy_line_json,16,ops_per_s,1746.25,1746.25,ops/s
+A3_throughput,legacy_line_json,legacy_line_json,16,p95_ms,12.5132,12.5132,ms
+A3_throughput,rpc_percall_json,rpc_percall_json,16,ops_per_s,1057.5,1057.5,ops/s
+A3_throughput,rpc_percall_json,rpc_percall_json,16,p95_ms,21.2604,21.2604,ms
+A3_throughput,rpc_persistent_json,rpc_persistent_json,16,ops_per_s,5487.5,5487.5,ops/s
+A3_throughput,rpc_persistent_json,rpc_persistent_json,16,p95_ms,2.5583,2.5583,ms
+A3_throughput,rpc_persistent_bin,rpc_persistent_bin,16,ops_per_s,5336.25,5336.25,ops/s
+A3_throughput,rpc_persistent_bin,rpc_persistent_bin,16,p95_ms,2.8161,2.8161,ms
+A3_throughput,rpc_persistent_auto,rpc_persistent_auto,16,ops_per_s,4456.25,4456.25,ops/s
+A3_throughput,rpc_persistent_auto,rpc_persistent_auto,16,p95_ms,3.5868,3.5868,ms
+A3_throughput,rest_keepalive,rest_keepalive,16,ops_per_s,2720.0,2720.0,ops/s
+A3_throughput,rest_keepalive,rest_keepalive,16,p95_ms,11.1946,11.1946,ms
+A3_throughput,rpc_persistent_bin_batch10,rpc_persistent_bin_batch10,16,ops_per_s,21275.0,21275.0,ops/s
+A4_marshalling,rate_request/json,json,rate_request,encoded_bytes,69,69.0,B
+A4_marshalling,rate_request/json,json,rate_request,encode_decode_us,23.5397,23.5397,us
+A4_marshalling,rate_request/bin,bin,rate_request,encoded_bytes,65,65.0,B
+A4_marshalling,rate_request/bin,bin,rate_request,encode_decode_us,42.2225,42.2225,us
+A4_marshalling,cdr_batch_100/json,json,cdr_batch_100,encoded_bytes,9091,9091.0,B
+A4_marshalling,cdr_batch_100/json,json,cdr_batch_100,encode_decode_us,408.7319,408.7319,us
+A4_marshalling,cdr_batch_100/bin,bin,cdr_batch_100,encoded_bytes,7792,7792.0,B
+A4_marshalling,cdr_batch_100/bin,bin,cdr_batch_100,encode_decode_us,2259.2005,2259.2005,us
+A4_marshalling,block_64KB/json,json,block_64KB,encoded_bytes,87399,87399.0,B
+A4_marshalling,block_64KB/json,json,block_64KB,encode_decode_us,796.9427,796.9427,us
+A4_marshalling,block_64KB/bin,bin,block_64KB,encoded_bytes,65545,65545.0,B
+A4_marshalling,block_64KB/bin,bin,block_64KB,encode_decode_us,12.1297,12.1297,us
+A5_stub_overhead,stub,stub,,p50_ms,0.1353,0.1353,ms
+A5_stub_overhead,raw_call,raw_call,,p50_ms,0.1325,0.1325,ms
+A5_stub_overhead,server,server,,rss_mb,27.5,27.5,MB
+A5_stub_overhead,server,server,,connections_accepted,6155,6155.0,count
+B1_semantics_cost,alo,alo,,p50_ms_no_loss,0.1331,0.1331,ms
+B1_semantics_cost,amo,amo,,p50_ms_no_loss,0.1407,0.1407,ms
+B2_semantics_loss,maybe (no retry),maybe (no retry),,expected_value,150,150.0,count
+B2_semantics_loss,maybe (no retry),maybe (no retry),,final_value,132,132.0,count
+B2_semantics_loss,maybe (no retry),maybe (no retry),,error_vs_expected,-18,-18.0,count
+B2_semantics_loss,maybe (no retry),maybe (no retry),,calls_failed_to_caller,34,34.0,count
+B2_semantics_loss,maybe (no retry),maybe (no retry),,client_retries,0,0.0,count
+B2_semantics_loss,maybe (no retry),maybe (no retry),,server_executions,135,135.0,count
+B2_semantics_loss,maybe (no retry),maybe (no retry),,dedupe_hits,0,0.0,count
+B2_semantics_loss,maybe (no retry),maybe (no retry),,dedupe_table_entries,0,0.0,count
+B2_semantics_loss,at_least_once + retry,at_least_once + retry,,expected_value,150,150.0,count
+B2_semantics_loss,at_least_once + retry,at_least_once + retry,,final_value,187,187.0,count
+B2_semantics_loss,at_least_once + retry,at_least_once + retry,,error_vs_expected,37,37.0,count
+B2_semantics_loss,at_least_once + retry,at_least_once + retry,,calls_failed_to_caller,0,0.0,count
+B2_semantics_loss,at_least_once + retry,at_least_once + retry,,client_retries,68,68.0,count
+B2_semantics_loss,at_least_once + retry,at_least_once + retry,,server_executions,190,190.0,count
+B2_semantics_loss,at_least_once + retry,at_least_once + retry,,dedupe_hits,0,0.0,count
+B2_semantics_loss,at_least_once + retry,at_least_once + retry,,dedupe_table_entries,0,0.0,count
+B2_semantics_loss,at_most_once + retry,at_most_once + retry,,expected_value,150,150.0,count
+B2_semantics_loss,at_most_once + retry,at_most_once + retry,,final_value,150,150.0,count
+B2_semantics_loss,at_most_once + retry,at_most_once + retry,,error_vs_expected,0,0.0,count
+B2_semantics_loss,at_most_once + retry,at_most_once + retry,,calls_failed_to_caller,0,0.0,count
+B2_semantics_loss,at_most_once + retry,at_most_once + retry,,client_retries,55,55.0,count
+B2_semantics_loss,at_most_once + retry,at_most_once + retry,,server_executions,153,153.0,count
+B2_semantics_loss,at_most_once + retry,at_most_once + retry,,dedupe_hits,35,35.0,count
+B2_semantics_loss,at_most_once + retry,at_most_once + retry,,dedupe_table_entries,150,150.0,count
+B2_semantics_loss,at_least_once + idempotent op,at_least_once + idempotent op,,expected_value,150,150.0,count
+B2_semantics_loss,at_least_once + idempotent op,at_least_once + idempotent op,,final_value,150,150.0,count
+B2_semantics_loss,at_least_once + idempotent op,at_least_once + idempotent op,,error_vs_expected,0,0.0,count
+B2_semantics_loss,at_least_once + idempotent op,at_least_once + idempotent op,,calls_failed_to_caller,0,0.0,count
+B2_semantics_loss,at_least_once + idempotent op,at_least_once + idempotent op,,client_retries,71,71.0,count
+B2_semantics_loss,at_least_once + idempotent op,at_least_once + idempotent op,,server_executions,199,199.0,count
+B2_semantics_loss,at_least_once + idempotent op,at_least_once + idempotent op,,dedupe_hits,0,0.0,count
+B2_semantics_loss,at_least_once + idempotent op,at_least_once + idempotent op,,dedupe_table_entries,0,0.0,count
+C1_consistency,nocache,nocache,,reads_checked,2302,2302.0,count
+C1_consistency,nocache,nocache,,stale_reads_after_write_acked,0,0.0,count
+C1_consistency,nocache,nocache,,max_staleness_s,0.0,0.0,s
+C1_consistency,nocache,nocache,,monotonic_read_violations,0,0.0,count
+C1_consistency,nocache,nocache,,read_p50_ms,1.5509,1.5509,ms
+C1_consistency,nocache,nocache,,remote_calls_total,2317,2317.0,count
+C1_consistency,nocache,nocache,,invalidations_sent,0,0.0,count
+C1_consistency,lease,lease,,reads_checked,4359,4359.0,count
+C1_consistency,lease,lease,,stale_reads_after_write_acked,3153,3153.0,count
+C1_consistency,lease,lease,,max_staleness_s,0.4897,0.4897,s
+C1_consistency,lease,lease,,monotonic_read_violations,0,0.0,count
+C1_consistency,lease,lease,,read_p50_ms,0.8192,0.8192,ms
+C1_consistency,lease,lease,,remote_calls_total,22,22.0,count
+C1_consistency,lease,lease,,invalidations_sent,0,0.0,count
+C1_consistency,invalidate,invalidate,,reads_checked,4361,4361.0,count
+C1_consistency,invalidate,invalidate,,stale_reads_after_write_acked,0,0.0,count
+C1_consistency,invalidate,invalidate,,max_staleness_s,0.0,0.0,s
+C1_consistency,invalidate,invalidate,,monotonic_read_violations,0,0.0,count
+C1_consistency,invalidate,invalidate,,read_p50_ms,0.8233,0.8233,ms
+C1_consistency,invalidate,invalidate,,remote_calls_total,77,77.0,count
+C1_consistency,invalidate,invalidate,,invalidations_sent,37,37.0,count
+C2_read_ratio,nocache_read=50,nocache,50,ops_per_s,1858.75,1858.75,ops/s
+C2_read_ratio,nocache_read=50,nocache,50,mean_ms,2.1556,2.1556,ms
+C2_read_ratio,nocache_read=50,nocache,50,p95_ms,3.5646,3.5646,ms
+C2_read_ratio,nocache_read=50,nocache,50,messages_per_op,1.0706,1.0706,msg/op
+C2_read_ratio,nocache_read=50,nocache,50,hit_ratio,0.0,0.0,ratio
+C2_read_ratio,nocache_read=90,nocache,90,ops_per_s,2058.75,2058.75,ops/s
+C2_read_ratio,nocache_read=90,nocache,90,mean_ms,1.9406,1.9406,ms
+C2_read_ratio,nocache_read=90,nocache,90,p95_ms,3.1665,3.1665,ms
+C2_read_ratio,nocache_read=90,nocache,90,messages_per_op,0.9405,0.9405,msg/op
+C2_read_ratio,nocache_read=90,nocache,90,hit_ratio,0.0,0.0,ratio
+C2_read_ratio,nocache_read=99,nocache,99,ops_per_s,2045.0,2045.0,ops/s
+C2_read_ratio,nocache_read=99,nocache,99,mean_ms,1.9566,1.9566,ms
+C2_read_ratio,nocache_read=99,nocache,99,p95_ms,3.1702,3.1702,ms
+C2_read_ratio,nocache_read=99,nocache,99,messages_per_op,1.0251,1.0251,msg/op
+C2_read_ratio,nocache_read=99,nocache,99,hit_ratio,0.0,0.0,ratio
+C2_read_ratio,lease_read=50,lease,50,ops_per_s,1533.75,1533.75,ops/s
+C2_read_ratio,lease_read=50,lease,50,mean_ms,2.5633,2.5633,ms
+C2_read_ratio,lease_read=50,lease,50,p95_ms,4.4735,4.4735,ms
+C2_read_ratio,lease_read=50,lease,50,messages_per_op,0.6186,0.6186,msg/op
+C2_read_ratio,lease_read=50,lease,50,hit_ratio,0.7229,0.7229,ratio
+C2_read_ratio,lease_read=90,lease,90,ops_per_s,3152.5,3152.5,ops/s
+C2_read_ratio,lease_read=90,lease,90,mean_ms,1.2665,1.2665,ms
+C2_read_ratio,lease_read=90,lease,90,p95_ms,2.2349,2.2349,ms
+C2_read_ratio,lease_read=90,lease,90,messages_per_op,0.1229,0.1229,msg/op
+C2_read_ratio,lease_read=90,lease,90,hit_ratio,0.7358,0.7358,ratio
+C2_read_ratio,lease_read=99,lease,99,ops_per_s,3213.75,3213.75,ops/s
+C2_read_ratio,lease_read=99,lease,99,mean_ms,1.2435,1.2435,ms
+C2_read_ratio,lease_read=99,lease,99,p95_ms,1.9065,1.9065,ms
+C2_read_ratio,lease_read=99,lease,99,messages_per_op,0.0303,0.0303,msg/op
+C2_read_ratio,lease_read=99,lease,99,hit_ratio,0.7396,0.7396,ratio
+C2_read_ratio,invalidate_read=50,invalidate,50,ops_per_s,1630.0,1630.0,ops/s
+C2_read_ratio,invalidate_read=50,invalidate,50,mean_ms,2.4895,2.4895,ms
+C2_read_ratio,invalidate_read=50,invalidate,50,p95_ms,4.6417,4.6417,ms
+C2_read_ratio,invalidate_read=50,invalidate,50,messages_per_op,1.6656,1.6656,msg/op
+C2_read_ratio,invalidate_read=50,invalidate,50,hit_ratio,0.2793,0.2793,ratio
+C2_read_ratio,invalidate_read=90,invalidate,90,ops_per_s,2178.75,2178.75,ops/s
+C2_read_ratio,invalidate_read=90,invalidate,90,mean_ms,1.8331,1.8331,ms
+C2_read_ratio,invalidate_read=90,invalidate,90,p95_ms,4.4194,4.4194,ms
+C2_read_ratio,invalidate_read=90,invalidate,90,messages_per_op,0.6535,0.6535,msg/op
+C2_read_ratio,invalidate_read=90,invalidate,90,hit_ratio,0.5688,0.5688,ratio
+C2_read_ratio,invalidate_read=99,invalidate,99,ops_per_s,2992.5,2992.5,ops/s
+C2_read_ratio,invalidate_read=99,invalidate,99,mean_ms,1.336,1.336,ms
+C2_read_ratio,invalidate_read=99,invalidate,99,p95_ms,2.2058,2.2058,ms
+C2_read_ratio,invalidate_read=99,invalidate,99,messages_per_op,0.1119,0.1119,msg/op
+C2_read_ratio,invalidate_read=99,invalidate,99,hit_ratio,0.713,0.713,ratio
+C3_synchronisation,naive_read_modify_write,naive_read_modify_write,,expected,120,120.0,count
+C3_synchronisation,naive_read_modify_write,naive_read_modify_write,,final,39,39.0,count
+C3_synchronisation,naive_read_modify_write,naive_read_modify_write,,lost_updates,81,81.0,count
+C3_synchronisation,naive_read_modify_write,naive_read_modify_write,,retries,0,0.0,count
+C3_synchronisation,naive_read_modify_write,naive_read_modify_write,,seconds,0.2026,0.2026,s
+C3_synchronisation,compare_and_swap,compare_and_swap,,expected,120,120.0,count
+C3_synchronisation,compare_and_swap,compare_and_swap,,final,120,120.0,count
+C3_synchronisation,compare_and_swap,compare_and_swap,,lost_updates,0,0.0,count
+C3_synchronisation,compare_and_swap,compare_and_swap,,retries,222,222.0,count
+C3_synchronisation,compare_and_swap,compare_and_swap,,seconds,0.594,0.594,s
+C3_synchronisation,fetch_add,fetch_add,,expected,120,120.0,count
+C3_synchronisation,fetch_add,fetch_add,,final,120,120.0,count
+C3_synchronisation,fetch_add,fetch_add,,lost_updates,0,0.0,count
+C3_synchronisation,fetch_add,fetch_add,,retries,0,0.0,count
+C3_synchronisation,fetch_add,fetch_add,,seconds,0.1312,0.1312,s
+C4_fault_tolerance,unreachable_holder,unreachable_holder,,write_latency_s,0.3972,0.3972,s
+C4_fault_tolerance,unreachable_holder,unreachable_holder,,lease_s,0.6,0.6,s
+C4_fault_tolerance,unreachable_holder,unreachable_holder,,reader_sees_new_value_after_heal,True,1,bool
+C4_fault_tolerance,home_restart,home_restart,,restart_s,1.9398,1.9398,s
+C4_fault_tolerance,home_restart,home_restart,,value_and_version_survived,True,1,bool
+C4_fault_tolerance,home_restart,home_restart,,first_write_after_restart_s,0.0069,0.0069,s
+C4_fault_tolerance,home_restart,home_restart,,counter_write_after_restart_s,0.0026,0.0026,s
+C4_fault_tolerance,home_restart,home_restart,,lease_s,0.6,0.6,s

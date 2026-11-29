@@ -1,0 +1,9 @@
+variant,op,requests,mean_ms,p50_ms,p95_ms,p99_ms
+read:direct,get,668,41.774,36.442,85.931,116.859
+read:gateway_R1,get,430,65.429,56.869,126.153,274.664
+read:gateway_R2,get,530,52.588,46.844,97.37,139.159
+read:gateway_R3,get,314,89.396,69.87,194.288,369.772
+write:direct,apply,637,43.766,38.135,87.914,126.956
+write:gateway_R1,apply,402,69.633,56.082,163.388,228.918
+write:gateway_R2,apply,307,90.173,79.549,206.851,261.442
+write:gateway_R3,apply,207,134.963,103.191,396.377,526.984

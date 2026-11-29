@@ -223,7 +223,7 @@ class FakeCluster:
 
 class ReplicatedTransactionTests(unittest.TestCase):
     def setUp(self):
-        self.tmp = tempfile.TemporaryDirectory()
+        self.tmp = tempfile.TemporaryDirectory(ignore_cleanup_errors=True)
         self.cluster = FakeCluster(self.tmp.name)
         self.patches = [mock.patch.object(tpc, "send_json", self.cluster.send_json)]
         for p in self.patches:

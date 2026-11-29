@@ -21,6 +21,9 @@ x-common-env: &common-env
   NS_SVC_HOST: ns-svc
   BILLING_API_HOST: billing-api       # lets the Week 9 experiment test access over HTTP
   NAMING_MODE: "${NAMING_MODE:-prefix}"
+  NAMENODE_HOST: namenode             # Weeks 11-12: DFS metadata server
+  NAMENODE_PORT: "5031"
+  DATA_DIR: /data                     # Weeks 11-12: DSM stores, DFS blocks and CDR logs live in the node volumes
 
 services:
   ledger:
@@ -114,7 +117,7 @@ services:
     volumes:
       - node3_data:/data
       - ./powerbi/dashboard_data:/app/powerbi/dashboard_data
-    ports: ["5003:5003"]
+    ports: ["5003:5003", "6003:6003"]   # legacy port, RPC port (Week 11)
     restart: unless-stopped
 
   node4:
@@ -129,7 +132,7 @@ services:
     volumes:
       - node4_data:/data
       - ./powerbi/dashboard_data:/app/powerbi/dashboard_data
-    ports: ["5004:5004"]
+    ports: ["5004:5004", "6004:6004"]   # legacy port, RPC port (Week 11)
     restart: unless-stopped
 
   node5:
@@ -144,7 +147,7 @@ services:
     volumes:
       - node5_data:/data
       - ./powerbi/dashboard_data:/app/powerbi/dashboard_data
-    ports: ["5005:5005"]
+    ports: ["5005:5005", "6005:6005"]   # legacy port, RPC port (Week 11)
     restart: unless-stopped
 
   node6:
@@ -159,7 +162,27 @@ services:
     volumes:
       - node6_data:/data
       - ./powerbi/dashboard_data:/app/powerbi/dashboard_data
-    ports: ["5006:5006"]
+    ports: ["5006:5006", "6006:6006"]   # legacy port, RPC port (Week 11)
+    restart: unless-stopped
+
+  namenode:
+    image: distributed-telecom-billing:assignment3
+    build: .
+    command: ["python", "dfs/namenode_main.py"]
+    environment:
+      <<: *common-env
+      DFS_PLACEMENT: "${DFS_PLACEMENT:-zone_aware}"
+      DFS_REPAIR_MODE: "${DFS_REPAIR_MODE:-detector}"
+      DFS_REPLICATION: "${DFS_REPLICATION:-2}"
+    volumes:
+      - namenode_data:/data
+      - ./results:/app/results
+    ports: ["5031:5031"]
+    depends_on:
+      - node3
+      - node4
+      - node5
+      - node6
     restart: unless-stopped
 
   node2:
@@ -188,6 +211,7 @@ services:
       - node4
       - node5
       - node6
+      - namenode
     restart: unless-stopped
 
   billing-api:
@@ -301,6 +325,47 @@ services:
     environment:
       SPARK_LOCAL_IP: 127.0.0.1
 
+  # ---------------- Week 11 and 12 practical experiments (start the stack first) ----------------
+  week11-rpc-dsm:
+    image: distributed-telecom-billing:assignment3
+    build: .
+    profiles: ["week11"]
+    command: ["python", "experiments/week11_rpc_dsm.py"]
+    environment:
+      <<: *common-env
+    volumes:
+      - ./results:/app/results
+    depends_on:
+      - node2
+
+  week12-capstone:
+    image: distributed-telecom-billing:assignment3
+    build: .
+    profiles: ["week12"]
+    command: ["python", "experiments/week12_capstone.py"]
+    environment:
+      <<: *common-env
+    volumes:
+      - ./results:/app/results
+    depends_on:
+      - node2
+
+  spark-analytics-week11-12:
+    image: apache/spark:3.5.1
+    profiles: ["analytics1112"]
+    user: root
+    working_dir: /opt/spark/work-dir
+    command:
+      - /opt/spark/bin/spark-submit
+      - /opt/app/rpc_dfs_analytics.py
+      - /opt/results
+      - /opt/results/spark_analytics
+    volumes:
+      - ./analytics:/opt/app:ro
+      - ./results:/opt/results
+    environment:
+      SPARK_LOCAL_IP: 127.0.0.1
+
 volumes:
   ns_central_data:
   ns_root_data:
@@ -313,3 +378,4 @@ volumes:
   node4_data:
   node5_data:
   node6_data:
+  namenode_data:

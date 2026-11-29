@@ -71,3 +71,26 @@ NAMING_TTL_S = float(os.getenv("NAMING_TTL_S", "5"))  # cache lifetime of the dn
 ACCOUNT_PREFIX_DIGITS = int(os.getenv("ACCOUNT_PREFIX_DIGITS", "3"))   # acct.C000xx -> partition acct.C000
 ACCOUNT_REPLICATION = int(os.getenv("ACCOUNT_REPLICATION", "2"))
 STATIC_MAP_PATH = os.getenv("STATIC_MAP_PATH", "data/static_map.json")
+
+
+# ---------------------------------------------------------------------------
+# Weeks 11-12 - RPC, distributed shared state (DSM), distributed file system, capstone
+# ---------------------------------------------------------------------------
+RPC_PORT_OFFSET = int(os.getenv("RPC_PORT_OFFSET", "1000"))     # NODE-3 legacy :5003 -> RPC :6003
+RPC_NODES = {n: (h, p + RPC_PORT_OFFSET) for n, (h, p) in RATING_NODES.items()}
+NAMENODE_ADDR = (os.getenv("NAMENODE_HOST", "127.0.0.1"), int(os.getenv("NAMENODE_PORT", "5031")))
+RPC_TIMEOUT = float(os.getenv("RPC_TIMEOUT", "2.0"))
+
+DSM_PARTITIONS = int(os.getenv("DSM_PARTITIONS", "8"))           # dsm.p0 .. dsm.p7, homes spread over the nodes
+DSM_PROTOCOL = os.getenv("DSM_PROTOCOL", "invalidate")           # nocache | lease | invalidate
+DSM_LEASE_S = float(os.getenv("DSM_LEASE_S", "2.0"))
+DSM_CACHE_CAPACITY = int(os.getenv("DSM_CACHE_CAPACITY", "1024"))
+
+DFS_BLOCK_SIZE = int(os.getenv("DFS_BLOCK_SIZE", str(256 * 1024)))
+DFS_REPLICATION = int(os.getenv("DFS_REPLICATION", "2"))
+DFS_PLACEMENT = os.getenv("DFS_PLACEMENT", "zone_aware")         # random | least_used | zone_aware
+DFS_REPAIR_MODE = os.getenv("DFS_REPAIR_MODE", "detector")       # detector (proposed) | report (baseline)
+DFS_ZONES = {"NODE-3": "zone-A", "NODE-4": "zone-A", "NODE-5": "zone-B", "NODE-6": "zone-B"}
+CDR_BATCH_SIZE = int(os.getenv("CDR_BATCH_SIZE", "100"))
+
+DATA_DIR = os.getenv("DATA_DIR", "data")             # where DSM stores, DFS blocks, CDR logs and the NameNode database live

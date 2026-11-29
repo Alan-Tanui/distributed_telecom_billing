@@ -1,0 +1,9 @@
+variant,mean_ms,experiment_mean_ms,difference_ms
+read:direct,41.774,41.774,0.0
+read:gateway_R1,65.429,65.429,0.0
+read:gateway_R2,52.588,52.588,0.0
+read:gateway_R3,89.396,89.396,0.0
+write:direct,43.766,43.766,0.0
+write:gateway_R1,69.633,69.633,0.0
+write:gateway_R2,90.173,90.173,0.0
+write:gateway_R3,134.963,134.963,0.0

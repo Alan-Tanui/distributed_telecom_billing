@@ -1,0 +1,2119 @@
+{
+  "environment": {
+    "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "cpu_count": 1,
+    "memory": "4087660 kB",
+    "in_docker": false,
+    "date": "2026-11-28 03:55:06",
+    "network": "loopback 127.0.0.1 (bandwidth/latency emulated where stated)",
+    "git_or_zip": "see REPRODUCIBILITY.md",
+    "args": {
+      "parts": "D1,D2",
+      "users": 8,
+      "window": 6.0,
+      "fail_window": 11.0,
+      "fault_s": 4.0,
+      "sweep_window": 3.5,
+      "bandwidth": 40.0,
+      "file_mb": 2,
+      "zone_files": 30,
+      "outage": 14.0,
+      "seed": 42,
+      "tag": "_D1D2",
+      "factors": "",
+      "quick": false
+    }
+  },
+  "summary": [
+    {
+      "experiment": "D1_write_mode",
+      "variant": "pipeline_R=1",
+      "series": "pipeline",
+      "param_num": 1,
+      "metric": "write_MBps",
+      "value": 4.1669,
+      "value_num": 4.1669,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "pipeline_R=1",
+      "series": "pipeline",
+      "param_num": 1,
+      "metric": "read_MBps",
+      "value": 18.1627,
+      "value_num": 18.1627,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "pipeline_R=1",
+      "series": "pipeline",
+      "param_num": 1,
+      "metric": "link_Mbps",
+      "value": 40.0,
+      "value_num": 40.0,
+      "unit": "Mbps"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "fanout_R=1",
+      "series": "fanout",
+      "param_num": 1,
+      "metric": "write_MBps",
+      "value": 4.1826,
+      "value_num": 4.1826,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "fanout_R=1",
+      "series": "fanout",
+      "param_num": 1,
+      "metric": "read_MBps",
+      "value": 18.1112,
+      "value_num": 18.1112,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "fanout_R=1",
+      "series": "fanout",
+      "param_num": 1,
+      "metric": "link_Mbps",
+      "value": 40.0,
+      "value_num": 40.0,
+      "unit": "Mbps"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "pipeline_R=2",
+      "series": "pipeline",
+      "param_num": 2,
+      "metric": "write_MBps",
+      "value": 3.7628,
+      "value_num": 3.7628,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "pipeline_R=2",
+      "series": "pipeline",
+      "param_num": 2,
+      "metric": "read_MBps",
+      "value": 12.3814,
+      "value_num": 12.3814,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "pipeline_R=2",
+      "series": "pipeline",
+      "param_num": 2,
+      "metric": "link_Mbps",
+      "value": 40.0,
+      "value_num": 40.0,
+      "unit": "Mbps"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "fanout_R=2",
+      "series": "fanout",
+      "param_num": 2,
+      "metric": "write_MBps",
+      "value": 2.2265,
+      "value_num": 2.2265,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "fanout_R=2",
+      "series": "fanout",
+      "param_num": 2,
+      "metric": "read_MBps",
+      "value": 12.4479,
+      "value_num": 12.4479,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "fanout_R=2",
+      "series": "fanout",
+      "param_num": 2,
+      "metric": "link_Mbps",
+      "value": 40.0,
+      "value_num": 40.0,
+      "unit": "Mbps"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "pipeline_R=3",
+      "series": "pipeline",
+      "param_num": 3,
+      "metric": "write_MBps",
+      "value": 3.0938,
+      "value_num": 3.0938,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "pipeline_R=3",
+      "series": "pipeline",
+      "param_num": 3,
+      "metric": "read_MBps",
+      "value": 12.4511,
+      "value_num": 12.4511,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "pipeline_R=3",
+      "series": "pipeline",
+      "param_num": 3,
+      "metric": "link_Mbps",
+      "value": 40.0,
+      "value_num": 40.0,
+      "unit": "Mbps"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "fanout_R=3",
+      "series": "fanout",
+      "param_num": 3,
+      "metric": "write_MBps",
+      "value": 1.5187,
+      "value_num": 1.5187,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "fanout_R=3",
+      "series": "fanout",
+      "param_num": 3,
+      "metric": "read_MBps",
+      "value": 12.4054,
+      "value_num": 12.4054,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_write_mode",
+      "variant": "fanout_R=3",
+      "series": "fanout",
+      "param_num": 3,
+      "metric": "link_Mbps",
+      "value": 40.0,
+      "value_num": 40.0,
+      "unit": "Mbps"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=1024",
+      "series": "write",
+      "param_num": 1024,
+      "metric": "write_ms_per_file",
+      "value": 1.5287,
+      "value_num": 1.5287,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=1024",
+      "series": "read",
+      "param_num": 1024,
+      "metric": "read_ms_per_file",
+      "value": 0.6941,
+      "value_num": 0.6941,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=1024",
+      "series": "write_MBps",
+      "param_num": 1024,
+      "metric": "write_MBps",
+      "value": 0.6388,
+      "value_num": 0.6388,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=16384",
+      "series": "write",
+      "param_num": 16384,
+      "metric": "write_ms_per_file",
+      "value": 8.0116,
+      "value_num": 8.0116,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=16384",
+      "series": "read",
+      "param_num": 16384,
+      "metric": "read_ms_per_file",
+      "value": 3.926,
+      "value_num": 3.926,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=16384",
+      "series": "write_MBps",
+      "param_num": 16384,
+      "metric": "write_MBps",
+      "value": 1.9503,
+      "value_num": 1.9503,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=262144",
+      "series": "write",
+      "param_num": 262144,
+      "metric": "write_ms_per_file",
+      "value": 109.8527,
+      "value_num": 109.8527,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=262144",
+      "series": "read",
+      "param_num": 262144,
+      "metric": "read_ms_per_file",
+      "value": 54.3236,
+      "value_num": 54.3236,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=262144",
+      "series": "write_MBps",
+      "param_num": 262144,
+      "metric": "write_MBps",
+      "value": 2.2758,
+      "value_num": 2.2758,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=2097152",
+      "series": "write",
+      "param_num": 2097152,
+      "metric": "write_ms_per_file",
+      "value": 296.9109,
+      "value_num": 296.9109,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=2097152",
+      "series": "read",
+      "param_num": 2097152,
+      "metric": "read_ms_per_file",
+      "value": 159.6059,
+      "value_num": 159.6059,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=2097152",
+      "series": "write_MBps",
+      "param_num": 2097152,
+      "metric": "write_MBps",
+      "value": 6.736,
+      "value_num": 6.736,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=8388608",
+      "series": "write",
+      "param_num": 8388608,
+      "metric": "write_ms_per_file",
+      "value": 991.685,
+      "value_num": 991.685,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=8388608",
+      "series": "read",
+      "param_num": 8388608,
+      "metric": "read_ms_per_file",
+      "value": 444.9778,
+      "value_num": 444.9778,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D1_data_volume",
+      "variant": "size=8388608",
+      "series": "write_MBps",
+      "param_num": 8388608,
+      "metric": "write_MBps",
+      "value": 8.0671,
+      "value_num": 8.0671,
+      "unit": "MB/s"
+    },
+    {
+      "experiment": "D1_integrity",
+      "variant": "corrupt_one_replica",
+      "series": "integrity",
+      "param_num": "",
+      "metric": "read_still_correct",
+      "value": true,
+      "value_num": 1,
+      "unit": "bool"
+    },
+    {
+      "experiment": "D1_integrity",
+      "variant": "corrupt_one_replica",
+      "series": "integrity",
+      "param_num": "",
+      "metric": "corrupt_replicas_detected",
+      "value": 1,
+      "value_num": 1.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D1_integrity",
+      "variant": "corrupt_one_replica",
+      "series": "integrity",
+      "param_num": "",
+      "metric": "re_replicated",
+      "value": true,
+      "value_num": 1,
+      "unit": "bool"
+    },
+    {
+      "experiment": "D1_integrity",
+      "variant": "corrupt_one_replica",
+      "series": "integrity",
+      "param_num": "",
+      "metric": "time_to_heal_s",
+      "value": 0.5013,
+      "value_num": 0.5013,
+      "unit": "s"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/report/R=1",
+      "series": "random/report/R=1",
+      "param_num": 1,
+      "metric": "files_readable_during_outage_pct",
+      "value": 3.3333,
+      "value_num": 3.3333,
+      "unit": "%"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/report/R=1",
+      "series": "random/report/R=1",
+      "param_num": 1,
+      "metric": "blocks_total",
+      "value": 90,
+      "value_num": 90.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/report/R=1",
+      "series": "random/report/R=1",
+      "param_num": 1,
+      "metric": "time_to_full_replication_s",
+      "value": 14.0064,
+      "value_num": 14.0064,
+      "unit": "s"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/report/R=1",
+      "series": "random/report/R=1",
+      "param_num": 1,
+      "metric": "restored_before_outage_end",
+      "value": false,
+      "value_num": 0,
+      "unit": "bool"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/report/R=2",
+      "series": "random/report/R=2",
+      "param_num": 2,
+      "metric": "files_readable_during_outage_pct",
+      "value": 43.3333,
+      "value_num": 43.3333,
+      "unit": "%"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/report/R=2",
+      "series": "random/report/R=2",
+      "param_num": 2,
+      "metric": "blocks_total",
+      "value": 90,
+      "value_num": 90.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/report/R=2",
+      "series": "random/report/R=2",
+      "param_num": 2,
+      "metric": "time_to_full_replication_s",
+      "value": 14.2266,
+      "value_num": 14.2266,
+      "unit": "s"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/report/R=2",
+      "series": "random/report/R=2",
+      "param_num": 2,
+      "metric": "restored_before_outage_end",
+      "value": false,
+      "value_num": 0,
+      "unit": "bool"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "zone_aware/report/R=2",
+      "series": "zone_aware/report/R=2",
+      "param_num": 2,
+      "metric": "files_readable_during_outage_pct",
+      "value": 100.0,
+      "value_num": 100.0,
+      "unit": "%"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "zone_aware/report/R=2",
+      "series": "zone_aware/report/R=2",
+      "param_num": 2,
+      "metric": "blocks_total",
+      "value": 90,
+      "value_num": 90.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "zone_aware/report/R=2",
+      "series": "zone_aware/report/R=2",
+      "param_num": 2,
+      "metric": "time_to_full_replication_s",
+      "value": 9.9329,
+      "value_num": 9.9329,
+      "unit": "s"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "zone_aware/report/R=2",
+      "series": "zone_aware/report/R=2",
+      "param_num": 2,
+      "metric": "restored_before_outage_end",
+      "value": true,
+      "value_num": 1,
+      "unit": "bool"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "zone_aware/detector/R=2",
+      "series": "zone_aware/detector/R=2",
+      "param_num": 2,
+      "metric": "files_readable_during_outage_pct",
+      "value": 100.0,
+      "value_num": 100.0,
+      "unit": "%"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "zone_aware/detector/R=2",
+      "series": "zone_aware/detector/R=2",
+      "param_num": 2,
+      "metric": "blocks_total",
+      "value": 90,
+      "value_num": 90.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "zone_aware/detector/R=2",
+      "series": "zone_aware/detector/R=2",
+      "param_num": 2,
+      "metric": "time_to_full_replication_s",
+      "value": 4.1154,
+      "value_num": 4.1154,
+      "unit": "s"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "zone_aware/detector/R=2",
+      "series": "zone_aware/detector/R=2",
+      "param_num": 2,
+      "metric": "restored_before_outage_end",
+      "value": true,
+      "value_num": 1,
+      "unit": "bool"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/detector/R=2",
+      "series": "random/detector/R=2",
+      "param_num": 2,
+      "metric": "files_readable_during_outage_pct",
+      "value": 50.0,
+      "value_num": 50.0,
+      "unit": "%"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/detector/R=2",
+      "series": "random/detector/R=2",
+      "param_num": 2,
+      "metric": "blocks_total",
+      "value": 90,
+      "value_num": 90.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/detector/R=2",
+      "series": "random/detector/R=2",
+      "param_num": 2,
+      "metric": "time_to_full_replication_s",
+      "value": 14.0323,
+      "value_num": 14.0323,
+      "unit": "s"
+    },
+    {
+      "experiment": "D2_zone_outage",
+      "variant": "random/detector/R=2",
+      "series": "random/detector/R=2",
+      "param_num": 2,
+      "metric": "restored_before_outage_end",
+      "value": false,
+      "value_num": 0,
+      "unit": "bool"
+    }
+  ],
+  "details": {
+    "zone_outage_samples": {
+      "random/report/R=1": [
+        [
+          0.0,
+          29,
+          43
+        ],
+        [
+          0.25,
+          29,
+          43
+        ],
+        [
+          0.51,
+          29,
+          43
+        ],
+        [
+          0.76,
+          29,
+          43
+        ],
+        [
+          1.02,
+          29,
+          43
+        ],
+        [
+          1.27,
+          29,
+          43
+        ],
+        [
+          1.53,
+          29,
+          43
+        ],
+        [
+          1.79,
+          29,
+          43
+        ],
+        [
+          2.04,
+          29,
+          43
+        ],
+        [
+          2.3,
+          29,
+          43
+        ],
+        [
+          2.55,
+          29,
+          43
+        ],
+        [
+          2.81,
+          29,
+          43
+        ],
+        [
+          3.09,
+          29,
+          43
+        ],
+        [
+          3.34,
+          29,
+          43
+        ],
+        [
+          3.6,
+          29,
+          43
+        ],
+        [
+          3.85,
+          29,
+          43
+        ],
+        [
+          4.1,
+          29,
+          43
+        ],
+        [
+          4.36,
+          29,
+          43
+        ],
+        [
+          4.61,
+          29,
+          43
+        ],
+        [
+          4.87,
+          29,
+          43
+        ],
+        [
+          5.12,
+          29,
+          43
+        ],
+        [
+          5.37,
+          29,
+          43
+        ],
+        [
+          5.63,
+          29,
+          43
+        ],
+        [
+          5.88,
+          29,
+          43
+        ],
+        [
+          6.13,
+          29,
+          43
+        ],
+        [
+          6.39,
+          29,
+          43
+        ],
+        [
+          6.64,
+          29,
+          43
+        ],
+        [
+          6.89,
+          29,
+          43
+        ],
+        [
+          7.15,
+          29,
+          43
+        ],
+        [
+          7.4,
+          29,
+          43
+        ],
+        [
+          7.65,
+          29,
+          43
+        ],
+        [
+          7.91,
+          29,
+          43
+        ],
+        [
+          8.16,
+          29,
+          43
+        ],
+        [
+          8.41,
+          29,
+          43
+        ],
+        [
+          8.67,
+          29,
+          43
+        ],
+        [
+          8.92,
+          29,
+          43
+        ],
+        [
+          9.18,
+          29,
+          43
+        ],
+        [
+          9.43,
+          29,
+          43
+        ],
+        [
+          9.68,
+          29,
+          43
+        ],
+        [
+          9.94,
+          29,
+          43
+        ],
+        [
+          10.19,
+          29,
+          43
+        ],
+        [
+          10.44,
+          29,
+          43
+        ],
+        [
+          10.7,
+          29,
+          43
+        ],
+        [
+          10.95,
+          29,
+          43
+        ],
+        [
+          11.2,
+          29,
+          43
+        ],
+        [
+          11.46,
+          29,
+          43
+        ],
+        [
+          11.71,
+          29,
+          43
+        ],
+        [
+          11.96,
+          29,
+          43
+        ],
+        [
+          12.22,
+          29,
+          43
+        ],
+        [
+          12.47,
+          29,
+          43
+        ],
+        [
+          12.73,
+          29,
+          43
+        ],
+        [
+          12.98,
+          29,
+          43
+        ],
+        [
+          13.24,
+          29,
+          43
+        ],
+        [
+          13.49,
+          29,
+          43
+        ],
+        [
+          13.75,
+          29,
+          43
+        ],
+        [
+          14.01,
+          0,
+          0
+        ],
+        [
+          14.26,
+          0,
+          0
+        ],
+        [
+          14.51,
+          0,
+          0
+        ],
+        [
+          14.77,
+          0,
+          0
+        ],
+        [
+          15.02,
+          0,
+          0
+        ]
+      ],
+      "random/report/R=2": [
+        [
+          0.0,
+          17,
+          78
+        ],
+        [
+          0.25,
+          17,
+          78
+        ],
+        [
+          0.51,
+          17,
+          78
+        ],
+        [
+          0.76,
+          17,
+          78
+        ],
+        [
+          1.01,
+          17,
+          78
+        ],
+        [
+          1.27,
+          17,
+          78
+        ],
+        [
+          1.52,
+          17,
+          78
+        ],
+        [
+          1.77,
+          17,
+          78
+        ],
+        [
+          2.03,
+          17,
+          78
+        ],
+        [
+          2.28,
+          17,
+          78
+        ],
+        [
+          2.53,
+          17,
+          78
+        ],
+        [
+          2.79,
+          17,
+          78
+        ],
+        [
+          3.07,
+          17,
+          78
+        ],
+        [
+          3.33,
+          17,
+          78
+        ],
+        [
+          3.58,
+          17,
+          78
+        ],
+        [
+          3.83,
+          17,
+          78
+        ],
+        [
+          4.09,
+          17,
+          78
+        ],
+        [
+          4.34,
+          17,
+          78
+        ],
+        [
+          4.59,
+          17,
+          78
+        ],
+        [
+          4.85,
+          17,
+          62
+        ],
+        [
+          5.1,
+          17,
+          62
+        ],
+        [
+          5.35,
+          17,
+          62
+        ],
+        [
+          5.61,
+          17,
+          62
+        ],
+        [
+          5.86,
+          17,
+          46
+        ],
+        [
+          6.11,
+          17,
+          46
+        ],
+        [
+          6.37,
+          17,
+          46
+        ],
+        [
+          6.62,
+          17,
+          46
+        ],
+        [
+          6.87,
+          17,
+          30
+        ],
+        [
+          7.13,
+          17,
+          30
+        ],
+        [
+          7.38,
+          17,
+          30
+        ],
+        [
+          7.63,
+          17,
+          30
+        ],
+        [
+          7.89,
+          17,
+          20
+        ],
+        [
+          8.14,
+          17,
+          20
+        ],
+        [
+          8.39,
+          17,
+          20
+        ],
+        [
+          8.65,
+          17,
+          20
+        ],
+        [
+          8.9,
+          17,
+          20
+        ],
+        [
+          9.15,
+          17,
+          20
+        ],
+        [
+          9.4,
+          17,
+          20
+        ],
+        [
+          9.66,
+          17,
+          20
+        ],
+        [
+          9.91,
+          17,
+          20
+        ],
+        [
+          10.17,
+          17,
+          20
+        ],
+        [
+          10.42,
+          17,
+          20
+        ],
+        [
+          10.67,
+          17,
+          20
+        ],
+        [
+          10.93,
+          17,
+          20
+        ],
+        [
+          11.18,
+          17,
+          20
+        ],
+        [
+          11.43,
+          17,
+          20
+        ],
+        [
+          11.69,
+          17,
+          20
+        ],
+        [
+          11.94,
+          17,
+          20
+        ],
+        [
+          12.2,
+          17,
+          20
+        ],
+        [
+          12.45,
+          17,
+          20
+        ],
+        [
+          12.7,
+          17,
+          20
+        ],
+        [
+          12.96,
+          17,
+          20
+        ],
+        [
+          13.21,
+          17,
+          20
+        ],
+        [
+          13.47,
+          17,
+          20
+        ],
+        [
+          13.72,
+          17,
+          20
+        ],
+        [
+          13.97,
+          17,
+          20
+        ],
+        [
+          14.23,
+          0,
+          0
+        ],
+        [
+          14.48,
+          0,
+          0
+        ],
+        [
+          14.73,
+          0,
+          0
+        ],
+        [
+          14.99,
+          0,
+          0
+        ],
+        [
+          15.24,
+          0,
+          0
+        ]
+      ],
+      "zone_aware/report/R=2": [
+        [
+          0.0,
+          0,
+          90
+        ],
+        [
+          0.25,
+          0,
+          90
+        ],
+        [
+          0.51,
+          0,
+          90
+        ],
+        [
+          0.76,
+          0,
+          90
+        ],
+        [
+          1.01,
+          0,
+          90
+        ],
+        [
+          1.27,
+          0,
+          90
+        ],
+        [
+          1.52,
+          0,
+          90
+        ],
+        [
+          1.77,
+          0,
+          90
+        ],
+        [
+          2.03,
+          0,
+          90
+        ],
+        [
+          2.28,
+          0,
+          90
+        ],
+        [
+          2.54,
+          0,
+          90
+        ],
+        [
+          2.79,
+          0,
+          90
+        ],
+        [
+          3.09,
+          0,
+          90
+        ],
+        [
+          3.34,
+          0,
+          90
+        ],
+        [
+          3.6,
+          0,
+          90
+        ],
+        [
+          3.85,
+          0,
+          90
+        ],
+        [
+          4.1,
+          0,
+          90
+        ],
+        [
+          4.36,
+          0,
+          90
+        ],
+        [
+          4.61,
+          0,
+          90
+        ],
+        [
+          4.86,
+          0,
+          74
+        ],
+        [
+          5.12,
+          0,
+          74
+        ],
+        [
+          5.37,
+          0,
+          74
+        ],
+        [
+          5.62,
+          0,
+          74
+        ],
+        [
+          5.88,
+          0,
+          58
+        ],
+        [
+          6.13,
+          0,
+          58
+        ],
+        [
+          6.38,
+          0,
+          58
+        ],
+        [
+          6.64,
+          0,
+          58
+        ],
+        [
+          6.89,
+          0,
+          42
+        ],
+        [
+          7.14,
+          0,
+          42
+        ],
+        [
+          7.4,
+          0,
+          42
+        ],
+        [
+          7.65,
+          0,
+          42
+        ],
+        [
+          7.91,
+          0,
+          26
+        ],
+        [
+          8.16,
+          0,
+          26
+        ],
+        [
+          8.41,
+          0,
+          26
+        ],
+        [
+          8.67,
+          0,
+          26
+        ],
+        [
+          8.92,
+          0,
+          10
+        ],
+        [
+          9.17,
+          0,
+          10
+        ],
+        [
+          9.43,
+          0,
+          10
+        ],
+        [
+          9.68,
+          0,
+          10
+        ],
+        [
+          9.93,
+          0,
+          0
+        ],
+        [
+          10.19,
+          0,
+          0
+        ],
+        [
+          10.44,
+          0,
+          0
+        ],
+        [
+          10.69,
+          0,
+          0
+        ],
+        [
+          10.95,
+          0,
+          0
+        ],
+        [
+          11.2,
+          0,
+          0
+        ],
+        [
+          11.45,
+          0,
+          0
+        ],
+        [
+          11.71,
+          0,
+          0
+        ],
+        [
+          11.96,
+          0,
+          0
+        ],
+        [
+          12.21,
+          0,
+          0
+        ],
+        [
+          12.47,
+          0,
+          0
+        ],
+        [
+          12.72,
+          0,
+          0
+        ],
+        [
+          12.98,
+          0,
+          0
+        ],
+        [
+          13.23,
+          0,
+          0
+        ],
+        [
+          13.48,
+          0,
+          0
+        ],
+        [
+          13.74,
+          0,
+          0
+        ],
+        [
+          13.99,
+          0,
+          0
+        ],
+        [
+          14.25,
+          0,
+          0
+        ],
+        [
+          14.5,
+          0,
+          0
+        ],
+        [
+          14.75,
+          0,
+          0
+        ],
+        [
+          15.01,
+          0,
+          0
+        ]
+      ],
+      "zone_aware/detector/R=2": [
+        [
+          0.0,
+          0,
+          90
+        ],
+        [
+          0.26,
+          0,
+          90
+        ],
+        [
+          0.51,
+          0,
+          90
+        ],
+        [
+          0.77,
+          0,
+          90
+        ],
+        [
+          1.02,
+          0,
+          90
+        ],
+        [
+          1.27,
+          0,
+          90
+        ],
+        [
+          1.53,
+          0,
+          74
+        ],
+        [
+          1.78,
+          0,
+          74
+        ],
+        [
+          2.03,
+          0,
+          58
+        ],
+        [
+          2.29,
+          0,
+          58
+        ],
+        [
+          2.54,
+          0,
+          42
+        ],
+        [
+          2.8,
+          0,
+          42
+        ],
+        [
+          3.09,
+          0,
+          26
+        ],
+        [
+          3.35,
+          0,
+          26
+        ],
+        [
+          3.6,
+          0,
+          10
+        ],
+        [
+          3.86,
+          0,
+          10
+        ],
+        [
+          4.12,
+          0,
+          0
+        ],
+        [
+          4.37,
+          0,
+          0
+        ],
+        [
+          4.62,
+          0,
+          0
+        ],
+        [
+          4.88,
+          0,
+          0
+        ],
+        [
+          5.13,
+          0,
+          0
+        ],
+        [
+          5.38,
+          0,
+          0
+        ],
+        [
+          5.64,
+          0,
+          0
+        ],
+        [
+          5.89,
+          0,
+          0
+        ],
+        [
+          6.15,
+          0,
+          0
+        ],
+        [
+          6.4,
+          0,
+          0
+        ],
+        [
+          6.65,
+          0,
+          0
+        ],
+        [
+          6.91,
+          0,
+          0
+        ],
+        [
+          7.16,
+          0,
+          0
+        ],
+        [
+          7.41,
+          0,
+          0
+        ],
+        [
+          7.67,
+          0,
+          0
+        ],
+        [
+          7.92,
+          0,
+          0
+        ],
+        [
+          8.18,
+          0,
+          0
+        ],
+        [
+          8.43,
+          0,
+          0
+        ],
+        [
+          8.68,
+          0,
+          0
+        ],
+        [
+          8.94,
+          0,
+          0
+        ],
+        [
+          9.19,
+          0,
+          0
+        ],
+        [
+          9.45,
+          0,
+          0
+        ],
+        [
+          9.7,
+          0,
+          0
+        ],
+        [
+          9.95,
+          0,
+          0
+        ],
+        [
+          10.21,
+          0,
+          0
+        ],
+        [
+          10.46,
+          0,
+          0
+        ],
+        [
+          10.71,
+          0,
+          0
+        ],
+        [
+          10.97,
+          0,
+          0
+        ],
+        [
+          11.22,
+          0,
+          0
+        ],
+        [
+          11.48,
+          0,
+          0
+        ],
+        [
+          11.73,
+          0,
+          0
+        ],
+        [
+          11.98,
+          0,
+          0
+        ],
+        [
+          12.24,
+          0,
+          0
+        ],
+        [
+          12.49,
+          0,
+          0
+        ],
+        [
+          12.74,
+          0,
+          0
+        ],
+        [
+          13.0,
+          0,
+          0
+        ],
+        [
+          13.25,
+          0,
+          0
+        ],
+        [
+          13.5,
+          0,
+          0
+        ],
+        [
+          13.76,
+          0,
+          0
+        ],
+        [
+          14.01,
+          0,
+          0
+        ],
+        [
+          14.26,
+          0,
+          0
+        ],
+        [
+          14.52,
+          0,
+          0
+        ],
+        [
+          14.77,
+          0,
+          0
+        ],
+        [
+          15.03,
+          0,
+          0
+        ]
+      ],
+      "random/detector/R=2": [
+        [
+          0.0,
+          15,
+          76
+        ],
+        [
+          0.25,
+          15,
+          76
+        ],
+        [
+          0.51,
+          15,
+          76
+        ],
+        [
+          0.76,
+          15,
+          76
+        ],
+        [
+          1.01,
+          15,
+          76
+        ],
+        [
+          1.27,
+          15,
+          76
+        ],
+        [
+          1.52,
+          15,
+          60
+        ],
+        [
+          1.78,
+          15,
+          60
+        ],
+        [
+          2.03,
+          15,
+          44
+        ],
+        [
+          2.28,
+          15,
+          44
+        ],
+        [
+          2.54,
+          15,
+          28
+        ],
+        [
+          2.8,
+          15,
+          28
+        ],
+        [
+          3.11,
+          15,
+          18
+        ],
+        [
+          3.36,
+          15,
+          18
+        ],
+        [
+          3.62,
+          15,
+          18
+        ],
+        [
+          3.87,
+          15,
+          18
+        ],
+        [
+          4.13,
+          15,
+          18
+        ],
+        [
+          4.38,
+          15,
+          18
+        ],
+        [
+          4.64,
+          15,
+          18
+        ],
+        [
+          4.9,
+          15,
+          18
+        ],
+        [
+          5.15,
+          15,
+          18
+        ],
+        [
+          5.4,
+          15,
+          18
+        ],
+        [
+          5.66,
+          15,
+          18
+        ],
+        [
+          5.91,
+          15,
+          18
+        ],
+        [
+          6.17,
+          15,
+          18
+        ],
+        [
+          6.42,
+          15,
+          18
+        ],
+        [
+          6.67,
+          15,
+          18
+        ],
+        [
+          6.93,
+          15,
+          18
+        ],
+        [
+          7.18,
+          15,
+          18
+        ],
+        [
+          7.44,
+          15,
+          18
+        ],
+        [
+          7.69,
+          15,
+          18
+        ],
+        [
+          7.94,
+          15,
+          18
+        ],
+        [
+          8.2,
+          15,
+          18
+        ],
+        [
+          8.45,
+          15,
+          18
+        ],
+        [
+          8.7,
+          15,
+          18
+        ],
+        [
+          8.96,
+          15,
+          18
+        ],
+        [
+          9.21,
+          15,
+          18
+        ],
+        [
+          9.46,
+          15,
+          18
+        ],
+        [
+          9.72,
+          15,
+          18
+        ],
+        [
+          9.97,
+          15,
+          18
+        ],
+        [
+          10.22,
+          15,
+          18
+        ],
+        [
+          10.48,
+          15,
+          18
+        ],
+        [
+          10.73,
+          15,
+          18
+        ],
+        [
+          10.99,
+          15,
+          18
+        ],
+        [
+          11.24,
+          15,
+          18
+        ],
+        [
+          11.49,
+          15,
+          18
+        ],
+        [
+          11.75,
+          15,
+          18
+        ],
+        [
+          12.0,
+          15,
+          18
+        ],
+        [
+          12.26,
+          15,
+          18
+        ],
+        [
+          12.51,
+          15,
+          18
+        ],
+        [
+          12.77,
+          15,
+          18
+        ],
+        [
+          13.02,
+          15,
+          18
+        ],
+        [
+          13.27,
+          15,
+          18
+        ],
+        [
+          13.53,
+          15,
+          18
+        ],
+        [
+          13.78,
+          15,
+          18
+        ],
+        [
+          14.03,
+          0,
+          0
+        ],
+        [
+          14.29,
+          0,
+          0
+        ],
+        [
+          14.54,
+          0,
+          0
+        ],
+        [
+          14.79,
+          0,
+          0
+        ],
+        [
+          15.05,
+          0,
+          0
+        ]
+      ]
+    }
+  }
+}

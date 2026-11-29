@@ -7,7 +7,7 @@ from concurrency.resource_manager import ResourceManager
 
 class TransactionStateStoreTests(unittest.TestCase):
     def test_prepare_commit_are_idempotent_and_durable(self):
-        with tempfile.TemporaryDirectory() as tmp:
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
             path=str(Path(tmp)/"participant.db")
             store=TransactionStateStore(path)
             payload={"charge":20.0,"customer_id":"C001"}
@@ -20,7 +20,7 @@ class TransactionStateStoreTests(unittest.TestCase):
             self.assertFalse(reopened.abort("TX-1")["aborted"])
 
     def test_rejects_transaction_id_reuse_with_different_payload(self):
-        with tempfile.TemporaryDirectory() as tmp:
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
             store=TransactionStateStore(str(Path(tmp)/"participant.db"))
             store.prepare("TX-2",{"charge":10})
             with self.assertRaises(ValueError):

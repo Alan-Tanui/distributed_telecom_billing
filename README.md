@@ -35,3 +35,26 @@ Start here:
     python experiments/large_scale_workload.py --n 100000 --concurrency 50 --tag baseline
 
 Dashboards: `powerbi/README.md`, `powerbi/week7_8_dashboard.md`, `powerbi/week9_10_dashboard.md`.
+
+## Weeks 11 and 12 - RPC, distributed shared state, distributed file system, capstone
+
+Design: `WEEK11_12_DESIGN.md`. Procedure: `ASSIGNMENT3_WEEK11_12_STEP_BY_STEP.md`. Defence: `DEFENSE_GUIDE.md`.
+
+| Package | What it adds |
+|---|---|
+| `rpc/` | interface definitions, client stubs and server skeletons, framing, JSON/binary/adaptive codecs, persistent connections, batching, call semantics (maybe / at-least-once / at-most-once), REST gateway |
+| `dsm/` | distributed shared state: home-based versioned objects, `nocache` / `lease` / `invalidate` coherence, atomic `fetch_add` and `cas`, durable homes |
+| `dfs/` | HDFS-style file system: NameNode (SQLite namespace, block-report replica map, placement, repair), DataNodes (checksummed blocks, pipeline), client |
+| `capstone/` | the integrated edge pipeline (tariff -> charge -> quota -> write-ahead log -> DFS), the idempotent invoice job, cluster helpers |
+| `common/netem.py` | emulated bandwidth/latency link used where the capstone varies the network |
+
+```bash
+python -m unittest discover -s tests           # 104 tests (no cluster needed)
+python launcher.py                             # now also starts the NameNode; every rating node also serves RPC on port+1000
+python experiments/week11_rpc_dsm.py           # RPC transport, call semantics, shared state       (--quick for a short run)
+python experiments/week12_capstone.py          # DFS, zone outage, baseline vs proposed, failures, sensitivity
+python analytics/rpc_dfs_analytics.py results results/spark_analytics
+```
+
+Reference results: `results/reference_run_week11_12/` (with `RESULTS_TABLES.md`). Engineering logs: `logs/week11_engineering_log.md`, `logs/week12_engineering_log.md`.
+Reproduction record: `REPRODUCIBILITY.md`. Report and paper scaffolding: `FINAL_TECHNICAL_REPORT_OUTLINE.md`, `RESEARCH_PAPER_OUTLINE.md`.

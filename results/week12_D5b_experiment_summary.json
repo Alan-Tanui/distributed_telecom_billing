@@ -1,0 +1,1951 @@
+{
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.14.10",
+    "cpu_count": 4,
+    "memory": "",
+    "in_docker": false,
+    "date": "2026-11-29 15:06:34",
+    "network": "loopback 127.0.0.1 (bandwidth/latency emulated where stated)",
+    "git_or_zip": "see REPRODUCIBILITY.md",
+    "args": {
+      "parts": "D5",
+      "users": 8,
+      "window": 6.0,
+      "fail_window": 11.0,
+      "fault_s": 4.0,
+      "sweep_window": 3.5,
+      "bandwidth": 40.0,
+      "file_mb": 2,
+      "zone_files": 30,
+      "outage": 14.0,
+      "seed": 42,
+      "tag": "_D5b",
+      "factors": "service_time_ms,dsm_cache_entries,message_loss_pct,cdrs_per_file",
+      "quick": false
+    }
+  },
+  "summary": [
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=1",
+      "series": "baseline",
+      "param_num": 1,
+      "metric": "throughput",
+      "value": 334.454,
+      "value_num": 334.454,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=1",
+      "series": "baseline",
+      "param_num": 1,
+      "metric": "p50",
+      "value": 21.6946,
+      "value_num": 21.6946,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=1",
+      "series": "baseline",
+      "param_num": 1,
+      "metric": "p95",
+      "value": 41.4258,
+      "value_num": 41.4258,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=1",
+      "series": "baseline",
+      "param_num": 1,
+      "metric": "bytes_per_event",
+      "value": 650.9178,
+      "value_num": 650.9178,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=1",
+      "series": "baseline",
+      "param_num": 1,
+      "metric": "cache_hit_ratio",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=1",
+      "series": "baseline",
+      "param_num": 1,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=1",
+      "series": "baseline",
+      "param_num": 1,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=1",
+      "series": "baseline",
+      "param_num": 1,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=1",
+      "series": "proposed",
+      "param_num": 1,
+      "metric": "throughput",
+      "value": 2013.3318,
+      "value_num": 2013.3318,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=1",
+      "series": "proposed",
+      "param_num": 1,
+      "metric": "p50",
+      "value": 3.497,
+      "value_num": 3.497,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=1",
+      "series": "proposed",
+      "param_num": 1,
+      "metric": "p95",
+      "value": 6.6981,
+      "value_num": 6.6981,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=1",
+      "series": "proposed",
+      "param_num": 1,
+      "metric": "bytes_per_event",
+      "value": 251.4142,
+      "value_num": 251.4142,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=1",
+      "series": "proposed",
+      "param_num": 1,
+      "metric": "cache_hit_ratio",
+      "value": 0.6659,
+      "value_num": 0.6659,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=1",
+      "series": "proposed",
+      "param_num": 1,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=1",
+      "series": "proposed",
+      "param_num": 1,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=1",
+      "series": "proposed",
+      "param_num": 1,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=4",
+      "series": "baseline",
+      "param_num": 4,
+      "metric": "throughput",
+      "value": 356.6997,
+      "value_num": 356.6997,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=4",
+      "series": "baseline",
+      "param_num": 4,
+      "metric": "p50",
+      "value": 21.2477,
+      "value_num": 21.2477,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=4",
+      "series": "baseline",
+      "param_num": 4,
+      "metric": "p95",
+      "value": 34.7657,
+      "value_num": 34.7657,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=4",
+      "series": "baseline",
+      "param_num": 4,
+      "metric": "bytes_per_event",
+      "value": 706.255,
+      "value_num": 706.255,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=4",
+      "series": "baseline",
+      "param_num": 4,
+      "metric": "cache_hit_ratio",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=4",
+      "series": "baseline",
+      "param_num": 4,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=4",
+      "series": "baseline",
+      "param_num": 4,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=4",
+      "series": "baseline",
+      "param_num": 4,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=4",
+      "series": "proposed",
+      "param_num": 4,
+      "metric": "throughput",
+      "value": 875.132,
+      "value_num": 875.132,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=4",
+      "series": "proposed",
+      "param_num": 4,
+      "metric": "p50",
+      "value": 8.6108,
+      "value_num": 8.6108,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=4",
+      "series": "proposed",
+      "param_num": 4,
+      "metric": "p95",
+      "value": 13.6407,
+      "value_num": 13.6407,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=4",
+      "series": "proposed",
+      "param_num": 4,
+      "metric": "bytes_per_event",
+      "value": 263.9344,
+      "value_num": 263.9344,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=4",
+      "series": "proposed",
+      "param_num": 4,
+      "metric": "cache_hit_ratio",
+      "value": 0.5997,
+      "value_num": 0.5997,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=4",
+      "series": "proposed",
+      "param_num": 4,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=4",
+      "series": "proposed",
+      "param_num": 4,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=4",
+      "series": "proposed",
+      "param_num": 4,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=16",
+      "series": "baseline",
+      "param_num": 16,
+      "metric": "throughput",
+      "value": 204.4406,
+      "value_num": 204.4406,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=16",
+      "series": "baseline",
+      "param_num": 16,
+      "metric": "p50",
+      "value": 38.5875,
+      "value_num": 38.5875,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=16",
+      "series": "baseline",
+      "param_num": 16,
+      "metric": "p95",
+      "value": 55.3585,
+      "value_num": 55.3585,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=16",
+      "series": "baseline",
+      "param_num": 16,
+      "metric": "bytes_per_event",
+      "value": 619.458,
+      "value_num": 619.458,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=16",
+      "series": "baseline",
+      "param_num": 16,
+      "metric": "cache_hit_ratio",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=16",
+      "series": "baseline",
+      "param_num": 16,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=16",
+      "series": "baseline",
+      "param_num": 16,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "baseline_service_time_ms=16",
+      "series": "baseline",
+      "param_num": 16,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=16",
+      "series": "proposed",
+      "param_num": 16,
+      "metric": "throughput",
+      "value": 237.8471,
+      "value_num": 237.8471,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=16",
+      "series": "proposed",
+      "param_num": 16,
+      "metric": "p50",
+      "value": 31.5217,
+      "value_num": 31.5217,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=16",
+      "series": "proposed",
+      "param_num": 16,
+      "metric": "p95",
+      "value": 47.3471,
+      "value_num": 47.3471,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=16",
+      "series": "proposed",
+      "param_num": 16,
+      "metric": "bytes_per_event",
+      "value": 313.1829,
+      "value_num": 313.1829,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=16",
+      "series": "proposed",
+      "param_num": 16,
+      "metric": "cache_hit_ratio",
+      "value": 0.4762,
+      "value_num": 0.4762,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=16",
+      "series": "proposed",
+      "param_num": 16,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=16",
+      "series": "proposed",
+      "param_num": 16,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_service_time_ms",
+      "variant": "proposed_service_time_ms=16",
+      "series": "proposed",
+      "param_num": 16,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=4",
+      "series": "baseline",
+      "param_num": 4,
+      "metric": "throughput",
+      "value": 322.288,
+      "value_num": 322.288,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=4",
+      "series": "baseline",
+      "param_num": 4,
+      "metric": "p50",
+      "value": 22.4084,
+      "value_num": 22.4084,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=4",
+      "series": "baseline",
+      "param_num": 4,
+      "metric": "p95",
+      "value": 44.1504,
+      "value_num": 44.1504,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=4",
+      "series": "baseline",
+      "param_num": 4,
+      "metric": "bytes_per_event",
+      "value": 661.0758,
+      "value_num": 661.0758,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=4",
+      "series": "baseline",
+      "param_num": 4,
+      "metric": "cache_hit_ratio",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=4",
+      "series": "baseline",
+      "param_num": 4,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=4",
+      "series": "baseline",
+      "param_num": 4,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=4",
+      "series": "baseline",
+      "param_num": 4,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=4",
+      "series": "proposed",
+      "param_num": 4,
+      "metric": "throughput",
+      "value": 1410.1309,
+      "value_num": 1410.1309,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=4",
+      "series": "proposed",
+      "param_num": 4,
+      "metric": "p50",
+      "value": 5.364,
+      "value_num": 5.364,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=4",
+      "series": "proposed",
+      "param_num": 4,
+      "metric": "p95",
+      "value": 8.3059,
+      "value_num": 8.3059,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=4",
+      "series": "proposed",
+      "param_num": 4,
+      "metric": "bytes_per_event",
+      "value": 396.4989,
+      "value_num": 396.4989,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=4",
+      "series": "proposed",
+      "param_num": 4,
+      "metric": "cache_hit_ratio",
+      "value": 0.2346,
+      "value_num": 0.2346,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=4",
+      "series": "proposed",
+      "param_num": 4,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=4",
+      "series": "proposed",
+      "param_num": 4,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=4",
+      "series": "proposed",
+      "param_num": 4,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=32",
+      "series": "baseline",
+      "param_num": 32,
+      "metric": "throughput",
+      "value": 344.9875,
+      "value_num": 344.9875,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=32",
+      "series": "baseline",
+      "param_num": 32,
+      "metric": "p50",
+      "value": 21.3457,
+      "value_num": 21.3457,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=32",
+      "series": "baseline",
+      "param_num": 32,
+      "metric": "p95",
+      "value": 37.7686,
+      "value_num": 37.7686,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=32",
+      "series": "baseline",
+      "param_num": 32,
+      "metric": "bytes_per_event",
+      "value": 647.1327,
+      "value_num": 647.1327,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=32",
+      "series": "baseline",
+      "param_num": 32,
+      "metric": "cache_hit_ratio",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=32",
+      "series": "baseline",
+      "param_num": 32,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=32",
+      "series": "baseline",
+      "param_num": 32,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=32",
+      "series": "baseline",
+      "param_num": 32,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=32",
+      "series": "proposed",
+      "param_num": 32,
+      "metric": "throughput",
+      "value": 1373.1474,
+      "value_num": 1373.1474,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=32",
+      "series": "proposed",
+      "param_num": 32,
+      "metric": "p50",
+      "value": 5.3284,
+      "value_num": 5.3284,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=32",
+      "series": "proposed",
+      "param_num": 32,
+      "metric": "p95",
+      "value": 9.1664,
+      "value_num": 9.1664,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=32",
+      "series": "proposed",
+      "param_num": 32,
+      "metric": "bytes_per_event",
+      "value": 318.0295,
+      "value_num": 318.0295,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=32",
+      "series": "proposed",
+      "param_num": 32,
+      "metric": "cache_hit_ratio",
+      "value": 0.4497,
+      "value_num": 0.4497,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=32",
+      "series": "proposed",
+      "param_num": 32,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=32",
+      "series": "proposed",
+      "param_num": 32,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=32",
+      "series": "proposed",
+      "param_num": 32,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=256",
+      "series": "baseline",
+      "param_num": 256,
+      "metric": "throughput",
+      "value": 339.3996,
+      "value_num": 339.3996,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=256",
+      "series": "baseline",
+      "param_num": 256,
+      "metric": "p50",
+      "value": 22.4314,
+      "value_num": 22.4314,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=256",
+      "series": "baseline",
+      "param_num": 256,
+      "metric": "p95",
+      "value": 38.0935,
+      "value_num": 38.0935,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=256",
+      "series": "baseline",
+      "param_num": 256,
+      "metric": "bytes_per_event",
+      "value": 653.1296,
+      "value_num": 653.1296,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=256",
+      "series": "baseline",
+      "param_num": 256,
+      "metric": "cache_hit_ratio",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=256",
+      "series": "baseline",
+      "param_num": 256,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=256",
+      "series": "baseline",
+      "param_num": 256,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "baseline_dsm_cache_entries=256",
+      "series": "baseline",
+      "param_num": 256,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=256",
+      "series": "proposed",
+      "param_num": 256,
+      "metric": "throughput",
+      "value": 1404.9533,
+      "value_num": 1404.9533,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=256",
+      "series": "proposed",
+      "param_num": 256,
+      "metric": "p50",
+      "value": 5.0885,
+      "value_num": 5.0885,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=256",
+      "series": "proposed",
+      "param_num": 256,
+      "metric": "p95",
+      "value": 9.5361,
+      "value_num": 9.5361,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=256",
+      "series": "proposed",
+      "param_num": 256,
+      "metric": "bytes_per_event",
+      "value": 261.9842,
+      "value_num": 261.9842,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=256",
+      "series": "proposed",
+      "param_num": 256,
+      "metric": "cache_hit_ratio",
+      "value": 0.6399,
+      "value_num": 0.6399,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=256",
+      "series": "proposed",
+      "param_num": 256,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=256",
+      "series": "proposed",
+      "param_num": 256,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_dsm_cache_entries",
+      "variant": "proposed_dsm_cache_entries=256",
+      "series": "proposed",
+      "param_num": 256,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=0",
+      "series": "baseline",
+      "param_num": 0,
+      "metric": "throughput",
+      "value": 319.519,
+      "value_num": 319.519,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=0",
+      "series": "baseline",
+      "param_num": 0,
+      "metric": "p50",
+      "value": 23.5998,
+      "value_num": 23.5998,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=0",
+      "series": "baseline",
+      "param_num": 0,
+      "metric": "p95",
+      "value": 40.5619,
+      "value_num": 40.5619,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=0",
+      "series": "baseline",
+      "param_num": 0,
+      "metric": "bytes_per_event",
+      "value": 665.9008,
+      "value_num": 665.9008,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=0",
+      "series": "baseline",
+      "param_num": 0,
+      "metric": "cache_hit_ratio",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=0",
+      "series": "baseline",
+      "param_num": 0,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=0",
+      "series": "baseline",
+      "param_num": 0,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=0",
+      "series": "baseline",
+      "param_num": 0,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=0",
+      "series": "proposed",
+      "param_num": 0,
+      "metric": "throughput",
+      "value": 1400.4681,
+      "value_num": 1400.4681,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=0",
+      "series": "proposed",
+      "param_num": 0,
+      "metric": "p50",
+      "value": 5.0256,
+      "value_num": 5.0256,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=0",
+      "series": "proposed",
+      "param_num": 0,
+      "metric": "p95",
+      "value": 10.0653,
+      "value_num": 10.0653,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=0",
+      "series": "proposed",
+      "param_num": 0,
+      "metric": "bytes_per_event",
+      "value": 262.0654,
+      "value_num": 262.0654,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=0",
+      "series": "proposed",
+      "param_num": 0,
+      "metric": "cache_hit_ratio",
+      "value": 0.6403,
+      "value_num": 0.6403,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=0",
+      "series": "proposed",
+      "param_num": 0,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=0",
+      "series": "proposed",
+      "param_num": 0,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=0",
+      "series": "proposed",
+      "param_num": 0,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=2",
+      "series": "baseline",
+      "param_num": 2,
+      "metric": "throughput",
+      "value": 284.2892,
+      "value_num": 284.2892,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=2",
+      "series": "baseline",
+      "param_num": 2,
+      "metric": "p50",
+      "value": 25.2338,
+      "value_num": 25.2338,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=2",
+      "series": "baseline",
+      "param_num": 2,
+      "metric": "p95",
+      "value": 51.8273,
+      "value_num": 51.8273,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=2",
+      "series": "baseline",
+      "param_num": 2,
+      "metric": "bytes_per_event",
+      "value": 682.4846,
+      "value_num": 682.4846,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=2",
+      "series": "baseline",
+      "param_num": 2,
+      "metric": "cache_hit_ratio",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=2",
+      "series": "baseline",
+      "param_num": 2,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=2",
+      "series": "baseline",
+      "param_num": 2,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=2",
+      "series": "baseline",
+      "param_num": 2,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=2",
+      "series": "proposed",
+      "param_num": 2,
+      "metric": "throughput",
+      "value": 1426.2067,
+      "value_num": 1426.2067,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=2",
+      "series": "proposed",
+      "param_num": 2,
+      "metric": "p50",
+      "value": 4.9771,
+      "value_num": 4.9771,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=2",
+      "series": "proposed",
+      "param_num": 2,
+      "metric": "p95",
+      "value": 9.4592,
+      "value_num": 9.4592,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=2",
+      "series": "proposed",
+      "param_num": 2,
+      "metric": "bytes_per_event",
+      "value": 258.0677,
+      "value_num": 258.0677,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=2",
+      "series": "proposed",
+      "param_num": 2,
+      "metric": "cache_hit_ratio",
+      "value": 0.6385,
+      "value_num": 0.6385,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=2",
+      "series": "proposed",
+      "param_num": 2,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=2",
+      "series": "proposed",
+      "param_num": 2,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=2",
+      "series": "proposed",
+      "param_num": 2,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=8",
+      "series": "baseline",
+      "param_num": 8,
+      "metric": "throughput",
+      "value": 316.2615,
+      "value_num": 316.2615,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=8",
+      "series": "baseline",
+      "param_num": 8,
+      "metric": "p50",
+      "value": 23.6595,
+      "value_num": 23.6595,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=8",
+      "series": "baseline",
+      "param_num": 8,
+      "metric": "p95",
+      "value": 41.91,
+      "value_num": 41.91,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=8",
+      "series": "baseline",
+      "param_num": 8,
+      "metric": "bytes_per_event",
+      "value": 648.6942,
+      "value_num": 648.6942,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=8",
+      "series": "baseline",
+      "param_num": 8,
+      "metric": "cache_hit_ratio",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=8",
+      "series": "baseline",
+      "param_num": 8,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=8",
+      "series": "baseline",
+      "param_num": 8,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "baseline_message_loss_pct=8",
+      "series": "baseline",
+      "param_num": 8,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=8",
+      "series": "proposed",
+      "param_num": 8,
+      "metric": "throughput",
+      "value": 1092.1356,
+      "value_num": 1092.1356,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=8",
+      "series": "proposed",
+      "param_num": 8,
+      "metric": "p50",
+      "value": 6.1335,
+      "value_num": 6.1335,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=8",
+      "series": "proposed",
+      "param_num": 8,
+      "metric": "p95",
+      "value": 14.8944,
+      "value_num": 14.8944,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=8",
+      "series": "proposed",
+      "param_num": 8,
+      "metric": "bytes_per_event",
+      "value": 259.1197,
+      "value_num": 259.1197,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=8",
+      "series": "proposed",
+      "param_num": 8,
+      "metric": "cache_hit_ratio",
+      "value": 0.6194,
+      "value_num": 0.6194,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=8",
+      "series": "proposed",
+      "param_num": 8,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=8",
+      "series": "proposed",
+      "param_num": 8,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_message_loss_pct",
+      "variant": "proposed_message_loss_pct=8",
+      "series": "proposed",
+      "param_num": 8,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=20",
+      "series": "baseline",
+      "param_num": 20,
+      "metric": "throughput",
+      "value": 311.2127,
+      "value_num": 311.2127,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=20",
+      "series": "baseline",
+      "param_num": 20,
+      "metric": "p50",
+      "value": 23.545,
+      "value_num": 23.545,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=20",
+      "series": "baseline",
+      "param_num": 20,
+      "metric": "p95",
+      "value": 43.2029,
+      "value_num": 43.2029,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=20",
+      "series": "baseline",
+      "param_num": 20,
+      "metric": "bytes_per_event",
+      "value": 772.9062,
+      "value_num": 772.9062,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=20",
+      "series": "baseline",
+      "param_num": 20,
+      "metric": "cache_hit_ratio",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=20",
+      "series": "baseline",
+      "param_num": 20,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=20",
+      "series": "baseline",
+      "param_num": 20,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=20",
+      "series": "baseline",
+      "param_num": 20,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=20",
+      "series": "proposed",
+      "param_num": 20,
+      "metric": "throughput",
+      "value": 1379.9601,
+      "value_num": 1379.9601,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=20",
+      "series": "proposed",
+      "param_num": 20,
+      "metric": "p50",
+      "value": 5.037,
+      "value_num": 5.037,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=20",
+      "series": "proposed",
+      "param_num": 20,
+      "metric": "p95",
+      "value": 9.8168,
+      "value_num": 9.8168,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=20",
+      "series": "proposed",
+      "param_num": 20,
+      "metric": "bytes_per_event",
+      "value": 306.8853,
+      "value_num": 306.8853,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=20",
+      "series": "proposed",
+      "param_num": 20,
+      "metric": "cache_hit_ratio",
+      "value": 0.6395,
+      "value_num": 0.6395,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=20",
+      "series": "proposed",
+      "param_num": 20,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=20",
+      "series": "proposed",
+      "param_num": 20,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=20",
+      "series": "proposed",
+      "param_num": 20,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=100",
+      "series": "baseline",
+      "param_num": 100,
+      "metric": "throughput",
+      "value": 309.2727,
+      "value_num": 309.2727,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=100",
+      "series": "baseline",
+      "param_num": 100,
+      "metric": "p50",
+      "value": 24.2934,
+      "value_num": 24.2934,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=100",
+      "series": "baseline",
+      "param_num": 100,
+      "metric": "p95",
+      "value": 44.7244,
+      "value_num": 44.7244,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=100",
+      "series": "baseline",
+      "param_num": 100,
+      "metric": "bytes_per_event",
+      "value": 672.6945,
+      "value_num": 672.6945,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=100",
+      "series": "baseline",
+      "param_num": 100,
+      "metric": "cache_hit_ratio",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=100",
+      "series": "baseline",
+      "param_num": 100,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=100",
+      "series": "baseline",
+      "param_num": 100,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=100",
+      "series": "baseline",
+      "param_num": 100,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=100",
+      "series": "proposed",
+      "param_num": 100,
+      "metric": "throughput",
+      "value": 1537.2826,
+      "value_num": 1537.2826,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=100",
+      "series": "proposed",
+      "param_num": 100,
+      "metric": "p50",
+      "value": 4.8474,
+      "value_num": 4.8474,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=100",
+      "series": "proposed",
+      "param_num": 100,
+      "metric": "p95",
+      "value": 7.609,
+      "value_num": 7.609,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=100",
+      "series": "proposed",
+      "param_num": 100,
+      "metric": "bytes_per_event",
+      "value": 262.7005,
+      "value_num": 262.7005,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=100",
+      "series": "proposed",
+      "param_num": 100,
+      "metric": "cache_hit_ratio",
+      "value": 0.6452,
+      "value_num": 0.6452,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=100",
+      "series": "proposed",
+      "param_num": 100,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=100",
+      "series": "proposed",
+      "param_num": 100,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=100",
+      "series": "proposed",
+      "param_num": 100,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=500",
+      "series": "baseline",
+      "param_num": 500,
+      "metric": "throughput",
+      "value": 312.2146,
+      "value_num": 312.2146,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=500",
+      "series": "baseline",
+      "param_num": 500,
+      "metric": "p50",
+      "value": 23.4693,
+      "value_num": 23.4693,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=500",
+      "series": "baseline",
+      "param_num": 500,
+      "metric": "p95",
+      "value": 44.9713,
+      "value_num": 44.9713,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=500",
+      "series": "baseline",
+      "param_num": 500,
+      "metric": "bytes_per_event",
+      "value": 471.6697,
+      "value_num": 471.6697,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=500",
+      "series": "baseline",
+      "param_num": 500,
+      "metric": "cache_hit_ratio",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=500",
+      "series": "baseline",
+      "param_num": 500,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=500",
+      "series": "baseline",
+      "param_num": 500,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "baseline_cdrs_per_file=500",
+      "series": "baseline",
+      "param_num": 500,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=500",
+      "series": "proposed",
+      "param_num": 500,
+      "metric": "throughput",
+      "value": 1537.3957,
+      "value_num": 1537.3957,
+      "unit": "ev/s"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=500",
+      "series": "proposed",
+      "param_num": 500,
+      "metric": "p50",
+      "value": 4.7733,
+      "value_num": 4.7733,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=500",
+      "series": "proposed",
+      "param_num": 500,
+      "metric": "p95",
+      "value": 7.8444,
+      "value_num": 7.8444,
+      "unit": "ms"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=500",
+      "series": "proposed",
+      "param_num": 500,
+      "metric": "bytes_per_event",
+      "value": 209.8946,
+      "value_num": 209.8946,
+      "unit": "B"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=500",
+      "series": "proposed",
+      "param_num": 500,
+      "metric": "cache_hit_ratio",
+      "value": 0.6447,
+      "value_num": 0.6447,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=500",
+      "series": "proposed",
+      "param_num": 500,
+      "metric": "errors",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=500",
+      "series": "proposed",
+      "param_num": 500,
+      "metric": "availability",
+      "value": 1.0,
+      "value_num": 1.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "D5_cdrs_per_file",
+      "variant": "proposed_cdrs_per_file=500",
+      "series": "proposed",
+      "param_num": 500,
+      "metric": "cdr_pending_after_drain",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    }
+  ],
+  "details": {}
+}

@@ -19,7 +19,7 @@ from concurrent.futures import ThreadPoolExecutor
 from common.communication import send_json
 from common.config import (ACCOUNT_PREFIX_DIGITS, NAME_SERVERS, NAMING_TTL_S, RATING_NODES, STATIC_MAP_PATH)
 
-ZONE_SERVER = {"acct": "NS-ACCT", "svc": "NS-SVC", "proc": "NS-SVC"}
+ZONE_SERVER = {"acct": "NS-ACCT", "svc": "NS-SVC", "proc": "NS-SVC", "dsm": "NS-SVC"}   # Week 11: dsm.* state homes
 
 
 def partition_of(account_name, digits=None):

@@ -1,0 +1,1659 @@
+{
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.14.10",
+    "cpu_count": 4,
+    "in_docker": false,
+    "date": "2026-11-27 08:41:45",
+    "args": {
+      "experiments": "all",
+      "clients": 8,
+      "phase": 4.0,
+      "seed": 42,
+      "quick": false
+    },
+    "partitions": 12
+  },
+  "summary": [
+    {
+      "experiment": "access",
+      "variant": "tcp_vs_http",
+      "metric": "identical_results_pct",
+      "value": 100.0,
+      "unit": "%",
+      "value_num": 100.0,
+      "param_num": "",
+      "series": "tcp_vs_http"
+    },
+    {
+      "experiment": "access",
+      "variant": "tcp",
+      "metric": "mean_latency_ms",
+      "value": 17.823,
+      "unit": "ms",
+      "value_num": 17.823,
+      "param_num": "",
+      "series": "tcp"
+    },
+    {
+      "experiment": "access",
+      "variant": "http",
+      "metric": "mean_latency_ms",
+      "value": 35.965,
+      "unit": "ms",
+      "value_num": 35.965,
+      "param_num": "",
+      "series": "http"
+    },
+    {
+      "experiment": "location",
+      "variant": "naming_vs_physical",
+      "metric": "partitions_where_data_differs_from_name",
+      "value": 0,
+      "unit": "count",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "naming_vs_physical"
+    },
+    {
+      "experiment": "location",
+      "variant": "prefix",
+      "metric": "correct_results_pct",
+      "value": 100.0,
+      "unit": "%",
+      "value_num": 100.0,
+      "param_num": "",
+      "series": "prefix"
+    },
+    {
+      "experiment": "location",
+      "variant": "prefix",
+      "metric": "mean_resolve_ms",
+      "value": 0.037,
+      "unit": "ms",
+      "value_num": 0.037,
+      "param_num": "",
+      "series": "prefix"
+    },
+    {
+      "experiment": "location",
+      "variant": "prefix",
+      "metric": "mean_latency_ms",
+      "value": 22.463,
+      "unit": "ms",
+      "value_num": 22.463,
+      "param_num": "",
+      "series": "prefix"
+    },
+    {
+      "experiment": "location",
+      "variant": "dns",
+      "metric": "correct_results_pct",
+      "value": 100.0,
+      "unit": "%",
+      "value_num": 100.0,
+      "param_num": "",
+      "series": "dns"
+    },
+    {
+      "experiment": "location",
+      "variant": "dns",
+      "metric": "mean_resolve_ms",
+      "value": 0.85,
+      "unit": "ms",
+      "value_num": 0.85,
+      "param_num": "",
+      "series": "dns"
+    },
+    {
+      "experiment": "location",
+      "variant": "dns",
+      "metric": "mean_latency_ms",
+      "value": 15.269,
+      "unit": "ms",
+      "value_num": 15.269,
+      "param_num": "",
+      "series": "dns"
+    },
+    {
+      "experiment": "location",
+      "variant": "central",
+      "metric": "correct_results_pct",
+      "value": 100.0,
+      "unit": "%",
+      "value_num": 100.0,
+      "param_num": "",
+      "series": "central"
+    },
+    {
+      "experiment": "location",
+      "variant": "central",
+      "metric": "mean_resolve_ms",
+      "value": 1.703,
+      "unit": "ms",
+      "value_num": 1.703,
+      "param_num": "",
+      "series": "central"
+    },
+    {
+      "experiment": "location",
+      "variant": "central",
+      "metric": "mean_latency_ms",
+      "value": 10.877,
+      "unit": "ms",
+      "value_num": 10.877,
+      "param_num": "",
+      "series": "central"
+    },
+    {
+      "experiment": "location",
+      "variant": "broadcast",
+      "metric": "correct_results_pct",
+      "value": 100.0,
+      "unit": "%",
+      "value_num": 100.0,
+      "param_num": "",
+      "series": "broadcast"
+    },
+    {
+      "experiment": "location",
+      "variant": "broadcast",
+      "metric": "mean_resolve_ms",
+      "value": 10.714,
+      "unit": "ms",
+      "value_num": 10.714,
+      "param_num": "",
+      "series": "broadcast"
+    },
+    {
+      "experiment": "location",
+      "variant": "broadcast",
+      "metric": "mean_latency_ms",
+      "value": 21.38,
+      "unit": "ms",
+      "value_num": 21.38,
+      "param_num": "",
+      "series": "broadcast"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=1#0",
+      "metric": "write_mean_ms",
+      "value": 68.531,
+      "unit": "ms",
+      "value_num": 68.531,
+      "param_num": 1,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=1#0",
+      "metric": "read_mean_ms",
+      "value": 76.54,
+      "unit": "ms",
+      "value_num": 76.54,
+      "param_num": 1,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=1#0",
+      "metric": "errors",
+      "value": 0,
+      "unit": "count",
+      "value_num": 0.0,
+      "param_num": 1,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=1#0",
+      "metric": "replicas_serving_reads",
+      "value": 1,
+      "unit": "count",
+      "value_num": 1.0,
+      "param_num": 1,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=2#1",
+      "metric": "write_mean_ms",
+      "value": 144.02,
+      "unit": "ms",
+      "value_num": 144.02,
+      "param_num": 2,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=2#1",
+      "metric": "read_mean_ms",
+      "value": 88.672,
+      "unit": "ms",
+      "value_num": 88.672,
+      "param_num": 2,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=2#1",
+      "metric": "errors",
+      "value": 0,
+      "unit": "count",
+      "value_num": 0.0,
+      "param_num": 2,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=2#1",
+      "metric": "replicas_serving_reads",
+      "value": 2,
+      "unit": "count",
+      "value_num": 2.0,
+      "param_num": 2,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=3#2",
+      "metric": "write_mean_ms",
+      "value": 87.696,
+      "unit": "ms",
+      "value_num": 87.696,
+      "param_num": 3,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=3#2",
+      "metric": "read_mean_ms",
+      "value": 59.545,
+      "unit": "ms",
+      "value_num": 59.545,
+      "param_num": 3,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=3#2",
+      "metric": "errors",
+      "value": 0,
+      "unit": "count",
+      "value_num": 0.0,
+      "param_num": 3,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=3#2",
+      "metric": "replicas_serving_reads",
+      "value": 3,
+      "unit": "count",
+      "value_num": 3.0,
+      "param_num": 3,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=2#3",
+      "metric": "write_mean_ms",
+      "value": 72.659,
+      "unit": "ms",
+      "value_num": 72.659,
+      "param_num": 2,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=2#3",
+      "metric": "read_mean_ms",
+      "value": 58.363,
+      "unit": "ms",
+      "value_num": 58.363,
+      "param_num": 2,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=2#3",
+      "metric": "errors",
+      "value": 0,
+      "unit": "count",
+      "value_num": 0.0,
+      "param_num": 2,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=2#3",
+      "metric": "replicas_serving_reads",
+      "value": 2,
+      "unit": "count",
+      "value_num": 2.0,
+      "param_num": 2,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=2",
+      "metric": "freeze_ms",
+      "value": 92.245,
+      "unit": "ms",
+      "value_num": 92.245,
+      "param_num": 2,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=2",
+      "metric": "ops_copied",
+      "value": 243,
+      "unit": "count",
+      "value_num": 243.0,
+      "param_num": 2,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=3",
+      "metric": "freeze_ms",
+      "value": 99.718,
+      "unit": "ms",
+      "value_num": 99.718,
+      "param_num": 3,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=3",
+      "metric": "ops_copied",
+      "value": 383,
+      "unit": "count",
+      "value_num": 383.0,
+      "param_num": 3,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=2",
+      "metric": "freeze_ms",
+      "value": 9.602,
+      "unit": "ms",
+      "value_num": 9.602,
+      "param_num": 2,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "R=2",
+      "metric": "ops_copied",
+      "value": 0,
+      "unit": "count",
+      "value_num": 0.0,
+      "param_num": 2,
+      "series": "R"
+    },
+    {
+      "experiment": "replication",
+      "variant": "all",
+      "metric": "lost_writes",
+      "value": 0,
+      "unit": "count",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "all"
+    },
+    {
+      "experiment": "replication",
+      "variant": "all",
+      "metric": "replicas_converged",
+      "value": true,
+      "unit": "bool",
+      "value_num": 1,
+      "param_num": "",
+      "series": "all"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent:before",
+      "metric": "requests",
+      "value": 263,
+      "unit": "",
+      "value_num": 263.0,
+      "param_num": "",
+      "series": "transparent:before"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent:before",
+      "metric": "errors",
+      "value": 0,
+      "unit": "",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "transparent:before"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent:before",
+      "metric": "error_pct",
+      "value": 0.0,
+      "unit": "",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "transparent:before"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent:before",
+      "metric": "mean",
+      "value": 57.412,
+      "unit": "",
+      "value_num": 57.412,
+      "param_num": "",
+      "series": "transparent:before"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent:before",
+      "metric": "p95",
+      "value": 114.418,
+      "unit": "",
+      "value_num": 114.418,
+      "param_num": "",
+      "series": "transparent:before"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent:before",
+      "metric": "max",
+      "value": 254.874,
+      "unit": "",
+      "value_num": 254.874,
+      "param_num": "",
+      "series": "transparent:before"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent:during",
+      "metric": "requests",
+      "value": 52,
+      "unit": "",
+      "value_num": 52.0,
+      "param_num": "",
+      "series": "transparent:during"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent:during",
+      "metric": "errors",
+      "value": 0,
+      "unit": "",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "transparent:during"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent:during",
+      "metric": "error_pct",
+      "value": 0.0,
+      "unit": "",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "transparent:during"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent:during",
+      "metric": "mean",
+      "value": 78.053,
+      "unit": "",
+      "value_num": 78.053,
+      "param_num": "",
+      "series": "transparent:during"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent:during",
+      "metric": "p95",
+      "value": 183.022,
+      "unit": "",
+      "value_num": 183.022,
+      "param_num": "",
+      "series": "transparent:during"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent:during",
+      "metric": "max",
+      "value": 262.264,
+      "unit": "",
+      "value_num": 262.264,
+      "param_num": "",
+      "series": "transparent:during"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent:after",
+      "metric": "requests",
+      "value": 592,
+      "unit": "",
+      "value_num": 592.0,
+      "param_num": "",
+      "series": "transparent:after"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent:after",
+      "metric": "errors",
+      "value": 0,
+      "unit": "",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "transparent:after"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent:after",
+      "metric": "error_pct",
+      "value": 0.0,
+      "unit": "",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "transparent:after"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent:after",
+      "metric": "mean",
+      "value": 46.423,
+      "unit": "",
+      "value_num": 46.423,
+      "param_num": "",
+      "series": "transparent:after"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent:after",
+      "metric": "p95",
+      "value": 86.913,
+      "unit": "",
+      "value_num": 86.913,
+      "param_num": "",
+      "series": "transparent:after"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent:after",
+      "metric": "max",
+      "value": 131.923,
+      "unit": "",
+      "value_num": 131.923,
+      "param_num": "",
+      "series": "transparent:after"
+    },
+    {
+      "experiment": "migration",
+      "variant": "direct:before",
+      "metric": "requests",
+      "value": 290,
+      "unit": "",
+      "value_num": 290.0,
+      "param_num": "",
+      "series": "direct:before"
+    },
+    {
+      "experiment": "migration",
+      "variant": "direct:before",
+      "metric": "errors",
+      "value": 0,
+      "unit": "",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "direct:before"
+    },
+    {
+      "experiment": "migration",
+      "variant": "direct:before",
+      "metric": "error_pct",
+      "value": 0.0,
+      "unit": "",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "direct:before"
+    },
+    {
+      "experiment": "migration",
+      "variant": "direct:before",
+      "metric": "mean",
+      "value": 51.379,
+      "unit": "",
+      "value_num": 51.379,
+      "param_num": "",
+      "series": "direct:before"
+    },
+    {
+      "experiment": "migration",
+      "variant": "direct:before",
+      "metric": "p95",
+      "value": 96.692,
+      "unit": "",
+      "value_num": 96.692,
+      "param_num": "",
+      "series": "direct:before"
+    },
+    {
+      "experiment": "migration",
+      "variant": "direct:before",
+      "metric": "max",
+      "value": 274.184,
+      "unit": "",
+      "value_num": 274.184,
+      "param_num": "",
+      "series": "direct:before"
+    },
+    {
+      "experiment": "migration",
+      "variant": "direct:during",
+      "metric": "requests",
+      "value": 57,
+      "unit": "",
+      "value_num": 57.0,
+      "param_num": "",
+      "series": "direct:during"
+    },
+    {
+      "experiment": "migration",
+      "variant": "direct:during",
+      "metric": "errors",
+      "value": 22,
+      "unit": "",
+      "value_num": 22.0,
+      "param_num": "",
+      "series": "direct:during"
+    },
+    {
+      "experiment": "migration",
+      "variant": "direct:during",
+      "metric": "error_pct",
+      "value": 38.6,
+      "unit": "",
+      "value_num": 38.6,
+      "param_num": "",
+      "series": "direct:during"
+    },
+    {
+      "experiment": "migration",
+      "variant": "direct:during",
+      "metric": "mean",
+      "value": 80.431,
+      "unit": "",
+      "value_num": 80.431,
+      "param_num": "",
+      "series": "direct:during"
+    },
+    {
+      "experiment": "migration",
+      "variant": "direct:during",
+      "metric": "p95",
+      "value": 246.562,
+      "unit": "",
+      "value_num": 246.562,
+      "param_num": "",
+      "series": "direct:during"
+    },
+    {
+      "experiment": "migration",
+      "variant": "direct:during",
+      "metric": "max",
+      "value": 275.333,
+      "unit": "",
+      "value_num": 275.333,
+      "param_num": "",
+      "series": "direct:during"
+    },
+    {
+      "experiment": "migration",
+      "variant": "direct:after",
+      "metric": "requests",
+      "value": 733,
+      "unit": "",
+      "value_num": 733.0,
+      "param_num": "",
+      "series": "direct:after"
+    },
+    {
+      "experiment": "migration",
+      "variant": "direct:after",
+      "metric": "errors",
+      "value": 733,
+      "unit": "",
+      "value_num": 733.0,
+      "param_num": "",
+      "series": "direct:after"
+    },
+    {
+      "experiment": "migration",
+      "variant": "direct:after",
+      "metric": "error_pct",
+      "value": 100.0,
+      "unit": "",
+      "value_num": 100.0,
+      "param_num": "",
+      "series": "direct:after"
+    },
+    {
+      "experiment": "migration",
+      "variant": "direct:after",
+      "metric": "mean",
+      "value": 0.0,
+      "unit": "",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "direct:after"
+    },
+    {
+      "experiment": "migration",
+      "variant": "direct:after",
+      "metric": "p95",
+      "value": 0.0,
+      "unit": "",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "direct:after"
+    },
+    {
+      "experiment": "migration",
+      "variant": "direct:after",
+      "metric": "max",
+      "value": 0.0,
+      "unit": "",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "direct:after"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent",
+      "metric": "freeze_ms",
+      "value": 47.037,
+      "unit": "ms",
+      "value_num": 47.037,
+      "param_num": "",
+      "series": "transparent"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent",
+      "metric": "migration_total_ms",
+      "value": 216.143,
+      "unit": "ms",
+      "value_num": 216.143,
+      "param_num": "",
+      "series": "transparent"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent",
+      "metric": "ops_copied",
+      "value": 151,
+      "unit": "count",
+      "value_num": 151.0,
+      "param_num": "",
+      "series": "transparent"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent",
+      "metric": "lost_writes",
+      "value": 0,
+      "unit": "count",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "transparent"
+    },
+    {
+      "experiment": "migration",
+      "variant": "transparent",
+      "metric": "replicas_converged",
+      "value": true,
+      "unit": "bool",
+      "value_num": 1,
+      "param_num": "",
+      "series": "transparent"
+    },
+    {
+      "experiment": "failure",
+      "variant": "victim",
+      "metric": "node_outage_s",
+      "value": 4.95,
+      "unit": "s",
+      "value_num": 4.95,
+      "param_num": "",
+      "series": "victim"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent:before",
+      "metric": "requests",
+      "value": 259,
+      "unit": "",
+      "value_num": 259.0,
+      "param_num": "",
+      "series": "transparent:before"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent:before",
+      "metric": "errors",
+      "value": 0,
+      "unit": "",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "transparent:before"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent:before",
+      "metric": "error_pct",
+      "value": 0.0,
+      "unit": "",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "transparent:before"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent:before",
+      "metric": "mean",
+      "value": 58.154,
+      "unit": "",
+      "value_num": 58.154,
+      "param_num": "",
+      "series": "transparent:before"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent:before",
+      "metric": "p95",
+      "value": 111.336,
+      "unit": "",
+      "value_num": 111.336,
+      "param_num": "",
+      "series": "transparent:before"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent:before",
+      "metric": "max",
+      "value": 163.933,
+      "unit": "",
+      "value_num": 163.933,
+      "param_num": "",
+      "series": "transparent:before"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent:during",
+      "metric": "requests",
+      "value": 139,
+      "unit": "",
+      "value_num": 139.0,
+      "param_num": "",
+      "series": "transparent:during"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent:during",
+      "metric": "errors",
+      "value": 0,
+      "unit": "",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "transparent:during"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent:during",
+      "metric": "error_pct",
+      "value": 0.0,
+      "unit": "",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "transparent:during"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent:during",
+      "metric": "mean",
+      "value": 223.227,
+      "unit": "",
+      "value_num": 223.227,
+      "param_num": "",
+      "series": "transparent:during"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent:during",
+      "metric": "p95",
+      "value": 1525.981,
+      "unit": "",
+      "value_num": 1525.981,
+      "param_num": "",
+      "series": "transparent:during"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent:during",
+      "metric": "max",
+      "value": 4034.715,
+      "unit": "",
+      "value_num": 4034.715,
+      "param_num": "",
+      "series": "transparent:during"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent:after",
+      "metric": "requests",
+      "value": 297,
+      "unit": "",
+      "value_num": 297.0,
+      "param_num": "",
+      "series": "transparent:after"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent:after",
+      "metric": "errors",
+      "value": 0,
+      "unit": "",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "transparent:after"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent:after",
+      "metric": "error_pct",
+      "value": 0.0,
+      "unit": "",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "transparent:after"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent:after",
+      "metric": "mean",
+      "value": 56.114,
+      "unit": "",
+      "value_num": 56.114,
+      "param_num": "",
+      "series": "transparent:after"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent:after",
+      "metric": "p95",
+      "value": 108.162,
+      "unit": "",
+      "value_num": 108.162,
+      "param_num": "",
+      "series": "transparent:after"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent:after",
+      "metric": "max",
+      "value": 174.024,
+      "unit": "",
+      "value_num": 174.024,
+      "param_num": "",
+      "series": "transparent:after"
+    },
+    {
+      "experiment": "failure",
+      "variant": "direct:before",
+      "metric": "requests",
+      "value": 296,
+      "unit": "",
+      "value_num": 296.0,
+      "param_num": "",
+      "series": "direct:before"
+    },
+    {
+      "experiment": "failure",
+      "variant": "direct:before",
+      "metric": "errors",
+      "value": 0,
+      "unit": "",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "direct:before"
+    },
+    {
+      "experiment": "failure",
+      "variant": "direct:before",
+      "metric": "error_pct",
+      "value": 0.0,
+      "unit": "",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "direct:before"
+    },
+    {
+      "experiment": "failure",
+      "variant": "direct:before",
+      "metric": "mean",
+      "value": 50.485,
+      "unit": "",
+      "value_num": 50.485,
+      "param_num": "",
+      "series": "direct:before"
+    },
+    {
+      "experiment": "failure",
+      "variant": "direct:before",
+      "metric": "p95",
+      "value": 109.092,
+      "unit": "",
+      "value_num": 109.092,
+      "param_num": "",
+      "series": "direct:before"
+    },
+    {
+      "experiment": "failure",
+      "variant": "direct:before",
+      "metric": "max",
+      "value": 184.42,
+      "unit": "",
+      "value_num": 184.42,
+      "param_num": "",
+      "series": "direct:before"
+    },
+    {
+      "experiment": "failure",
+      "variant": "direct:during",
+      "metric": "requests",
+      "value": 235,
+      "unit": "",
+      "value_num": 235.0,
+      "param_num": "",
+      "series": "direct:during"
+    },
+    {
+      "experiment": "failure",
+      "variant": "direct:during",
+      "metric": "errors",
+      "value": 216,
+      "unit": "",
+      "value_num": 216.0,
+      "param_num": "",
+      "series": "direct:during"
+    },
+    {
+      "experiment": "failure",
+      "variant": "direct:during",
+      "metric": "error_pct",
+      "value": 91.91,
+      "unit": "",
+      "value_num": 91.91,
+      "param_num": "",
+      "series": "direct:during"
+    },
+    {
+      "experiment": "failure",
+      "variant": "direct:during",
+      "metric": "mean",
+      "value": 48.103,
+      "unit": "",
+      "value_num": 48.103,
+      "param_num": "",
+      "series": "direct:during"
+    },
+    {
+      "experiment": "failure",
+      "variant": "direct:during",
+      "metric": "p95",
+      "value": 76.651,
+      "unit": "",
+      "value_num": 76.651,
+      "param_num": "",
+      "series": "direct:during"
+    },
+    {
+      "experiment": "failure",
+      "variant": "direct:during",
+      "metric": "max",
+      "value": 83.865,
+      "unit": "",
+      "value_num": 83.865,
+      "param_num": "",
+      "series": "direct:during"
+    },
+    {
+      "experiment": "failure",
+      "variant": "direct:after",
+      "metric": "requests",
+      "value": 757,
+      "unit": "",
+      "value_num": 757.0,
+      "param_num": "",
+      "series": "direct:after"
+    },
+    {
+      "experiment": "failure",
+      "variant": "direct:after",
+      "metric": "errors",
+      "value": 0,
+      "unit": "",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "direct:after"
+    },
+    {
+      "experiment": "failure",
+      "variant": "direct:after",
+      "metric": "error_pct",
+      "value": 0.0,
+      "unit": "",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "direct:after"
+    },
+    {
+      "experiment": "failure",
+      "variant": "direct:after",
+      "metric": "mean",
+      "value": 34.243,
+      "unit": "",
+      "value_num": 34.243,
+      "param_num": "",
+      "series": "direct:after"
+    },
+    {
+      "experiment": "failure",
+      "variant": "direct:after",
+      "metric": "p95",
+      "value": 75.875,
+      "unit": "",
+      "value_num": 75.875,
+      "param_num": "",
+      "series": "direct:after"
+    },
+    {
+      "experiment": "failure",
+      "variant": "direct:after",
+      "metric": "max",
+      "value": 144.272,
+      "unit": "",
+      "value_num": 144.272,
+      "param_num": "",
+      "series": "direct:after"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent",
+      "metric": "repair_after_run_s",
+      "value": 0.02,
+      "unit": "s",
+      "value_num": 0.02,
+      "param_num": "",
+      "series": "transparent"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent",
+      "metric": "replicas_converged",
+      "value": true,
+      "unit": "bool",
+      "value_num": 1,
+      "param_num": "",
+      "series": "transparent"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent",
+      "metric": "lost_writes",
+      "value": 0,
+      "unit": "count",
+      "value_num": 0.0,
+      "param_num": "",
+      "series": "transparent"
+    },
+    {
+      "experiment": "failure",
+      "variant": "transparent",
+      "metric": "repaired_ops",
+      "value": 56,
+      "unit": "count",
+      "value_num": 56.0,
+      "param_num": "",
+      "series": "transparent"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "read:direct",
+      "metric": "mean_ms",
+      "value": 41.774,
+      "unit": "ms",
+      "value_num": 41.774,
+      "param_num": "",
+      "series": "read:direct"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "read:direct",
+      "metric": "p95_ms",
+      "value": 85.931,
+      "unit": "ms",
+      "value_num": 85.931,
+      "param_num": "",
+      "series": "read:direct"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "read:direct",
+      "metric": "throughput_rps",
+      "value": 190.9,
+      "unit": "req/s",
+      "value_num": 190.9,
+      "param_num": "",
+      "series": "read:direct"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "read:gateway_R1",
+      "metric": "mean_ms",
+      "value": 65.429,
+      "unit": "ms",
+      "value_num": 65.429,
+      "param_num": "",
+      "series": "read:gateway_R1"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "read:gateway_R1",
+      "metric": "p95_ms",
+      "value": 126.153,
+      "unit": "ms",
+      "value_num": 126.153,
+      "param_num": "",
+      "series": "read:gateway_R1"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "read:gateway_R1",
+      "metric": "throughput_rps",
+      "value": 122.9,
+      "unit": "req/s",
+      "value_num": 122.9,
+      "param_num": "",
+      "series": "read:gateway_R1"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "read:gateway_R2",
+      "metric": "mean_ms",
+      "value": 52.588,
+      "unit": "ms",
+      "value_num": 52.588,
+      "param_num": "",
+      "series": "read:gateway_R2"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "read:gateway_R2",
+      "metric": "p95_ms",
+      "value": 97.37,
+      "unit": "ms",
+      "value_num": 97.37,
+      "param_num": "",
+      "series": "read:gateway_R2"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "read:gateway_R2",
+      "metric": "throughput_rps",
+      "value": 151.4,
+      "unit": "req/s",
+      "value_num": 151.4,
+      "param_num": "",
+      "series": "read:gateway_R2"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "read:gateway_R3",
+      "metric": "mean_ms",
+      "value": 89.396,
+      "unit": "ms",
+      "value_num": 89.396,
+      "param_num": "",
+      "series": "read:gateway_R3"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "read:gateway_R3",
+      "metric": "p95_ms",
+      "value": 183.971,
+      "unit": "ms",
+      "value_num": 183.971,
+      "param_num": "",
+      "series": "read:gateway_R3"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "read:gateway_R3",
+      "metric": "throughput_rps",
+      "value": 89.7,
+      "unit": "req/s",
+      "value_num": 89.7,
+      "param_num": "",
+      "series": "read:gateway_R3"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "write:direct",
+      "metric": "mean_ms",
+      "value": 43.766,
+      "unit": "ms",
+      "value_num": 43.766,
+      "param_num": "",
+      "series": "write:direct"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "write:direct",
+      "metric": "p95_ms",
+      "value": 87.612,
+      "unit": "ms",
+      "value_num": 87.612,
+      "param_num": "",
+      "series": "write:direct"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "write:direct",
+      "metric": "throughput_rps",
+      "value": 182.0,
+      "unit": "req/s",
+      "value_num": 182.0,
+      "param_num": "",
+      "series": "write:direct"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "write:gateway_R1",
+      "metric": "mean_ms",
+      "value": 69.633,
+      "unit": "ms",
+      "value_num": 69.633,
+      "param_num": "",
+      "series": "write:gateway_R1"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "write:gateway_R1",
+      "metric": "p95_ms",
+      "value": 163.388,
+      "unit": "ms",
+      "value_num": 163.388,
+      "param_num": "",
+      "series": "write:gateway_R1"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "write:gateway_R1",
+      "metric": "throughput_rps",
+      "value": 114.9,
+      "unit": "req/s",
+      "value_num": 114.9,
+      "param_num": "",
+      "series": "write:gateway_R1"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "write:gateway_R2",
+      "metric": "mean_ms",
+      "value": 90.173,
+      "unit": "ms",
+      "value_num": 90.173,
+      "param_num": "",
+      "series": "write:gateway_R2"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "write:gateway_R2",
+      "metric": "p95_ms",
+      "value": 206.851,
+      "unit": "ms",
+      "value_num": 206.851,
+      "param_num": "",
+      "series": "write:gateway_R2"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "write:gateway_R2",
+      "metric": "throughput_rps",
+      "value": 87.7,
+      "unit": "req/s",
+      "value_num": 87.7,
+      "param_num": "",
+      "series": "write:gateway_R2"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "write:gateway_R3",
+      "metric": "mean_ms",
+      "value": 134.963,
+      "unit": "ms",
+      "value_num": 134.963,
+      "param_num": "",
+      "series": "write:gateway_R3"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "write:gateway_R3",
+      "metric": "p95_ms",
+      "value": 396.377,
+      "unit": "ms",
+      "value_num": 396.377,
+      "param_num": "",
+      "series": "write:gateway_R3"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "write:gateway_R3",
+      "metric": "throughput_rps",
+      "value": 59.1,
+      "unit": "req/s",
+      "value_num": 59.1,
+      "param_num": "",
+      "series": "write:gateway_R3"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "resolution",
+      "metric": "cold_resolve_ms",
+      "value": 2.505,
+      "unit": "ms",
+      "value_num": 2.505,
+      "param_num": "",
+      "series": "resolution"
+    },
+    {
+      "experiment": "overhead",
+      "variant": "resolution",
+      "metric": "warm_resolve_ms",
+      "value": 0.011,
+      "unit": "ms",
+      "value_num": 0.011,
+      "param_num": "",
+      "series": "resolution"
+    }
+  ],
+  "details": {
+    "replication": {
+      "reconfigurations": [
+        [
+          "R=2",
+          {
+            "ok": true,
+            "prefix": "acct.C000",
+            "old": [
+              "NODE-3"
+            ],
+            "new": [
+              "NODE-3",
+              "NODE-4"
+            ],
+            "ops_copied": 243,
+            "precopy_ms": 96.196,
+            "freeze_ms": 92.245,
+            "total_ms": 188.94,
+            "billing_node": "NODE-2",
+            "billing_processing_time": 0.18895960600002581,
+            "billing_pid": 1
+          }
+        ],
+        [
+          "R=3",
+          {
+            "ok": true,
+            "prefix": "acct.C000",
+            "old": [
+              "NODE-3",
+              "NODE-4"
+            ],
+            "new": [
+              "NODE-3",
+              "NODE-4",
+              "NODE-5"
+            ],
+            "ops_copied": 383,
+            "precopy_ms": 114.613,
+            "freeze_ms": 99.718,
+            "total_ms": 263.982,
+            "billing_node": "NODE-2",
+            "billing_processing_time": 0.2639955090000967,
+            "billing_pid": 1
+          }
+        ],
+        [
+          "R=2",
+          {
+            "ok": true,
+            "prefix": "acct.C000",
+            "old": [
+              "NODE-3",
+              "NODE-4",
+              "NODE-5"
+            ],
+            "new": [
+              "NODE-3",
+              "NODE-4"
+            ],
+            "ops_copied": 0,
+            "precopy_ms": 0.023,
+            "freeze_ms": 9.602,
+            "total_ms": 53.137,
+            "billing_node": "NODE-2",
+            "billing_processing_time": 0.053148600999975315,
+            "billing_pid": 1
+          }
+        ]
+      ],
+      "verify": {
+        "prefix": "acct.C000",
+        "locations": [
+          "NODE-3",
+          "NODE-4"
+        ],
+        "epoch": 4,
+        "ops_per_replica": {
+          "NODE-3": 824,
+          "NODE-4": 824
+        },
+        "union": 824,
+        "converged": true,
+        "unreachable": {},
+        "billing_node": "NODE-2",
+        "billing_processing_time": 0.005931900000064161,
+        "billing_pid": 1
+      }
+    },
+    "migration": {
+      "moves": {
+        "1": {
+          "ok": true,
+          "prefix": "acct.C001",
+          "old": [
+            "NODE-4"
+          ],
+          "new": [
+            "NODE-3"
+          ],
+          "ops_copied": 151,
+          "precopy_ms": 158.298,
+          "freeze_ms": 47.037,
+          "total_ms": 216.143,
+          "billing_node": "NODE-2",
+          "billing_processing_time": 0.2161782980000453,
+          "billing_pid": 1
+        },
+        "2": {
+          "ok": true,
+          "prefix": "acct.C002",
+          "old": [
+            "NODE-5"
+          ],
+          "new": [
+            "NODE-3"
+          ],
+          "ops_copied": 164,
+          "precopy_ms": 62.982,
+          "freeze_ms": 51.114,
+          "total_ms": 116.129,
+          "billing_node": "NODE-2",
+          "billing_processing_time": 0.11623909800005094,
+          "billing_pid": 1
+        }
+      }
+    },
+    "failure": {
+      "verify": {
+        "prefix": "acct.C003",
+        "locations": [
+          "NODE-4",
+          "NODE-5"
+        ],
+        "epoch": 2,
+        "ops_per_replica": {
+          "NODE-4": 350,
+          "NODE-5": 350
+        },
+        "union": 350,
+        "converged": true,
+        "unreachable": {},
+        "billing_node": "NODE-2",
+        "billing_processing_time": 0.0061460989999204685,
+        "billing_pid": 1
+      },
+      "gateway_stats": {
+        "ops": 3902,
+        "retries": 0,
+        "redirects": 0,
+        "failovers": 55,
+        "stale_marks": 2,
+        "repairs": 2,
+        "repaired_ops": 56,
+        "migrations": 2,
+        "reconfigurations": 5
+      }
+    }
+  }
+}

@@ -1,0 +1,410 @@
+timestamp,node,event,detail
+1795755276.7482,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 4.967, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795755606.6025,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 3.646, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795755698.317,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 3.365, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795755728.8254,NODE-6,SUSPECTED,ConnectionError: No response received
+1795755729.3269,NODE-6,RECOVERED,was SUSPECT for 0.501s
+1795755729.8246,NODE-3,SUSPECTED,ConnectionRefusedError: [Errno 111] Connection refused
+1795755730.8258,NODE-3,RECOVERED,was SUSPECT for 1.001s
+1795755819.1063,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 4.997, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795755844.1113,NODE-6,SUSPECTED,ConnectionError: No response received
+1795755844.6112,NODE-6,RECOVERED,was SUSPECT for 0.5s
+1795755845.1102,NODE-3,SUSPECTED,ConnectionRefusedError: [Errno 111] Connection refused
+1795755846.1137,NODE-3,DOWN,3 missed probes: ConnectionRefusedError: [Errno 111] Connection refused
+1795755846.613,NODE-3,RECOVERED,was DOWN for 0.499s
+1795756099.7824,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 3.953, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795756186.811,NODE-4,SUSPECTED,ConnectionError: No response received
+1795756186.8113,NODE-3,SUSPECTED,ConnectionError: No response received
+1795756187.8114,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795756187.8117,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795756194.8136,NODE-4,RECOVERED,was DOWN for 7.002s
+1795756194.8145,NODE-3,RECOVERED,was DOWN for 7.003s
+1795756199.8158,NODE-3,SUSPECTED,ConnectionError: No response received
+1795756199.816,NODE-4,SUSPECTED,ConnectionError: No response received
+1795756200.8157,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795756200.8158,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795756207.8188,NODE-3,RECOVERED,was DOWN for 7.003s
+1795756207.8195,NODE-4,RECOVERED,was DOWN for 7.004s
+1795756212.82,NODE-4,SUSPECTED,ConnectionError: No response received
+1795756212.8201,NODE-3,SUSPECTED,ConnectionError: No response received
+1795756213.821,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795756213.8212,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795756220.8238,NODE-3,RECOVERED,was DOWN for 7.003s
+1795756220.8249,NODE-4,RECOVERED,was DOWN for 7.004s
+1795756225.8252,NODE-3,SUSPECTED,ConnectionError: No response received
+1795756225.826,NODE-4,SUSPECTED,ConnectionError: No response received
+1795756226.8247,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795756226.8249,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795756233.8276,NODE-3,RECOVERED,was DOWN for 7.003s
+1795756233.8285,NODE-4,RECOVERED,was DOWN for 7.004s
+1795756238.8284,NODE-4,SUSPECTED,ConnectionError: No response received
+1795756238.8288,NODE-3,SUSPECTED,ConnectionError: No response received
+1795756239.8288,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795756239.8292,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795756246.8308,NODE-4,RECOVERED,was DOWN for 7.002s
+1795756246.8316,NODE-3,RECOVERED,was DOWN for 7.002s
+1795756372.3861,NODE-4,SUSPECTED,ConnectionError: No response received
+1795756372.3865,NODE-3,SUSPECTED,ConnectionError: No response received
+1795756373.385,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795756373.3858,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795756375.3871,NODE-3,RECOVERED,was DOWN for 2.001s
+1795756375.3893,NODE-4,RECOVERED,was DOWN for 2.004s
+1795756405.3965,NODE-3,SUSPECTED,ConnectionError: No response received
+1795756405.3966,NODE-4,SUSPECTED,ConnectionError: No response received
+1795756406.3969,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795756406.3972,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795756408.4014,NODE-3,RECOVERED,was DOWN for 2.004s
+1795756408.4028,NODE-4,RECOVERED,was DOWN for 2.006s
+1795756413.9053,NODE-5,SUSPECTED,ConnectionRefusedError: [Errno 111] Connection refused
+1795756414.9064,NODE-5,DOWN,3 missed probes: ConnectionRefusedError: [Errno 111] Connection refused
+1795756415.4112,NODE-5,RECOVERED,was DOWN for 0.505s
+1795756422.4093,NODE-5,SUSPECTED,ConnectionRefusedError: [Errno 111] Connection refused
+1795756423.4102,NODE-5,RECOVERED,was SUSPECT for 1.001s
+1795756575.4123,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 3.083, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795756587.9111,NODE-3,SUSPECTED,ConnectionError: No response received
+1795756587.9113,NODE-4,SUSPECTED,ConnectionError: No response received
+1795756588.9116,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795756588.9119,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795756590.9127,NODE-3,RECOVERED,was DOWN for 2.001s
+1795756590.9136,NODE-4,RECOVERED,was DOWN for 2.002s
+1795774546.1464,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 4.24, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795774553.6447,NODE-3,SUSPECTED,ConnectionError: No response received
+1795774553.6466,NODE-4,SUSPECTED,ConnectionError: No response received
+1795774554.6451,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795774554.6453,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795774556.6465,NODE-3,RECOVERED,was DOWN for 2.001s
+1795774556.6485,NODE-4,RECOVERED,was DOWN for 2.003s
+1795774804.3641,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 3.643, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795774907.8979,NODE-6,SUSPECTED,ConnectionError: No response received
+1795774908.3983,NODE-6,RECOVERED,was SUSPECT for 0.5s
+1795774908.8967,NODE-3,SUSPECTED,ConnectionRefusedError: [Errno 111] Connection refused
+1795774909.9003,NODE-3,DOWN,3 missed probes: ConnectionRefusedError: [Errno 111] Connection refused
+1795774910.4001,NODE-3,RECOVERED,was DOWN for 0.5s
+1795774928.4068,NODE-4,SUSPECTED,ConnectionError: No response received
+1795774928.4082,NODE-3,SUSPECTED,ConnectionError: No response received
+1795774929.4079,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795774929.4081,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795774938.4097,NODE-4,RECOVERED,was DOWN for 9.002s
+1795774938.4103,NODE-3,RECOVERED,was DOWN for 9.002s
+1795774943.4109,NODE-4,SUSPECTED,ConnectionError: No response received
+1795774943.411,NODE-3,SUSPECTED,ConnectionError: No response received
+1795774944.4108,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795774944.4113,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795774953.4142,NODE-4,RECOVERED,was DOWN for 9.003s
+1795774953.415,NODE-3,RECOVERED,was DOWN for 9.004s
+1795774958.4156,NODE-4,SUSPECTED,ConnectionError: No response received
+1795774958.4158,NODE-3,SUSPECTED,ConnectionError: No response received
+1795774959.4154,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795774959.4155,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795774968.4204,NODE-4,RECOVERED,was DOWN for 9.005s
+1795774968.4212,NODE-3,RECOVERED,was DOWN for 9.006s
+1795774973.4223,NODE-4,SUSPECTED,ConnectionError: No response received
+1795774973.4225,NODE-3,SUSPECTED,ConnectionError: No response received
+1795774974.4219,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795774974.422,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795774983.4245,NODE-4,RECOVERED,was DOWN for 9.003s
+1795774983.4262,NODE-3,RECOVERED,was DOWN for 9.004s
+1795774988.4256,NODE-4,SUSPECTED,ConnectionError: No response received
+1795774988.4257,NODE-3,SUSPECTED,ConnectionError: No response received
+1795774989.4261,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795774989.4262,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795774998.4301,NODE-4,RECOVERED,was DOWN for 9.004s
+1795774998.431,NODE-3,RECOVERED,was DOWN for 9.005s
+1795775034.9472,NODE-4,SUSPECTED,ConnectionError: No response received
+1795775034.9479,NODE-3,SUSPECTED,ConnectionError: No response received
+1795775035.9465,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795775035.9467,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795775038.9505,NODE-3,RECOVERED,was DOWN for 3.004s
+1795775038.9511,NODE-4,RECOVERED,was DOWN for 3.005s
+1795775045.9565,NODE-3,SUSPECTED,ConnectionError: No response received
+1795775045.9576,NODE-4,SUSPECTED,ConnectionError: No response received
+1795775046.9545,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795775046.9552,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795775049.9574,NODE-3,RECOVERED,was DOWN for 3.002s
+1795775049.9592,NODE-4,RECOVERED,was DOWN for 3.005s
+1795775057.4592,NODE-5,SUSPECTED,ConnectionRefusedError: [Errno 111] Connection refused
+1795775058.4628,NODE-5,RECOVERED,was SUSPECT for 1.004s
+1795775068.4656,NODE-5,SUSPECTED,ConnectionRefusedError: [Errno 111] Connection refused
+1795775069.4761,NODE-5,DOWN,3 missed probes: ConnectionRefusedError: [Errno 111] Connection refused
+1795775069.9672,NODE-5,RECOVERED,was DOWN for 0.491s
+1795775252.0595,NODE-3,SUSPECTED,ConnectionError: No response received
+1795775252.5544,NODE-3,RECOVERED,was SUSPECT for 0.495s
+1795775253.5553,NODE-6,SUSPECTED,ConnectionError: No response received
+1795775254.0553,NODE-6,RECOVERED,was SUSPECT for 0.5s
+1795775254.555,NODE-4,SUSPECTED,ConnectionError: No response received
+1795775255.0568,NODE-4,RECOVERED,was SUSPECT for 0.502s
+1795775260.5604,NODE-5,SUSPECTED,ConnectionError: No response received
+1795775261.0598,NODE-5,RECOVERED,was SUSPECT for 0.499s
+1795775264.062,NODE-5,SUSPECTED,ConnectionError: No response received
+1795775396.486,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 3.464, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795775404.4878,NODE-4,SUSPECTED,ConnectionError: No response received
+1795775404.4892,NODE-3,SUSPECTED,ConnectionError: No response received
+1795775405.4882,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795775405.4884,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795775407.49,NODE-4,RECOVERED,was DOWN for 2.002s
+1795775407.4915,NODE-3,RECOVERED,was DOWN for 2.003s
+1795775412.4908,NODE-4,SUSPECTED,ConnectionError: No response received
+1795775412.4917,NODE-3,SUSPECTED,ConnectionError: No response received
+1795775413.4918,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795775413.4924,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795775415.4927,NODE-4,RECOVERED,was DOWN for 2.001s
+1795775415.4934,NODE-3,RECOVERED,was DOWN for 2.001s
+1795775420.501,NODE-5,SUSPECTED,ConnectionRefusedError: [Errno 111] Connection refused
+1795775421.4976,NODE-5,DOWN,3 missed probes: ConnectionRefusedError: [Errno 111] Connection refused
+1795775421.9985,NODE-5,RECOVERED,was DOWN for 0.501s
+1795775428.9992,NODE-5,SUSPECTED,ConnectionRefusedError: [Errno 111] Connection refused
+1795775430.0017,NODE-5,RECOVERED,was SUSPECT for 1.002s
+1795775494.0021,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 3.949, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795775502.0005,NODE-4,SUSPECTED,ConnectionError: No response received
+1795775502.0012,NODE-3,SUSPECTED,ConnectionError: No response received
+1795775503.0004,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795775503.0005,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795775505.0022,NODE-4,RECOVERED,was DOWN for 2.002s
+1795775505.0032,NODE-3,RECOVERED,was DOWN for 2.003s
+1795775510.0037,NODE-4,SUSPECTED,ConnectionError: No response received
+1795775510.0038,NODE-3,SUSPECTED,ConnectionError: No response received
+1795775511.0055,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795775511.0064,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795775513.0055,NODE-3,RECOVERED,was DOWN for 1.999s
+1795775513.0073,NODE-4,RECOVERED,was DOWN for 2.002s
+1795775518.0102,NODE-5,SUSPECTED,ConnectionResetError: [Errno 104] Connection reset by peer
+1795775519.0084,NODE-5,DOWN,3 missed probes: ConnectionRefusedError: [Errno 111] Connection refused
+1795775519.5154,NODE-5,RECOVERED,was DOWN for 0.507s
+1795775526.5129,NODE-5,SUSPECTED,ConnectionRefusedError: [Errno 111] Connection refused
+1795775527.5146,NODE-5,RECOVERED,was SUSPECT for 1.002s
+1795775587.9181,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 4.125, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795837144.5671,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 2.772, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795837228.169,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 4.198, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795837260.6779,NODE-6,SUSPECTED,ConnectionError: No response received
+1795837261.1782,NODE-6,RECOVERED,was SUSPECT for 0.5s
+1795837261.6766,NODE-3,SUSPECTED,ConnectionRefusedError: [Errno 111] Connection refused
+1795837262.6786,NODE-3,RECOVERED,was SUSPECT for 1.002s
+1795837271.511,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 3.88, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795837294.5165,NODE-4,SUSPECTED,ConnectionError: No response received
+1795837294.5168,NODE-3,SUSPECTED,ConnectionError: No response received
+1795837295.5162,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795837295.5168,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795837304.5189,NODE-4,RECOVERED,was DOWN for 9.003s
+1795837304.5196,NODE-3,RECOVERED,was DOWN for 9.003s
+1795837309.5213,NODE-3,SUSPECTED,ConnectionError: No response received
+1795837309.5215,NODE-4,SUSPECTED,ConnectionError: No response received
+1795837310.5212,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795837310.5214,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795837319.5237,NODE-4,RECOVERED,was DOWN for 9.003s
+1795837319.5243,NODE-3,RECOVERED,was DOWN for 9.003s
+1795837324.5252,NODE-4,SUSPECTED,ConnectionError: No response received
+1795837324.5262,NODE-3,SUSPECTED,ConnectionError: No response received
+1795837325.5256,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795837325.5259,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795837334.5286,NODE-4,RECOVERED,was DOWN for 9.003s
+1795837334.5299,NODE-3,RECOVERED,was DOWN for 9.004s
+1795837339.5316,NODE-4,SUSPECTED,ConnectionError: No response received
+1795837339.5331,NODE-3,SUSPECTED,ConnectionError: No response received
+1795837340.5324,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795837340.5327,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795837349.535,NODE-4,RECOVERED,was DOWN for 9.002s
+1795837349.5355,NODE-3,RECOVERED,was DOWN for 9.003s
+1795837354.5382,NODE-4,SUSPECTED,ConnectionError: No response received
+1795837354.5387,NODE-3,SUSPECTED,ConnectionError: No response received
+1795837355.5374,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795837355.5378,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795837364.5407,NODE-4,RECOVERED,was DOWN for 9.003s
+1795837364.5424,NODE-3,RECOVERED,was DOWN for 9.005s
+1795837375.679,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 4.13, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795837419.5125,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 4.018, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795837427.5142,NODE-3,SUSPECTED,ConnectionError: No response received
+1795837427.5143,NODE-4,SUSPECTED,ConnectionError: No response received
+1795837428.5144,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795837428.5145,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795837431.5227,NODE-3,RECOVERED,was DOWN for 3.008s
+1795837431.5296,NODE-4,RECOVERED,was DOWN for 3.015s
+1795837438.5201,NODE-3,SUSPECTED,ConnectionError: No response received
+1795837438.5203,NODE-4,SUSPECTED,ConnectionError: No response received
+1795837439.5217,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795837439.5223,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795837442.5242,NODE-3,RECOVERED,was DOWN for 3.002s
+1795837442.5254,NODE-4,RECOVERED,was DOWN for 3.004s
+1795837450.0242,NODE-5,SUSPECTED,ConnectionRefusedError: [Errno 111] Connection refused
+1795837451.0263,NODE-5,RECOVERED,was SUSPECT for 1.002s
+1795837461.0297,NODE-5,SUSPECTED,ConnectionRefusedError: [Errno 111] Connection refused
+1795837462.0316,NODE-5,RECOVERED,was SUSPECT for 1.002s
+1795837499.6688,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 3.324, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795837612.684,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 3.946, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795837669.2096,NODE-5,SUSPECTED,ConnectionError: No response received
+1795837669.7076,NODE-5,RECOVERED,was SUSPECT for 0.498s
+1795837673.7109,NODE-5,SUSPECTED,ConnectionError: No response received
+1795837674.2097,NODE-5,RECOVERED,was SUSPECT for 0.499s
+1795837675.7112,NODE-3,SUSPECTED,ConnectionError: No response received
+1795837675.7127,NODE-6,SUSPECTED,ConnectionError: No response received
+1795837676.2132,NODE-3,RECOVERED,was SUSPECT for 0.502s
+1795837676.2158,NODE-6,RECOVERED,was SUSPECT for 0.503s
+1795837677.7158,NODE-6,SUSPECTED,ConnectionError: No response received
+1795837678.2119,NODE-3,SUSPECTED,ConnectionError: No response received
+1795837678.212,NODE-6,RECOVERED,was SUSPECT for 0.496s
+1795837678.7129,NODE-3,RECOVERED,was SUSPECT for 0.501s
+1795837681.2127,NODE-6,SUSPECTED,ConnectionError: No response received
+1795837681.7145,NODE-6,RECOVERED,was SUSPECT for 0.502s
+1795837866.2575,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 4.026, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795837950.0164,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 5.631, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795837982.5243,NODE-6,SUSPECTED,ConnectionError: No response received
+1795837983.0243,NODE-6,RECOVERED,was SUSPECT for 0.5s
+1795837983.5238,NODE-3,SUSPECTED,ConnectionRefusedError: [Errno 111] Connection refused
+1795837984.5245,NODE-3,RECOVERED,was SUSPECT for 1.001s
+1795837993.3363,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 2.656, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795838014.3383,NODE-4,SUSPECTED,ConnectionError: No response received
+1795838014.3384,NODE-3,SUSPECTED,ConnectionError: No response received
+1795838015.339,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795838015.3397,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795838028.3436,NODE-4,RECOVERED,was DOWN for 13.004s
+1795838028.3443,NODE-3,RECOVERED,was DOWN for 13.005s
+1795838033.3443,NODE-4,SUSPECTED,ConnectionError: No response received
+1795838033.3454,NODE-3,SUSPECTED,ConnectionError: No response received
+1795838034.3446,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795838034.3449,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795838046.848,NODE-4,RECOVERED,was DOWN for 12.503s
+1795838046.8487,NODE-3,RECOVERED,was DOWN for 12.504s
+1795838052.3504,NODE-4,SUSPECTED,ConnectionError: No response received
+1795838052.3506,NODE-3,SUSPECTED,ConnectionError: No response received
+1795838053.3499,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795838053.3501,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795838066.3542,NODE-4,RECOVERED,was DOWN for 13.004s
+1795838066.3548,NODE-3,RECOVERED,was DOWN for 13.005s
+1795838070.8552,NODE-3,SUSPECTED,ConnectionError: No response received
+1795838070.8553,NODE-4,SUSPECTED,ConnectionError: No response received
+1795838071.8554,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795838071.8559,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795838084.8595,NODE-4,RECOVERED,was DOWN for 13.004s
+1795838084.8602,NODE-3,RECOVERED,was DOWN for 13.004s
+1795838089.861,NODE-4,SUSPECTED,ConnectionError: No response received
+1795838089.8612,NODE-3,SUSPECTED,ConnectionError: No response received
+1795838090.8617,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795838090.8621,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795838103.8654,NODE-4,RECOVERED,was DOWN for 13.003s
+1795838103.8659,NODE-3,RECOVERED,was DOWN for 13.004s
+1795838114.9607,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 4.785, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795838158.7729,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 3.474, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795838166.7741,NODE-4,SUSPECTED,ConnectionError: No response received
+1795838166.7749,NODE-3,SUSPECTED,ConnectionError: No response received
+1795838167.7745,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795838167.7747,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795838170.7759,NODE-4,RECOVERED,was DOWN for 3.001s
+1795838170.7768,NODE-3,RECOVERED,was DOWN for 3.002s
+1795838177.7782,NODE-4,SUSPECTED,ConnectionError: No response received
+1795838177.7784,NODE-3,SUSPECTED,ConnectionError: No response received
+1795838178.7785,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795838178.7786,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795838181.7796,NODE-4,RECOVERED,was DOWN for 3.001s
+1795838181.7803,NODE-3,RECOVERED,was DOWN for 3.002s
+1795838189.2847,NODE-5,SUSPECTED,ConnectionRefusedError: [Errno 111] Connection refused
+1795838190.293,NODE-5,RECOVERED,was SUSPECT for 1.008s
+1795838200.2903,NODE-5,SUSPECTED,ConnectionRefusedError: [Errno 111] Connection refused
+1795838201.2916,NODE-5,RECOVERED,was SUSPECT for 1.001s
+1795838239.093,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 3.714, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795838352.2044,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 3.986, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795838409.7394,NODE-6,SUSPECTED,ConnectionError: No response received
+1795838410.2393,NODE-6,RECOVERED,was SUSPECT for 0.5s
+1795838414.2409,NODE-4,SUSPECTED,ConnectionError: No response received
+1795838414.7402,NODE-4,RECOVERED,was SUSPECT for 0.499s
+1795838415.7394,NODE-4,SUSPECTED,ConnectionError: No response received
+1795838416.2398,NODE-4,RECOVERED,was SUSPECT for 0.5s
+1795838417.2428,NODE-6,SUSPECTED,ConnectionError: No response received
+1795838417.7418,NODE-6,RECOVERED,was SUSPECT for 0.499s
+1795838418.7407,NODE-3,SUSPECTED,ConnectionError: No response received
+1795838418.7483,NODE-4,SUSPECTED,ConnectionError: No response received
+1795838419.2415,NODE-4,RECOVERED,was SUSPECT for 0.493s
+1795838419.2433,NODE-3,RECOVERED,was SUSPECT for 0.503s
+1795838420.7432,NODE-4,SUSPECTED,ConnectionError: No response received
+1795838421.242,NODE-4,RECOVERED,was SUSPECT for 0.499s
+1795838421.2426,NODE-3,SUSPECTED,ConnectionError: No response received
+1795838421.7439,NODE-3,RECOVERED,was SUSPECT for 0.501s
+1795838550.2432,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 3.981, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795838582.7508,NODE-6,SUSPECTED,ConnectionError: No response received
+1795838583.2511,NODE-6,RECOVERED,was SUSPECT for 0.5s
+1795838583.7495,NODE-3,SUSPECTED,ConnectionRefusedError: [Errno 111] Connection refused
+1795838584.7511,NODE-3,RECOVERED,was SUSPECT for 1.002s
+1795953084.7586,NODE-2,STARTUP_RECOVERY,"recovered=0 resync={""healed"": 0, ""orphans_cleaned"": 0, ""unrecoverable"": 0, ""resync_ms"": 6.22, ""replicas_reachable"": [""LEDGER-1"", ""LEDGER-2""]}"
+1795953178.3428,NODE-6,SUSPECTED,ConnectionError: No response received
+1795953179.3351,NODE-6,RECOVERED,was SUSPECT for 0.992s
+1795953213.8555,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953213.8612,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953214.8612,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953214.8748,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953223.8628,NODE-3,RECOVERED,was DOWN for 8.988s
+1795953223.8683,NODE-4,RECOVERED,was DOWN for 9.007s
+1795953229.872,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953229.8912,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953230.8698,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953230.8796,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953239.8717,NODE-3,RECOVERED,was DOWN for 8.992s
+1795953239.8762,NODE-4,RECOVERED,was DOWN for 9.006s
+1795953245.8755,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953245.8888,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953246.8788,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953246.8867,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953255.8833,NODE-4,RECOVERED,was DOWN for 9.004s
+1795953255.8915,NODE-3,RECOVERED,was DOWN for 9.005s
+1795953261.8832,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953261.8861,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953262.8913,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953262.9059,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953271.8976,NODE-3,RECOVERED,was DOWN for 9.006s
+1795953271.9043,NODE-4,RECOVERED,was DOWN for 8.998s
+1795953278.3987,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953278.4081,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953279.3973,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953279.4094,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953288.403,NODE-4,RECOVERED,was DOWN for 8.994s
+1795953288.4137,NODE-3,RECOVERED,was DOWN for 9.016s
+1795953565.5438,NODE-6,SUSPECTED,ConnectionError: No response received
+1795953566.0446,NODE-6,RECOVERED,was SUSPECT for 0.501s
+1795953591.0645,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953591.0752,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953592.0686,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953592.0889,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953605.0756,NODE-3,RECOVERED,was DOWN for 12.987s
+1795953605.0925,NODE-4,RECOVERED,was DOWN for 13.024s
+1795953612.5735,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953612.5779,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953613.5729,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953613.5768,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953626.0908,NODE-4,RECOVERED,was DOWN for 12.514s
+1795953626.1082,NODE-3,RECOVERED,was DOWN for 12.535s
+1795953633.5875,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953633.5934,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953634.5953,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953634.6093,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953647.6034,NODE-4,RECOVERED,was DOWN for 13.008s
+1795953647.6134,NODE-3,RECOVERED,was DOWN for 13.004s
+1795953655.1028,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953655.1079,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953656.1066,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953656.127,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953669.116,NODE-3,RECOVERED,was DOWN for 12.989s
+1795953669.1354,NODE-4,RECOVERED,was DOWN for 13.029s
+1795953675.6187,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953675.6301,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953676.6132,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953676.6176,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953689.625,NODE-4,RECOVERED,was DOWN for 13.007s
+1795953689.6387,NODE-3,RECOVERED,was DOWN for 13.026s
+1795953728.6523,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953728.6591,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953729.6428,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953729.6523,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953732.6636,NODE-4,RECOVERED,was DOWN for 3.011s
+1795953732.6737,NODE-3,RECOVERED,was DOWN for 3.031s
+1795953740.1516,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953740.168,NODE-3,SUSPECTED,ConnectionError: No response received
+1795953741.1515,NODE-4,DOWN,3 missed probes: ConnectionError: No response received
+1795953741.1664,NODE-3,DOWN,3 missed probes: ConnectionError: No response received
+1795953744.1521,NODE-3,RECOVERED,was DOWN for 2.986s
+1795953744.1576,NODE-4,RECOVERED,was DOWN for 3.006s
+1795953751.6654,NODE-5,SUSPECTED,ConnectionRefusedError: [Errno 111] Connection refused
+1795953752.658,NODE-5,DOWN,3 missed probes: ConnectionRefusedError: [Errno 111] Connection refused
+1795953753.6636,NODE-5,RECOVERED,was DOWN for 1.006s
+1795953763.1722,NODE-5,SUSPECTED,ConnectionRefusedError: [Errno 111] Connection refused
+1795953767.6309,NODE-5,RECOVERED,was SUSPECT for 4.459s
+1795953959.252,NODE-4,SUSPECTED,ConnectionError: No response received
+1795953959.7439,NODE-4,RECOVERED,was SUSPECT for 0.492s
+1795953967.7569,NODE-6,SUSPECTED,ConnectionError: No response received
+1795953968.2527,NODE-6,RECOVERED,was SUSPECT for 0.496s

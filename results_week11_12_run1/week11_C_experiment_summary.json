@@ -1,0 +1,918 @@
+{
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.14.10",
+    "cpu_count": 4,
+    "memory": "",
+    "in_docker": false,
+    "date": "2026-11-29 14:59:28",
+    "network": "loopback 127.0.0.1 (bandwidth/latency emulated where stated)",
+    "git_or_zip": "see REPRODUCIBILITY.md",
+    "args": {
+      "parts": "C",
+      "calls": 300,
+      "window": 1.5,
+      "semantic_calls": 300,
+      "writes": 25,
+      "write_gap": 0.12,
+      "lease": 0.6,
+      "increments": 60,
+      "seed": 42,
+      "tag": "_C",
+      "quick": false
+    }
+  },
+  "summary": [
+    {
+      "experiment": "C1_consistency",
+      "variant": "nocache",
+      "series": "nocache",
+      "param_num": "",
+      "metric": "reads_checked",
+      "value": 4475,
+      "value_num": 4475.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C1_consistency",
+      "variant": "nocache",
+      "series": "nocache",
+      "param_num": "",
+      "metric": "stale_reads_after_write_acked",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C1_consistency",
+      "variant": "nocache",
+      "series": "nocache",
+      "param_num": "",
+      "metric": "max_staleness_s",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "s"
+    },
+    {
+      "experiment": "C1_consistency",
+      "variant": "nocache",
+      "series": "nocache",
+      "param_num": "",
+      "metric": "monotonic_read_violations",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C1_consistency",
+      "variant": "nocache",
+      "series": "nocache",
+      "param_num": "",
+      "metric": "read_p50_ms",
+      "value": 1.4296,
+      "value_num": 1.4296,
+      "unit": "ms"
+    },
+    {
+      "experiment": "C1_consistency",
+      "variant": "nocache",
+      "series": "nocache",
+      "param_num": "",
+      "metric": "remote_calls_total",
+      "value": 4503,
+      "value_num": 4503.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C1_consistency",
+      "variant": "nocache",
+      "series": "nocache",
+      "param_num": "",
+      "metric": "invalidations_sent",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C1_consistency",
+      "variant": "lease",
+      "series": "lease",
+      "param_num": "",
+      "metric": "reads_checked",
+      "value": 7735,
+      "value_num": 7735.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C1_consistency",
+      "variant": "lease",
+      "series": "lease",
+      "param_num": "",
+      "metric": "stale_reads_after_write_acked",
+      "value": 6323,
+      "value_num": 6323.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C1_consistency",
+      "variant": "lease",
+      "series": "lease",
+      "param_num": "",
+      "metric": "max_staleness_s",
+      "value": 0.5474,
+      "value_num": 0.5474,
+      "unit": "s"
+    },
+    {
+      "experiment": "C1_consistency",
+      "variant": "lease",
+      "series": "lease",
+      "param_num": "",
+      "metric": "monotonic_read_violations",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C1_consistency",
+      "variant": "lease",
+      "series": "lease",
+      "param_num": "",
+      "metric": "read_p50_ms",
+      "value": 0.8371,
+      "value_num": 0.8371,
+      "unit": "ms"
+    },
+    {
+      "experiment": "C1_consistency",
+      "variant": "lease",
+      "series": "lease",
+      "param_num": "",
+      "metric": "remote_calls_total",
+      "value": 41,
+      "value_num": 41.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C1_consistency",
+      "variant": "lease",
+      "series": "lease",
+      "param_num": "",
+      "metric": "invalidations_sent",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C1_consistency",
+      "variant": "invalidate",
+      "series": "invalidate",
+      "param_num": "",
+      "metric": "reads_checked",
+      "value": 8147,
+      "value_num": 8147.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C1_consistency",
+      "variant": "invalidate",
+      "series": "invalidate",
+      "param_num": "",
+      "metric": "stale_reads_after_write_acked",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C1_consistency",
+      "variant": "invalidate",
+      "series": "invalidate",
+      "param_num": "",
+      "metric": "max_staleness_s",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "s"
+    },
+    {
+      "experiment": "C1_consistency",
+      "variant": "invalidate",
+      "series": "invalidate",
+      "param_num": "",
+      "metric": "monotonic_read_violations",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C1_consistency",
+      "variant": "invalidate",
+      "series": "invalidate",
+      "param_num": "",
+      "metric": "read_p50_ms",
+      "value": 0.8173,
+      "value_num": 0.8173,
+      "unit": "ms"
+    },
+    {
+      "experiment": "C1_consistency",
+      "variant": "invalidate",
+      "series": "invalidate",
+      "param_num": "",
+      "metric": "remote_calls_total",
+      "value": 155,
+      "value_num": 155.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C1_consistency",
+      "variant": "invalidate",
+      "series": "invalidate",
+      "param_num": "",
+      "metric": "invalidations_sent",
+      "value": 76,
+      "value_num": 76.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "nocache_read=50",
+      "series": "nocache",
+      "param_num": 50,
+      "metric": "ops_per_s",
+      "value": 1718.0,
+      "value_num": 1718.0,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "nocache_read=50",
+      "series": "nocache",
+      "param_num": 50,
+      "metric": "mean_ms",
+      "value": 2.3258,
+      "value_num": 2.3258,
+      "unit": "ms"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "nocache_read=50",
+      "series": "nocache",
+      "param_num": 50,
+      "metric": "p95_ms",
+      "value": 4.6052,
+      "value_num": 4.6052,
+      "unit": "ms"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "nocache_read=50",
+      "series": "nocache",
+      "param_num": 50,
+      "metric": "messages_per_op",
+      "value": 0.9329,
+      "value_num": 0.9329,
+      "unit": "msg/op"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "nocache_read=50",
+      "series": "nocache",
+      "param_num": 50,
+      "metric": "hit_ratio",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "nocache_read=90",
+      "series": "nocache",
+      "param_num": 90,
+      "metric": "ops_per_s",
+      "value": 2040.0,
+      "value_num": 2040.0,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "nocache_read=90",
+      "series": "nocache",
+      "param_num": 90,
+      "metric": "mean_ms",
+      "value": 1.961,
+      "value_num": 1.961,
+      "unit": "ms"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "nocache_read=90",
+      "series": "nocache",
+      "param_num": 90,
+      "metric": "p95_ms",
+      "value": 3.1834,
+      "value_num": 3.1834,
+      "unit": "ms"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "nocache_read=90",
+      "series": "nocache",
+      "param_num": 90,
+      "metric": "messages_per_op",
+      "value": 0.9085,
+      "value_num": 0.9085,
+      "unit": "msg/op"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "nocache_read=90",
+      "series": "nocache",
+      "param_num": 90,
+      "metric": "hit_ratio",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "nocache_read=99",
+      "series": "nocache",
+      "param_num": 99,
+      "metric": "ops_per_s",
+      "value": 1917.3333,
+      "value_num": 1917.3333,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "nocache_read=99",
+      "series": "nocache",
+      "param_num": 99,
+      "metric": "mean_ms",
+      "value": 2.0843,
+      "value_num": 2.0843,
+      "unit": "ms"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "nocache_read=99",
+      "series": "nocache",
+      "param_num": 99,
+      "metric": "p95_ms",
+      "value": 3.9222,
+      "value_num": 3.9222,
+      "unit": "ms"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "nocache_read=99",
+      "series": "nocache",
+      "param_num": 99,
+      "metric": "messages_per_op",
+      "value": 0.9016,
+      "value_num": 0.9016,
+      "unit": "msg/op"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "nocache_read=99",
+      "series": "nocache",
+      "param_num": 99,
+      "metric": "hit_ratio",
+      "value": 0.0,
+      "value_num": 0.0,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "lease_read=50",
+      "series": "lease",
+      "param_num": 50,
+      "metric": "ops_per_s",
+      "value": 2132.6667,
+      "value_num": 2132.6667,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "lease_read=50",
+      "series": "lease",
+      "param_num": 50,
+      "metric": "mean_ms",
+      "value": 1.8722,
+      "value_num": 1.8722,
+      "unit": "ms"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "lease_read=50",
+      "series": "lease",
+      "param_num": 50,
+      "metric": "p95_ms",
+      "value": 3.3204,
+      "value_num": 3.3204,
+      "unit": "ms"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "lease_read=50",
+      "series": "lease",
+      "param_num": 50,
+      "metric": "messages_per_op",
+      "value": 0.4586,
+      "value_num": 0.4586,
+      "unit": "msg/op"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "lease_read=50",
+      "series": "lease",
+      "param_num": 50,
+      "metric": "hit_ratio",
+      "value": 0.7339,
+      "value_num": 0.7339,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "lease_read=90",
+      "series": "lease",
+      "param_num": 90,
+      "metric": "ops_per_s",
+      "value": 3096.6667,
+      "value_num": 3096.6667,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "lease_read=90",
+      "series": "lease",
+      "param_num": 90,
+      "metric": "mean_ms",
+      "value": 1.2896,
+      "value_num": 1.2896,
+      "unit": "ms"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "lease_read=90",
+      "series": "lease",
+      "param_num": 90,
+      "metric": "p95_ms",
+      "value": 2.2407,
+      "value_num": 2.2407,
+      "unit": "ms"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "lease_read=90",
+      "series": "lease",
+      "param_num": 90,
+      "metric": "messages_per_op",
+      "value": 0.0992,
+      "value_num": 0.0992,
+      "unit": "msg/op"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "lease_read=90",
+      "series": "lease",
+      "param_num": 90,
+      "metric": "hit_ratio",
+      "value": 0.7383,
+      "value_num": 0.7383,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "lease_read=99",
+      "series": "lease",
+      "param_num": 99,
+      "metric": "ops_per_s",
+      "value": 3196.6667,
+      "value_num": 3196.6667,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "lease_read=99",
+      "series": "lease",
+      "param_num": 99,
+      "metric": "mean_ms",
+      "value": 1.2497,
+      "value_num": 1.2497,
+      "unit": "ms"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "lease_read=99",
+      "series": "lease",
+      "param_num": 99,
+      "metric": "p95_ms",
+      "value": 1.9042,
+      "value_num": 1.9042,
+      "unit": "ms"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "lease_read=99",
+      "series": "lease",
+      "param_num": 99,
+      "metric": "messages_per_op",
+      "value": 0.02,
+      "value_num": 0.02,
+      "unit": "msg/op"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "lease_read=99",
+      "series": "lease",
+      "param_num": 99,
+      "metric": "hit_ratio",
+      "value": 0.7385,
+      "value_num": 0.7385,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "invalidate_read=50",
+      "series": "invalidate",
+      "param_num": 50,
+      "metric": "ops_per_s",
+      "value": 1510.6667,
+      "value_num": 1510.6667,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "invalidate_read=50",
+      "series": "invalidate",
+      "param_num": 50,
+      "metric": "mean_ms",
+      "value": 2.647,
+      "value_num": 2.647,
+      "unit": "ms"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "invalidate_read=50",
+      "series": "invalidate",
+      "param_num": 50,
+      "metric": "p95_ms",
+      "value": 5.084,
+      "value_num": 5.084,
+      "unit": "ms"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "invalidate_read=50",
+      "series": "invalidate",
+      "param_num": 50,
+      "metric": "messages_per_op",
+      "value": 1.3998,
+      "value_num": 1.3998,
+      "unit": "msg/op"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "invalidate_read=50",
+      "series": "invalidate",
+      "param_num": 50,
+      "metric": "hit_ratio",
+      "value": 0.2794,
+      "value_num": 0.2794,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "invalidate_read=90",
+      "series": "invalidate",
+      "param_num": 90,
+      "metric": "ops_per_s",
+      "value": 2174.0,
+      "value_num": 2174.0,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "invalidate_read=90",
+      "series": "invalidate",
+      "param_num": 90,
+      "metric": "mean_ms",
+      "value": 1.8503,
+      "value_num": 1.8503,
+      "unit": "ms"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "invalidate_read=90",
+      "series": "invalidate",
+      "param_num": 90,
+      "metric": "p95_ms",
+      "value": 4.5164,
+      "value_num": 4.5164,
+      "unit": "ms"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "invalidate_read=90",
+      "series": "invalidate",
+      "param_num": 90,
+      "metric": "messages_per_op",
+      "value": 0.5774,
+      "value_num": 0.5774,
+      "unit": "msg/op"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "invalidate_read=90",
+      "series": "invalidate",
+      "param_num": 90,
+      "metric": "hit_ratio",
+      "value": 0.5655,
+      "value_num": 0.5655,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "invalidate_read=99",
+      "series": "invalidate",
+      "param_num": 99,
+      "metric": "ops_per_s",
+      "value": 3028.0,
+      "value_num": 3028.0,
+      "unit": "ops/s"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "invalidate_read=99",
+      "series": "invalidate",
+      "param_num": 99,
+      "metric": "mean_ms",
+      "value": 1.3195,
+      "value_num": 1.3195,
+      "unit": "ms"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "invalidate_read=99",
+      "series": "invalidate",
+      "param_num": 99,
+      "metric": "p95_ms",
+      "value": 2.062,
+      "value_num": 2.062,
+      "unit": "ms"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "invalidate_read=99",
+      "series": "invalidate",
+      "param_num": 99,
+      "metric": "messages_per_op",
+      "value": 0.0859,
+      "value_num": 0.0859,
+      "unit": "msg/op"
+    },
+    {
+      "experiment": "C2_read_ratio",
+      "variant": "invalidate_read=99",
+      "series": "invalidate",
+      "param_num": 99,
+      "metric": "hit_ratio",
+      "value": 0.7165,
+      "value_num": 0.7165,
+      "unit": "ratio"
+    },
+    {
+      "experiment": "C3_synchronisation",
+      "variant": "naive_read_modify_write",
+      "series": "naive_read_modify_write",
+      "param_num": "",
+      "metric": "expected",
+      "value": 240,
+      "value_num": 240.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C3_synchronisation",
+      "variant": "naive_read_modify_write",
+      "series": "naive_read_modify_write",
+      "param_num": "",
+      "metric": "final",
+      "value": 74,
+      "value_num": 74.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C3_synchronisation",
+      "variant": "naive_read_modify_write",
+      "series": "naive_read_modify_write",
+      "param_num": "",
+      "metric": "lost_updates",
+      "value": 166,
+      "value_num": 166.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C3_synchronisation",
+      "variant": "naive_read_modify_write",
+      "series": "naive_read_modify_write",
+      "param_num": "",
+      "metric": "retries",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C3_synchronisation",
+      "variant": "naive_read_modify_write",
+      "series": "naive_read_modify_write",
+      "param_num": "",
+      "metric": "seconds",
+      "value": 0.3722,
+      "value_num": 0.3722,
+      "unit": "s"
+    },
+    {
+      "experiment": "C3_synchronisation",
+      "variant": "compare_and_swap",
+      "series": "compare_and_swap",
+      "param_num": "",
+      "metric": "expected",
+      "value": 240,
+      "value_num": 240.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C3_synchronisation",
+      "variant": "compare_and_swap",
+      "series": "compare_and_swap",
+      "param_num": "",
+      "metric": "final",
+      "value": 240,
+      "value_num": 240.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C3_synchronisation",
+      "variant": "compare_and_swap",
+      "series": "compare_and_swap",
+      "param_num": "",
+      "metric": "lost_updates",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C3_synchronisation",
+      "variant": "compare_and_swap",
+      "series": "compare_and_swap",
+      "param_num": "",
+      "metric": "retries",
+      "value": 463,
+      "value_num": 463.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C3_synchronisation",
+      "variant": "compare_and_swap",
+      "series": "compare_and_swap",
+      "param_num": "",
+      "metric": "seconds",
+      "value": 1.0453,
+      "value_num": 1.0453,
+      "unit": "s"
+    },
+    {
+      "experiment": "C3_synchronisation",
+      "variant": "fetch_add",
+      "series": "fetch_add",
+      "param_num": "",
+      "metric": "expected",
+      "value": 240,
+      "value_num": 240.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C3_synchronisation",
+      "variant": "fetch_add",
+      "series": "fetch_add",
+      "param_num": "",
+      "metric": "final",
+      "value": 240,
+      "value_num": 240.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C3_synchronisation",
+      "variant": "fetch_add",
+      "series": "fetch_add",
+      "param_num": "",
+      "metric": "lost_updates",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C3_synchronisation",
+      "variant": "fetch_add",
+      "series": "fetch_add",
+      "param_num": "",
+      "metric": "retries",
+      "value": 0,
+      "value_num": 0.0,
+      "unit": "count"
+    },
+    {
+      "experiment": "C3_synchronisation",
+      "variant": "fetch_add",
+      "series": "fetch_add",
+      "param_num": "",
+      "metric": "seconds",
+      "value": 0.1382,
+      "value_num": 0.1382,
+      "unit": "s"
+    },
+    {
+      "experiment": "C4_fault_tolerance",
+      "variant": "unreachable_holder",
+      "series": "unreachable_holder",
+      "param_num": "",
+      "metric": "write_latency_s",
+      "value": 0.3989,
+      "value_num": 0.3989,
+      "unit": "s"
+    },
+    {
+      "experiment": "C4_fault_tolerance",
+      "variant": "unreachable_holder",
+      "series": "unreachable_holder",
+      "param_num": "",
+      "metric": "lease_s",
+      "value": 0.6,
+      "value_num": 0.6,
+      "unit": "s"
+    },
+    {
+      "experiment": "C4_fault_tolerance",
+      "variant": "unreachable_holder",
+      "series": "unreachable_holder",
+      "param_num": "",
+      "metric": "reader_sees_new_value_after_heal",
+      "value": true,
+      "value_num": 1,
+      "unit": "bool"
+    },
+    {
+      "experiment": "C4_fault_tolerance",
+      "variant": "home_restart",
+      "series": "home_restart",
+      "param_num": "",
+      "metric": "restart_s",
+      "value": 1.2197,
+      "value_num": 1.2197,
+      "unit": "s"
+    },
+    {
+      "experiment": "C4_fault_tolerance",
+      "variant": "home_restart",
+      "series": "home_restart",
+      "param_num": "",
+      "metric": "value_and_version_survived",
+      "value": true,
+      "value_num": 1,
+      "unit": "bool"
+    },
+    {
+      "experiment": "C4_fault_tolerance",
+      "variant": "home_restart",
+      "series": "home_restart",
+      "param_num": "",
+      "metric": "first_write_after_restart_s",
+      "value": 0.4404,
+      "value_num": 0.4404,
+      "unit": "s"
+    },
+    {
+      "experiment": "C4_fault_tolerance",
+      "variant": "home_restart",
+      "series": "home_restart",
+      "param_num": "",
+      "metric": "counter_write_after_restart_s",
+      "value": 0.0057,
+      "value_num": 0.0057,
+      "unit": "s"
+    },
+    {
+      "experiment": "C4_fault_tolerance",
+      "variant": "home_restart",
+      "series": "home_restart",
+      "param_num": "",
+      "metric": "lease_s",
+      "value": 0.6,
+      "value_num": 0.6,
+      "unit": "s"
+    }
+  ],
+  "details": {}
+}
